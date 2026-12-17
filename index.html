@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InternPilot Paris · 巴黎实习检索与三语简历工坊</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Navigation -->
+    <header class="topbar no-print">
+      <div class="brand">
+        <div class="brand-logo">IP</div>
+        <div>
+          <div class="brand-name">InternPilot Paris</div>
+          <div class="brand-sub">每日巴黎 24h 实习自动抓取 · AI 筛选 · 三语 A4 简历工坊</div>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" role="tablist">
+        <button class="nav-tab active" data-tab="jobs">
+          <span>每日岗位</span>
+          <span class="tab-badge" id="badge-jobs-count">0</span>
+        </button>
+        <button class="nav-tab" data-tab="studio">
+          <span>JD 匹配 &amp; PDF 工坊</span>
+        </button>
+        <button class="nav-tab" data-tab="profile">
+          <span>我的经历库</span>
+        </button>
+      </nav>
+
+      <div class="topbar-meta">
+        <span class="status-pill" id="data-updated-pill">加载中...</span>
+      </div>
+    </header>
+
+    <!-- TAB 1: DAILY PARIS JOBS -->
+    <main class="main-container">
+      <section class="tab-panel active" id="tab-jobs">
+        <div class="banner-notice hidden" id="demo-banner">
+          <div>
+            <strong>当前为示例预览数据</strong> — 在 GitHub Secrets 配置 <code>APIFY_TOKEN</code> 与 <code>GEMINI_API_KEY</code> 后，每天巴黎时间 08:00 将自动更新 LinkedIn 近 24 小时真实岗位。
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="toolbar-left">
+            <input type="search" id="job-search" class="input" placeholder="搜索岗位标题、公司、关键词..." />
+            <select id="filter-lang" class="select">
+              <option value="all">全部语言 (FR/EN/ZH)</option>
+              <option value="fr">法语 (FR)</option>
+              <option value="en">英语 (EN)</option>
+              <option value="zh">中文 (ZH)</option>
+            </select>
+            <select id="filter-score" class="select">
+              <option value="0">全部已保留 (≥ 75 分)</option>
+              <option value="85">高匹配 ≥ 85 分</option>
+              <option value="90">顶尖匹配 ≥ 90 分</option>
+            </select>
+            <select id="filter-status" class="select">
+              <option value="all">全部状态</option>
+              <option value="saved">已收藏</option>
+              <option value="applied">已投递</option>
+              <option value="new">未投递</option>
+            </select>
+          </div>
+
+          <div class="toolbar-right">
+            <label class="btn btn-secondary">
+              导入 JSON
+              <input type="file" id="import-jobs-input" accept=".json" hidden />
+            </label>
+            <button class="btn btn-primary" id="btn-open-add-job">+ 添加自定义岗位</button>
+          </div>
+        </div>
+
+        <div class="stats-row" id="jobs-stats-row">
+          <div class="stat-card">
+            <div class="stat-label">今日保留岗位</div>
+            <div class="stat-value" id="stat-matched">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">高匹配 (≥ 80)</div>
+            <div class="stat-value accent" id="stat-high">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">已收藏</div>
+            <div class="stat-value" id="stat-saved">0</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">已投递</div>
+            <div class="stat-value success" id="stat-applied">0</div>
+          </div>
+        </div>
+
+        <div class="jobs-grid" id="jobs-list"></div>
+      </section>
+
+      <!-- TAB 2: RESUME STUDIO -->
+      <section class="tab-panel" id="tab-studio">
+        <div class="studio-layout">
+          <!-- Left Editor Panel -->
+          <aside class="studio-controls no-print">
+            <div class="panel-card">
+              <div class="panel-header">
+                <h3>1. 目标岗位与语言切换</h3>
+                <div class="lang-switch" id="resume-lang-switch">
+                  <button class="lang-btn active" data-lang="fr">FR</button>
+                  <button class="lang-btn" data-lang="en">EN</button>
+                  <button class="lang-btn" data-lang="zh">ZH</button>
+                </div>
+              </div>
+
+              <div class="field">
+                <label>选择已抓取岗位（自动切换简历语言并载入 AI 改写）</label>
+                <select id="studio-job-select" class="select full-width"></select>
+              </div>
+
+              <div class="field">
+                <label>岗位 JD 正文（可粘贴任意新 JD 自动检测关键词与语言）</label>
+                <textarea id="studio-jd-text" class="textarea" rows="4" placeholder="粘贴 LinkedIn 岗位 JD，系统自动识别语言、匹配度及缺失关键词..."></textarea>
+              </div>
+
+              <div class="inline-actions">
+                <button class="btn btn-secondary btn-sm" id="btn-analyze-jd">本地关键词匹配</button>
+                <button class="btn btn-primary btn-sm" id="btn-live-ai-tailor">Gemini 实时改写经历</button>
+              </div>
+
+              <div class="match-box" id="studio-match-box">
+                <div class="match-box-top">
+                  <span>JD 关键词匹配度</span>
+                  <strong id="studio-match-score">--</strong>
+                </div>
+                <div class="kw-group">
+                  <span class="kw-label">已命中：</span>
+                  <div class="kw-tags" id="studio-matched-kws"></div>
+                </div>
+                <div class="kw-group">
+                  <span class="kw-label">建议补充：</span>
+                  <div class="kw-tags" id="studio-missing-kws"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-header">
+                <h3>2. 过往经历定制（实时同步右侧 A4）</h3>
+                <button class="btn btn-ghost btn-xs" id="btn-reset-tailored">恢复基础版</button>
+              </div>
+
+              <div class="field">
+                <label>求职定位行 (Headline)</label>
+                <input type="text" id="studio-headline" class="input full-width" />
+              </div>
+
+              <div id="studio-experiences-editor" class="exp-editor-list"></div>
+              <div id="studio-projects-editor" class="exp-editor-list"></div>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-header">
+                <h3>3. 排版主题与 A4 导出</h3>
+                <span class="fit-badge" id="a4-fit-badge">单页检测中...</span>
+              </div>
+
+              <div class="theme-picker" id="theme-picker">
+                <button class="theme-chip active" data-theme="burgundy">
+                  <span class="swatch" style="background:#7d1d24"></span>EDHEC 酒红
+                </button>
+                <button class="theme-chip" data-theme="navy">
+                  <span class="swatch" style="background:#1e3a5f"></span>经典深蓝
+                </button>
+                <button class="theme-chip" data-theme="minimal">
+                  <span class="swatch" style="background:#18181b"></span>极简商务黑
+                </button>
+              </div>
+
+              <div class="toggle-row">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="toggle-coursework" checked />
+                  显示核心课程
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" id="toggle-interests" checked />
+                  显示兴趣爱好
+                </label>
+                <label class="checkbox-label">
+                  <input type="checkbox" id="toggle-compact" />
+                  紧凑行距（防溢出）
+                </label>
+              </div>
+
+              <div class="export-actions">
+                <button class="btn btn-primary full-width" id="btn-print-pdf">
+                  打印 / 导出高清矢量 PDF（ATS 推荐）
+                </button>
+                <button class="btn btn-secondary full-width" id="btn-download-pdf">
+                  一键直接下载 .PDF 文件
+                </button>
+              </div>
+              <p class="hint-text">
+                提示：点击“打印 / 导出高清矢量 PDF”并在弹窗中选择“另存为 PDF”且取消勾选页眉页脚，可获得文字完全可复制、最利于欧美公司 ATS 筛选的原生矢量 PDF。
+              </p>
+            </div>
+          </aside>
+
+          <!-- Right Live A4 Preview -->
+          <div class="studio-preview-wrap">
+            <div class="a4-sheet theme-burgundy" id="resume-preview">
+              <!-- Rendered dynamically by app.js -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: PROFILE / EXPERIENCE LIBRARY -->
+      <section class="tab-panel" id="tab-profile">
+        <div class="profile-header-bar">
+          <div>
+            <h2>我的真实经历库（唯一事实来源）</h2>
+            <p class="muted">修改自动保存到浏览器本地；点击“导出 profile.json”覆盖仓库文件后，GitHub Actions 每日 AI 改写将同步使用你的最新经历。</p>
+          </div>
+          <div class="toolbar-right">
+            <label class="btn btn-secondary">
+              导入 profile.json
+              <input type="file" id="import-profile-input" accept=".json" hidden />
+            </label>
+            <button class="btn btn-secondary" id="btn-reset-profile">恢复仓库默认</button>
+            <button class="btn btn-primary" id="btn-export-profile">导出 profile.json</button>
+          </div>
+        </div>
+
+        <div class="profile-grid">
+          <div class="panel-card">
+            <h3>基本信息与三语求职定位</h3>
+            <div class="form-grid-2">
+              <div class="field">
+                <label>姓名</label>
+                <input type="text" id="prof-name" class="input full-width" />
+              </div>
+              <div class="field">
+                <label>电话</label>
+                <input type="text" id="prof-phone" class="input full-width" />
+              </div>
+              <div class="field">
+                <label>邮箱</label>
+                <input type="email" id="prof-email" class="input full-width" />
+              </div>
+              <div class="field">
+                <label>浏览器本地 Gemini API Key（仅用于工坊内即时改写，不会上传）</label>
+                <input type="password" id="prof-local-gemini-key" class="input full-width" placeholder="可选：粘贴 Gemini Key 启用工坊实时改写" />
+              </div>
+            </div>
+            <div class="field">
+              <label>法语定位行 (FR)</label>
+              <input type="text" id="prof-headline-fr" class="input full-width" />
+            </div>
+            <div class="field">
+              <label>英语定位行 (EN)</label>
+              <input type="text" id="prof-headline-en" class="input full-width" />
+            </div>
+            <div class="field">
+              <label>中文定位行 (ZH)</label>
+              <input type="text" id="prof-headline-zh" class="input full-width" />
+            </div>
+          </div>
+
+          <div class="panel-card">
+            <h3>语言、工具技能与兴趣（三语）</h3>
+            <div class="field">
+              <label>语言能力 (FR / EN / ZH)</label>
+              <input type="text" id="prof-lang-fr" class="input full-width mb-6" placeholder="FR" />
+              <input type="text" id="prof-lang-en" class="input full-width mb-6" placeholder="EN" />
+              <input type="text" id="prof-lang-zh" class="input full-width" placeholder="ZH" />
+            </div>
+            <div class="field">
+              <label>计算机与工具技能 (FR / EN / ZH)</label>
+              <input type="text" id="prof-it-fr" class="input full-width mb-6" placeholder="FR" />
+              <input type="text" id="prof-it-en" class="input full-width mb-6" placeholder="EN" />
+              <input type="text" id="prof-it-zh" class="input full-width" placeholder="ZH" />
+            </div>
+            <div class="field">
+              <label>兴趣爱好 (FR / EN / ZH)</label>
+              <input type="text" id="prof-int-fr" class="input full-width mb-6" placeholder="FR" />
+              <input type="text" id="prof-int-en" class="input full-width mb-6" placeholder="EN" />
+              <input type="text" id="prof-int-zh" class="input full-width" placeholder="ZH" />
+            </div>
+          </div>
+        </div>
+
+        <div class="panel-card mt-16">
+          <div class="panel-header">
+            <h3>实习经历与战略项目（按当前编辑语言查看与修改）</h3>
+            <div class="lang-switch" id="profile-lang-switch">
+              <button class="lang-btn active" data-lang="fr">FR</button>
+              <button class="lang-btn" data-lang="en">EN</button>
+              <button class="lang-btn" data-lang="zh">ZH</button>
+            </div>
+          </div>
+          <div id="profile-experiences-container"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Add Custom Job Modal -->
+  <div class="modal-backdrop hidden no-print" id="add-job-modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>添加自定义巴黎实习岗位</h3>
+        <button class="btn btn-ghost btn-xs" id="btn-close-modal">✕</button>
+      </div>
+      <form id="add-job-form">
+        <div class="form-grid-2">
+          <div class="field">
+            <label>岗位名称 *</label>
+            <input type="text" id="new-job-title" class="input full-width" required placeholder="例如：Stage Analyste Business Control" />
+          </div>
+          <div class="field">
+            <label>公司名称 *</label>
+            <input type="text" id="new-job-company" class="input full-width" required placeholder="例如：LVMH / TotalEnergies" />
+          </div>
+          <div class="field">
+            <label>地点</label>
+            <input type="text" id="new-job-location" class="input full-width" value="Paris, France" />
+          </div>
+          <div class="field">
+            <label>JD 语言</label>
+            <select id="new-job-lang" class="select full-width">
+              <option value="auto">自动检测</option>
+              <option value="fr">法语 (FR)</option>
+              <option value="en">英语 (EN)</option>
+              <option value="zh">中文 (ZH)</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label>LinkedIn 链接（可选）</label>
+          <input type="url" id="new-job-url" class="input full-width" placeholder="https://www.linkedin.com/jobs/view/..." />
+        </div>
+        <div class="field">
+          <label>JD 正文 *</label>
+          <textarea id="new-job-desc" class="textarea" rows="6" required placeholder="粘贴完整职位描述..."></textarea>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" id="btn-cancel-modal">取消</button>
+          <button type="submit" class="btn btn-primary">添加并进入简历工坊</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast hidden no-print" id="toast"></div>
+  <script src="./app.js" type="module"></script>
+</body>
+</html>

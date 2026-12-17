@@ -1,0 +1,14 @@
+{
+  "name": "internpilot-paris",
+  "version": "1.0.0",
+  "description": "Automated daily Paris LinkedIn internship finder, Gemini AI matcher, and trilingual A4 PDF resume studio.",
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch-and-match.mjs",
+    "fetch:dry": "node scripts/fetch-and-match.mjs --dry-run",
+    "dev": "node scripts/dev-server.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,75 @@
+name: Daily Paris Internships (Fetch, Match & Deploy)
+
+on:
+  schedule:
+    # 07:00 UTC = 08:00 Paris CET (Winter) / 09:00 Paris CEST (Summer)
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-and-jobs"
+  cancel-in-progress: false
+
+jobs:
+  fetch-and-match:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Fetch LinkedIn Paris 24h internships & run Gemini matching
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          APIFY_ACTOR_ID: ${{ vars.APIFY_ACTOR_ID }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          MIN_MATCH_SCORE: ${{ vars.MIN_MATCH_SCORE || '75' }}
+        run: node scripts/fetch-and-match.mjs
+
+      - name: Commit updated jobs JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/jobs_today.json data/jobs_archive.json
+          git diff --staged --quiet || git commit -m "chore: update daily Paris internships ($(date -u +'%Y-%m-%d'))"
+          git push
+
+  deploy-pages:
+    needs: fetch-and-match
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout latest main (with fresh data)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Assemble public static site
+        run: |
+          mkdir -p _site/data
+          cp index.html styles.css app.js profile.json _site/
+          cp data/*.json _site/data/ 2>/dev/null || true
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,292 @@
+{
+  "meta": {
+    "version": "2.0",
+    "last_updated": "2026-12-17",
+    "sources": [
+      "French CV (EDHEC Stage Assistant Chef de Projet)",
+      "English CV (Finance / Business Control Internship)",
+      "Google Doc: 第二轮实习 (EnerGaïa / EDF outreach, NUS Negotiation Research, Excel Negotiation Tracker, AI workflow)"
+    ],
+    "note": "唯一事实来源（Single Source of Truth）。AI 仅可基于本文件中的真实经历与 fact_bank 进行语言转换与贴合 JD 的表达优化，严禁编造经历、公司、时间或数据。"
+  },
+  "personal": {
+    "name": "Yingqi SUN",
+    "phone": "+33 7 49 19 81 17",
+    "email": "yingqi.sun@edhec.com",
+    "status": {
+      "fr": "En année de césure (EDHEC PGE) · Convention de stage disponible · Basée en région parisienne",
+      "en": "Gap Year (Année de césure, EDHEC MiM) · Convention de stage available · Based in Paris area",
+      "zh": "EDHEC 间隔年（Année de césure）· 可提供法国实习协议（Convention de stage）· 现居巴黎地区"
+    },
+    "location": {
+      "fr": "Paris, France",
+      "en": "Paris, France",
+      "zh": "法国巴黎"
+    },
+    "headline": {
+      "fr": "Stage Business Development / Gestion de Projet / Finance & Marketing (6 mois) | Disponible dès janvier 2027",
+      "en": "Seeking Business Development / Finance / Strategy / Project Management Internship (6 Months) | Available January 2027",
+      "zh": "求职方向：巴黎 6 个月实习（商业拓展 / 战略合作 / 财务控制 / 市场与项目管理）| 2027年1月起可入职"
+    }
+  },
+  "preferences": {
+    "target_location": "Paris, France",
+    "time_range": "24h",
+    "languages": ["en", "fr", "zh"],
+    "excluded_domains": [
+      "Procurement / Supply Chain / Logistics / Achats",
+      "Software Engineering / Full-stack / Frontend / Backend / DevOps",
+      "Accounting / Bookkeeping / Statutory Audit / Comptabilité"
+    ]
+  },
+  "education": [
+    {
+      "id": "edu-edhec",
+      "school": {
+        "fr": "EDHEC Business School – Lille, France",
+        "en": "EDHEC Business School – Lille, France",
+        "zh": "法国北方高等商学院 (EDHEC Business School) – 法国里尔"
+      },
+      "dates": {
+        "fr": "09.2025 – 05.2028",
+        "en": "September 2025 – May 2028",
+        "zh": "2025.09 – 2028.05"
+      },
+      "degree": {
+        "fr": "Master in Management, Business Management (PGE – Année de césure)",
+        "en": "Master in Management, Business Management (PGE – Gap Year)",
+        "zh": "管理学硕士 (Master in Management, PGE – 间隔年)"
+      },
+      "coursework": {
+        "fr": "Analyse des états financiers, Finance d'entreprise, Comptabilité de gestion, Marketing, Excel VBA",
+        "en": "Financial Statement Analysis, Corporate Finance, Cost Accounting, Marketing Management, Advanced Excel (VBA)",
+        "zh": "财务报表分析、公司金融、成本会计、市场营销管理、高级 Excel (VBA)"
+      }
+    },
+    {
+      "id": "edu-hohai",
+      "school": {
+        "fr": "Université Hohai – Nanjing, Chine",
+        "en": "Hohai University – Nanjing, China",
+        "zh": "河海大学 – 中国南京"
+      },
+      "dates": {
+        "fr": "09.2021 – 06.2025",
+        "en": "September 2021 – June 2025",
+        "zh": "2021.09 – 2025.06"
+      },
+      "degree": {
+        "fr": "Licence en linguistique, spécialité Français",
+        "en": "Bachelor of Arts in Linguistics, French",
+        "zh": "文学学士，法语专业"
+      },
+      "coursework": {
+        "fr": "",
+        "en": "",
+        "zh": ""
+      }
+    }
+  ],
+  "experiences": [
+    {
+      "id": "exp-cgn",
+      "company": {
+        "fr": "CGN Europe Energy – Paris, France",
+        "en": "CGN Europe Energy – Paris, France",
+        "zh": "中广核欧洲能源公司 (CGN Europe Energy) – 法国巴黎"
+      },
+      "dates": {
+        "fr": "07.2026 – 12.2026",
+        "en": "July 2026 – December 2026",
+        "zh": "2026.07 – 2026.12"
+      },
+      "role": {
+        "fr": "Stagiaire en développement commercial & conseil",
+        "en": "Business Development & Consulting Intern",
+        "zh": "商业发展与咨询实习生"
+      },
+      "tags": [
+        "Business Development",
+        "B2B Outreach",
+        "Trade Show",
+        "Consulting",
+        "Finance",
+        "M&A Screening",
+        "Renewable Energy",
+        "Contract & NDA",
+        "Project Management"
+      ],
+      "fact_bank": [
+        "EnerGaïa trade show (France, Dec 2026): Represented client CLOU Electronics on site to approach major French/European EPC companies (including SPIE, Qfair, EDF). Received the target list on the morning of the event with zero pre-booked meetings; segmented targets into warm leads (prior partnerships with CLOU in Spain/Italy, leveraging past project history) vs. pure cold leads (crisp company pitch + business card exchange); secured face-to-face meetings with Marketing Managers from 3 target companies, including EDF.",
+        "Built and screened a database of 186 French companies under judicial reorganization (redressement judiciaire) to assess financial solvency, operational restructuring status, and cross-border investment viability for Chinese investors; produced 18 video presentation decks generating 300–1,000 views each.",
+        "Coordinated cross-functional meetings with commercial, after-sales, marketing, and technical leads across 3 Chinese energy equipment suppliers (transformers, energy storage cabinets, smart meters) to evaluate pricing structures, commercial terms, and cooperation models.",
+        "Managed client communication and negotiation follow-ups, uncovering client needs during meetings to propose aligned commercial quotes and solutions; advanced 3 international partnership deals (1 contract signed, 2 under review involving framework agreements and NDAs) while ensuring compliance documentation."
+      ],
+      "bullets": {
+        "fr": [
+          "Prospection B2B terrain au salon EnerGaïa pour un client (CLOU Electronics) sans rendez-vous préalable : segmentation rapide en leads tièdes (partenaires Espagne/Italie) et froids auprès de grands EPC (SPIE, EDF), débouchant sur 3 entretiens avec des responsables marketing dont EDF.",
+          "Constitution et analyse financière/opérationnelle d'une base de 186 entreprises françaises en redressement judiciaire pour des investisseurs internationaux ; réalisation de 18 présentations vidéo (300 à 1 000 vues chacune).",
+          "Coordination de réunions transverses (commercial, après-vente, technique, marketing) avec 3 fournisseurs chinois d'équipements énergétiques pour structurer les grilles tarifaires et conditions commerciales ; suivi de 3 partenariats (1 contrat signé, 2 accords-cadres/NDA en revue)."
+        ],
+        "en": [
+          "Led on-site B2B outreach at EnerGaïa (France) for client CLOU Electronics with zero pre-booked meetings: segmented major EPC targets (SPIE, Qfair, EDF) into warm (Spain/Italy partners) vs. cold leads, securing face-to-face meetings with Marketing Managers from 3 target companies, including EDF.",
+          "Conducted financial and operational screening of 186 French companies under judicial reorganization to assess solvency, restructuring status, and cross-border investment viability; produced 18 video pitch decks generating 300–1,000 views each.",
+          "Coordinated cross-functional commercial and technical reviews across 3 energy equipment suppliers to evaluate pricing structures and cooperation models; facilitated contract execution, framework agreements, and NDA reviews for 3 international deals (1 signed, 2 under review)."
+        ],
+        "zh": [
+          "在法国新能源展会 EnerGaïa 现场零预约代表客户（科陆电子 CLOU）开展 B2B 破冰：将法国大型 EPC 靶向企业（SPIE、EDF 等）按西/意历史合作划分为温/冷线索并差异化沟通，成功约见包括法国电力集团（EDF）在内的 3 家企业市场经理。",
+          "建立并完成 186 家法国司法重整企业的财务与运营尽调筛选，评估偿付能力及跨境投资可行性；制作 18 份视频推介材料，单条播放量达 300–1,000 次。",
+          "统筹协调 3 家新能源设备企业的售后、技术与市场负责人开展跨部门会议，评估定价体系与合作条款；推进 3 项国际合作项目（已签 1 份合同，2 项框架协议及 NDA 审核中）。"
+        ]
+      }
+    },
+    {
+      "id": "exp-pyed",
+      "company": {
+        "fr": "Platform for Youth Employment Development – Hangzhou, Chine",
+        "en": "Platform for Youth Employment Development – Hangzhou, China",
+        "zh": "青年就业发展平台 (Platform for Youth Employment Development) – 中国杭州"
+      },
+      "dates": {
+        "fr": "12.2023 – 03.2024",
+        "en": "December 2023 – March 2024",
+        "zh": "2023.12 – 2024.03"
+      },
+      "role": {
+        "fr": "Stagiaire au département marketing",
+        "en": "Marketing Intern",
+        "zh": "市场部实习生"
+      },
+      "tags": ["Marketing", "Market Research", "Competitor Analysis", "Segmentation", "Dashboard", "Activation", "Lead Generation"],
+      "fact_bank": [
+        "Conducted target market and competitor analysis for an international student platform, researching academic disciplines at Hohai University and identifying 5 priority student segments.",
+        "Built a data tracking dashboard to monitor promotional campaign reach and conversion performance.",
+        "Designed tailored presentation decks, promotional copy, and visual communication assets by audience segment (Humanities & Social Sciences, Business, STEM), generating 74 qualified platform visits and 11 in-depth consultation requests."
+      ],
+      "bullets": {
+        "fr": [
+          "Réalisation d'études de marché cible et d'analyses concurrentielles pour une plateforme destinée aux étudiants internationaux ; cartographie des filières de l'Université Hohai et identification de 5 segments prioritaires.",
+          "Conception de supports de présentation, contenus ciblés par profil (SHS, commerce, sciences) et suivi des conversions via tableau de bord, générant 74 visites qualifiées et 11 demandes de consultation approfondie."
+        ],
+        "en": [
+          "Conducted target market and competitor analysis for an international student platform, mapping academic disciplines at Hohai University to identify 5 priority student segments.",
+          "Designed segmented promotional copy, visual decks, and conversion tracking dashboards across humanities, business, and STEM audiences, driving 74 qualified platform visits and 11 in-depth consultations."
+        ],
+        "zh": [
+          "针对面向国际学生的求职平台开展目标市场与竞品调研，系统梳理河海大学各院系专业并锁定 5 个核心细分客群。",
+          "针对人文社科、商科与理工科受众定制推广文案与视觉物料，并搭建数据看板追踪转化效果，带来 74 次精准访问及 11 次深度咨询。"
+        ]
+      }
+    },
+    {
+      "id": "exp-oss",
+      "company": {
+        "fr": "Oss Education Abroad Agency – Nanjing, Chine",
+        "en": "Oss Education Abroad Agency – Nanjing, China",
+        "zh": "Oss 留学机构 (Oss Education Abroad Agency) – 中国南京"
+      },
+      "dates": {
+        "fr": "06.2023 – 09.2023",
+        "en": "June 2023 – September 2023",
+        "zh": "2023.06 – 2023.09"
+      },
+      "role": {
+        "fr": "Stagiaire en promotion de la marque & suivi commercial",
+        "en": "Brand Promotion & Client Pipeline Intern",
+        "zh": "品牌推广与客户跟进实习生"
+      },
+      "tags": ["CRM / Pipeline", "Excel Tracker", "Brand Marketing", "Customer Segmentation", "Follow-up Management", "Social Media"],
+      "fact_bank": [
+        "Built a structured Excel client negotiation tracker from scratch logging client name, client profile and key traits, summaries of 1st and 2nd meetings, next action items, and exact contact dates/timestamps to optimize follow-up frequency and manage parallel client pipelines with zero missed follow-ups.",
+        "Segmented prospects and targeted customers based on specific service needs to improve sales conversion rates.",
+        "Managed institutional accounts and produced targeted editorial content to strengthen brand awareness and audience engagement."
+      ],
+      "bullets": {
+        "fr": [
+          "Création d'un outil structuré de suivi des négociations clients sur Excel (profil client, comptes rendus d'entretiens, dates de contact et relances), assurant un suivi régulier sans perte de leads et améliorant la conversion.",
+          "Segmentation des prospects, gestion des comptes institutionnels et création de contenus ciblés pour renforcer la notoriété et l'engagement de la marque."
+        ],
+        "en": [
+          "Built a structured Excel client negotiation tracker from scratch (client profiles, 1st/2nd meeting summaries, contact timestamps, and follow-up cadence), ensuring full pipeline visibility and zero missed follow-ups.",
+          "Segmented prospects by service needs and managed institutional accounts with targeted content to improve brand awareness and sales conversion rates."
+        ],
+        "zh": [
+          "从零搭建结构化 Excel 客户谈判进度追踪表（记录客户画像与特质、一/二轮会议纪要及联系时间戳），科学把控跟进节奏，实现多线程客户零漏单与转化率提升。",
+          "基于服务需求对潜在客户进行分层触达，运营机构官方账号并策划定向品牌内容以提升品牌知名度与互动。"
+        ]
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-easysales",
+      "title": {
+        "fr": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+        "en": "Strategic Project: EasySales – B2B Pricing & Decision Support Dashboard (EDHEC & EY)",
+        "zh": "战略商业项目：EasySales – B2B 定价模型与决策支持仪表盘（EDHEC & EY）"
+      },
+      "dates": {
+        "fr": "04.2026",
+        "en": "April 2026",
+        "zh": "2026.04"
+      },
+      "tags": ["Pricing", "Data Analysis", "KPI Dashboard", "Excel VBA", "B2B Strategy", "Profitability", "Finance"],
+      "bullets": {
+        "fr": [
+          "Analyse quantitative et qualitative de l'élasticité prix et construction d'un modèle de pricing B2B data-driven pour optimiser la rentabilité par segment (Projet certifié \"Excellent\").",
+          "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers afin de fluidifier le reporting et la prise de décision."
+        ],
+        "en": [
+          "Built a data-driven pricing and price-elasticity model for a B2B company to analyze segment profitability, optimize revenue streams, and eliminate pricing inconsistencies across customer tiers (Certified \"Excellent\").",
+          "Designed an automated real-time decision-support dashboard in Excel to track commercial and financial KPIs, streamlining management reporting and pricing workflows."
+        ],
+        "zh": [
+          "开展定量与定性分析，为 B2B 企业构建数据驱动的价格弹性与定价模型，评估各细分客群盈利能力并优化定价体系（获评“Excellent”认证）。",
+          "设计自动化实时 KPI 决策支持仪表盘，整合商业与财务核心指标，显著提升管理层汇报与定价决策效率。"
+        ]
+      }
+    },
+    {
+      "id": "proj-nus",
+      "title": {
+        "fr": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+        "en": "Research Project: Organizational Behavior in Business Negotiation (National University of Singapore)",
+        "zh": "专题科研项目：商业谈判中的组织行为学研究（新加坡国立大学 NUS）"
+      },
+      "dates": {
+        "fr": "04.2024 – 07.2024",
+        "en": "April 2024 – July 2024",
+        "zh": "2024.04 – 2024.07"
+      },
+      "tags": ["Negotiation", "Partnerships", "Business Development", "Stakeholder Management", "Win-Win Strategy"],
+      "bullets": {
+        "fr": [
+          "Analyse des biais cognitifs et des moteurs décisionnels dans les négociations B2B afin de structurer des propositions à valeur partagée et des accords gagnant-gagnant."
+        ],
+        "en": [
+          "Analyzed cognitive biases and stakeholder decision-making drivers in commercial negotiations to structure value-based proposals and win-win agreements."
+        ],
+        "zh": [
+          "系统研究商业谈判中的认知偏差与利益相关方决策动因，提炼以对方核心诉求为导向的双赢谈判与合作方案设计方法。"
+        ]
+      }
+    }
+  ],
+  "skills": {
+    "languages": {
+      "fr": "Chinois (natif) | Anglais (C1 – IELTS 7.0) | Français (B2 – Courant / Professionnel)",
+      "en": "Chinese (Native) | English (C1 – IELTS 7.0) | French (B2 – Fluent / Professional)",
+      "zh": "中文（母语）| 英语（C1 – 雅思 7.0）| 法语（B2 – 流利工作语言）"
+    },
+    "it": {
+      "fr": "Données & automatisation : Excel (VBA avancé), Workflows IA (recherche B2B & CRM) | Outils : PowerPoint, Word, Canva (bases Photoshop / montage vidéo)",
+      "en": "Data & AI Productivity: Advanced Excel (VBA), AI-assisted B2B Research & CRM Workflows | Reporting & Design: PowerPoint, Word, Canva (Photoshop / Video Editing)",
+      "zh": "数据与 AI 提效：精通 Excel (VBA)、AI 辅助 B2B 背调与 CRM 流程 | 汇报与设计：PowerPoint、Word、Canva（熟悉 PS / 剪映）"
+    }
+  },
+  "interests": {
+    "fr": "Volley-ball : Membre de l'équipe de la faculté, troisième du tournoi de volley-ball Hohai Cup 2023.",
+    "en": "Volleyball: Member of the college team that placed third in the 2023 Hohai Cup Volleyball Tournament.",
+    "zh": "排球：院队成员，2023 年河海杯排球赛第三名。"
+  }
+}
