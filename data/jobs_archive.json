@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T07:48:40.610Z",
-  "total_jobs": 70,
+  "updated_at": "2026-12-21T08:25:40.241Z",
+  "total_jobs": 74,
   "jobs": [
     {
       "id": "2523745854",
@@ -3694,6 +3694,86 @@
       "fetched_at": "2026-12-20T07:47:15.330Z"
     },
     {
+      "id": "2528699743",
+      "title": "Event Organizer",
+      "company": "Proposal",
+      "location": "France",
+      "url": "https://fr.linkedin.com/jobs/view/event-organizer-at-proposal-4503624594",
+      "posted_at": "2026-12-21T00:06:43",
+      "employment_type": "INTERN",
+      "description": "Company Description Proposal is the fastest-growing Muslim matchmaking app that bring people together in real life events, designed to be highly interactive and results-oriented on both the App Store and Play Store. The company is based on the West Coast in Vancouver, British Columbia, Canada, and is known for its energetic, motivated, and diverse team. Proposal values people from various backgrounds and ethnicities, and considers its employees the foundation and strength of its business model. The culture emphasizes collaboration, innovation, and work-life balance, with team members who enjoy outdoor activities such as hiking, camping, and snow sports when they are not working. Role Description This is a temporary, freelance, on-site Event Organizer role based in Paris. The Event Organizer will plan, coordinate, and execute a variety of brand-related events, including community gatherings, promotional activities, and user-focused engagement events. Responsibilities include developing event concepts aligned with the app’s mission, managing logistics such as venues, vendors, and schedules, and ensuring high-quality experiences for attendees. The role involves working closely with marketing and sales teams, handling on-site coordination, overseeing event budgets and timelines, and gathering feedback to continuously improve future events. Qualifications Candidates should possess strong Event Planning and Event Management skills to design, organize, and deliver successful events. Candidates should possess excellent Communication and Customer Service skills to interact effectively with attendees, partners, and internal teams. Candidates should possess Sales and relationship-building skills to support event-related promotions, partnerships, and lead generation. Ability to manage multiple events and tasks simultaneously, with strong organizational and time-management skills. Experience in coordinating events in Dubai or the broader region is an asset. Comfort working in a fast-paced, culturally diverse environment and collaborating across teams. Formal education in Event Management, Marketing, Hospitality, or a related field is preferred but not mandatory. Fluency in English is required; knowledge of Arabic or other regional languages is a plus.",
+      "language": "en",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Marketing / Project Management / Partnerships",
+      "match_score": 88,
+      "match_summary": "该岗位为线下活动策划与执行（Event Organizer），候选人在市场营销、B2B活动拓展（如EnerGaïa展会破冰约见）及客户关系管理方面经验丰富，英语能力优秀，完美契合JD需求。",
+      "strengths": [
+        "具备在大型展会（如 EnerGaïa）进行现场破冰、客户拓展及多方沟通的实战经验",
+        "拥有市场营销、用户细分、活动物料制作与转化追踪的背景（Platform for Youth Employment）",
+        "精通多线程任务管理与结构化追踪工具（Excel Tracker），具备优秀的组织与时间管理能力"
+      ],
+      "matched_keywords": [
+        "Event Planning",
+        "Event Management",
+        "Communication",
+        "Customer Service",
+        "Sales",
+        "Relationship-building",
+        "Marketing",
+        "Time-management",
+        "English"
+      ],
+      "missing_keywords": [
+        "Dubai or regional event experience",
+        "Arabic knowledge"
+      ],
+      "tailored_headline": "Seeking Event Planning / Marketing / Project Management Internship (6 Months) | Available January 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Business Development & Event Outreach Intern",
+          "bullets": [
+            "Executed on-site B2B outreach and partner engagement at EnerGaïa trade show (France) with zero pre-booked meetings, segmenting target leads and securing face-to-face meetings with key marketing and industry managers.",
+            "Coordinated cross-functional stakeholder reviews and communication workflows across international equipment suppliers, ensuring seamless project execution and partnership development."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Marketing & Event Promotion Intern",
+          "bullets": [
+            "Conducted target market research and competitor analysis, identifying 5 priority student segments to design tailored promotional concepts and engagement strategies.",
+            "Designed segmented promotional copy, visual communication assets, and managed campaign tracking dashboards that drove 74 qualified platform visits and 11 in-depth consultations."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Brand Promotion & Client Engagement Intern",
+          "bullets": [
+            "Built a structured Excel client engagement and negotiation tracker from scratch to manage parallel communication pipelines, ensuring zero missed follow-ups and optimal customer service.",
+            "Segmented prospects by specific service needs and managed institutional accounts with targeted content to enhance brand awareness and audience engagement."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Strategic Project: EasySales – B2B Pricing & Decision Support Dashboard (EDHEC & EY)",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Research Project: Organizational Behavior in Business Negotiation (National University of Singapore)",
+          "bullets": [
+            "Analyzed stakeholder decision-making drivers and communication dynamics in commercial negotiations to structure value-based engagement proposals and win-win agreements."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-21T08:24:38.704Z"
+    },
+    {
       "id": "2525039667",
       "title": "STAGE- Département des affaires sociales/administratif - Juillet 2027",
       "company": "LVMH",
@@ -4092,6 +4172,81 @@
       "fetched_at": "2026-12-20T07:47:15.330Z"
     },
     {
+      "id": "2528282923",
+      "title": "Service Civique : PARIS 🌟 Accompagner l’avenir professionnel des Réfugié·e·s",
+      "company": "TrouveTaMission.gouv.fr",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/service-civique-paris-%F0%9F%8C%9F-accompagner-l%E2%80%99avenir-professionnel-des-r%C3%A9fugi%C3%A9%C2%B7e%C2%B7s-at-trouvetamission-gouv-fr-4503991990",
+      "posted_at": "2026-12-18T14:09:08",
+      "employment_type": "INTERN",
+      "description": "Mission de service civique proposée par KODIKO. EN QUELQUES MOTS Rejoins Kodiko pour une mission de Service Civique solidaire et humaine 💼🌍 ! Accompagne des personnes réfugiées vers l’emploi à travers des ateliers, du suivi individuel et des événements inspirants. Une mission concrète, utile et pleine de sens ! ✨ VOTRE MISSION DE SERVICE CIVIQUE Objectifs Contribuer à l’insertion professionnelle des personnes réfugiées à en facilitant leur accès à l’emploi, tout en valorisant leurs compétences et en favorisant la solidarité et l’engagement citoyen. Actions En Binôme Avec Une Cheffe De Projet, Tu Participes à L’accompagnement De Personnes Réfugiées Vers L’emploi. Au Quotidien, Tu 🤝 Contribues au processus de recrutement des participant·es : premiers contacts, échanges avec les candidat·es, participation aux entretiens de sélection et appui à l’identification des futur·es bénéficiaires du programme. ✨ Collabores à la coordination d’une promotion 📚 Participes à l’organisation et à la facilitation des ateliers et événements 💬 Soutiens les participant·es 🌱 Contribues à des projets transverses : création de ressources pratiques, recherches thématiques (emploi, logement, formation).Contribuer à l’insertion professionnelle des personnes réfugiées à en facilitant leur accès à l’emploi, tout en valorisant leurs compétences et en favorisant la solidarité et l’engagement citoyen. VOTRE ENVIRONNEMENT Formations obligatoires proposées 👉 « Tu bénéficieras du PSC1 et nous t’accompagnons pour choisir et t’inscrire à une formation civique et citoyenne qui t’intéresse. » Tutorat et accompagnement 👉 « Tout au long de ta mission, tu seras accompagné·e par un tuteur qui t’aidera aussi à réfléchir à ton projet d’avenir. » Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management / Social Impact & Partnerships",
+      "match_score": 85,
+      "match_summary": "该岗位为社会服务与项目统筹方向（Service Civique），候选人在B2B沟通、面试甄选、活动组织及跨部门协调方面的丰富经验高度契合岗位对项目协助与候选人跟进的要求。",
+      "strengths": [
+        "具备扎实的面试甄选、候选人/客户跟进与沟通经验",
+        "有丰富的跨部门项目协调及活动组织经验"
+      ],
+      "matched_keywords": [
+        "accompagnement",
+        "entretiens de sélection",
+        "ateliers",
+        "événements",
+        "projet"
+      ],
+      "missing_keywords": [
+        "réfugié·es",
+        "insertion professionnelle"
+      ],
+      "tailored_headline": "Stage Business Development / Gestion de Projet & Social Impact (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & conseil",
+          "bullets": [
+            "Participation active à la prospection, aux entretiens et aux échanges avec des partenaires et parties prenantes clés, assurant un suivi relationnel rigoureux.",
+            "Coordination de réunions transverses et facilitation d'ateliers de discussion pour structurer des projets internationaux et aligner les objectifs."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing",
+          "bullets": [
+            "Conception de supports de présentation et animation d'ateliers ciblés par profil pour accompagner les étudiants, générant 74 visites qualifiées et 11 consultations.",
+            "Suivi des conversions et participation à l'organisation d'événements et projets transverses de communication."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & suivi commercial",
+          "bullets": [
+            "Création d'un outil structuré de suivi des interactions (profils, entretiens et relances) assurant un accompagnement personnalisé et sans perte de contacts.",
+            "Gestion des comptes et animation d'échanges ciblés pour renforcer l'engagement et l'insertion des publics cibles."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des interactions et des moteurs décisionnels dans les entretiens et négociations afin de structurer des accompagnements adaptés et des accords gagnant-gagnant."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-21T08:24:38.704Z"
+    },
+    {
       "id": "2523747065",
       "title": "STAGE - PMO Global Tech & AI Modernisation",
       "company": "AXA en France",
@@ -4420,6 +4575,88 @@
         }
       ],
       "fetched_at": "2026-12-19T07:44:30.824Z"
+    },
+    {
+      "id": "2528663447",
+      "title": "Ingénieur amélioration continue",
+      "company": "SNCF Voyageurs",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-am%C3%A9lioration-continue-at-sncf-voyageurs-4504546150",
+      "posted_at": "2026-12-20T22:05:50",
+      "employment_type": "INTERN",
+      "description": "Lieu ? Technicentre de paris nord. Villetaneuse Quand ? des que possible. Description de l'entreprise : SNCF Voyageurs est la société du Groupe SNCF dédiée au transport de voyageurs sur le réseau ferré national français. Elle assure la mobilité quotidienne et longue distance de millions de personnes, en proposant une offre de services variée et accessible. Actrice majeure du transport durable, SNCF Voyageurs s’engage pour la transition écologique et l’amélioration continue de la performance opérationnelle. Rejoindre SNCF Voyageurs, c’est participer à un projet de service public d’envergure, au sein d’équipes pluridisciplinaires et engagées. Description du poste : En tant qu’Ingénieur·e amélioration continue en stage, vous contribuez à l’optimisation des processus opérationnels au sein de SNCF Voyageurs. Au quotidien, vous analysez les flux et indicateurs de performance, identifiez les sources de dysfonctionnement et proposez des actions correctives. Vous participez à la conception et au déploiement de démarches Lean et d’outils méthodologiques, en collaboration avec les équipes terrain et les fonctions support. Vous préparez et animez des ateliers de travail, formalisez les plans d’action et suivez leur mise en œuvre. Ce stage est à temps plein, en présentiel, basé à Paris. Qualifications Compétences en amélioration des processus : maîtrise des méthodes de Process Improvement et des principes d’Operational Excellence. Compétences en ingénierie : connaissances en Industrial Engineering appliquées aux environnements industriels ou de services. Compétences analytiques : solides Analytical Skills pour interpréter des données, élaborer des diagnostics et proposer des optimisations. Compétences en gestion de projet : aptitudes en Project Management pour structurer, planifier et suivre des projets d’amélioration continue. Autres qualifications appréciées : formation en école d’ingénieur ou université (niveau bac+4/5), maîtrise des outils bureautiques et de data visualisation, capacité à travailler en équipe, sens du terrain et bonnes compétences de communication écrite et orale.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management / Operations",
+      "match_score": 82,
+      "match_summary": "该岗位为SNCF Voyageurs的持续改进工程实习生。候选人具备EDHEC管理学背景、强劲的Excel数据分析、KPI仪表盘设计及跨部门项目统筹经验，高度契合运营优化与项目管理需求，但缺乏纯工程/工业工程学位。",
+      "strengths": [
+        "具备EDHEC商科背景与扎实的项目管理、跨部门协同能力",
+        "拥有极强的Excel数据分析、KPI Dashboard搭建与流程优化经验（如EasySales项目）",
+        "擅长现场走访、利益相关方访谈及行动方案落地跟进"
+      ],
+      "matched_keywords": [
+        "amélioration continue",
+        "analyse des flux et indicateurs de performance",
+        "gestion de projet",
+        "ateliers de travail",
+        "plan d'action",
+        "outils bureautiques"
+      ],
+      "missing_keywords": [
+        "Industrial Engineering",
+        "Lean Manufacturing",
+        "école d'ingénieur"
+      ],
+      "tailored_headline": "Stage Amélioration Continue & Gestion de Projet (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & conseil opérationnel",
+          "bullets": [
+            "Coordination de réunions transverses et d'ateliers opérationnels avec 3 fournisseurs pour analyser les processus, structurer les grilles de performance et évaluer les modèles de coopération.",
+            "Constitution et analyse de bases de données et d'indicateurs opérationnels (186 entreprises) pour identifier les sources de dysfonctionnement et formuler des diagnostics.",
+            "Suivi rigoureux des plans d'action et des livrables de projets internationaux (1 contrat signé, 2 en cours de revue)."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en marketing opérationnel & analyse de données",
+          "bullets": [
+            "Réalisation d'analyses quantitatives et qualitatives pour cartographier les processus et identifier 5 segments prioritaires.",
+            "Conception de tableaux de bord de suivi (Dashboard) pour monitorer les indicateurs de performance et optimiser l'efficacité opérationnelle."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en optimisation de processus & suivi de projets",
+          "bullets": [
+            "Création d'un outil structuré de suivi et de pilotage sur Excel (comptes rendus d'ateliers, jalons et indicateurs d'avancement), assurant une traçabilité optimale des flux.",
+            "Animation de la communication interne et institutionnelle pour fluidifier la collaboration entre les parties prenantes."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Optimisation de Processus & Dashboard de Pilotage",
+          "bullets": [
+            "Analyse quantitative et qualitative des flux et construction d'un modèle d'optimisation data-driven pour améliorer la performance opérationnelle et la rentabilité.",
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs pour fluidifier le reporting, l'analyse des écarts et la prise de décision."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des dynamiques de groupes et des moteurs décisionnels pour structurer des méthodes de résolution de problèmes et des accords collaboratifs."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-21T08:24:38.704Z"
     },
     {
       "id": "2523744070",
@@ -5683,6 +5920,81 @@
         }
       ],
       "fetched_at": "2026-12-20T07:47:15.330Z"
+    },
+    {
+      "id": "2528702462",
+      "title": "Service Civique : Accompagnement des personnes en situation de vulnérabilité lors de nos ateliers interculturels",
+      "company": "TrouveTaMission.gouv.fr",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/service-civique-accompagnement-des-personnes-en-situation-de-vuln%C3%A9rabilit%C3%A9-lors-de-nos-ateliers-interculturels-at-trouvetamission-gouv-fr-4499736695",
+      "posted_at": "2026-12-10T18:51:58",
+      "employment_type": "INTERN",
+      "description": "Mission de service civique proposée par ELAN INTERCULTUREL. EN QUELQUES MOTS Vous avez entre 16 et 25 ans ? Vous souhaitez vous engager dans un cadre interculturel ? Vous avez envie de vivre une expérience personnelle enrichissante ? Rejoignez dès aujourd'hui Elan Interculturel dans le cadre du Service Civique ! VOTRE MISSION DE SERVICE CIVIQUE Objectifs L'objectif de notre association est de contribuer au dialogue interculturel pour une meilleure expérience de la diversité culturelle. Afin de contribuer à une société plus interculturelle,nous nous engageons dans des projets dont l'objectif est de développer de nouvelles méthodologies d'enseignement Actions Nous Cherchons Des Jeunes Motivé-e-s Pour Se Former Dans Une Ambiance Internationale Au Sein De Notre Association. Vous Serez Amené-e-s à Participer à Nos Activités Formation de professionnel-le-s qui travaillent avec un public ayant eu un parcours de migration Interventions auprès de populations vulnérables en vue d'une bonne intégration Formations internationales Gestion de projets européens Capacité d’initiative Il / elle pourra proposer des idées, adapter certaines activités et faire évoluer la mission selon ses intérêts et les besoins du public. VOTRE ENVIRONNEMENT Formations obligatoires proposées Le volontaire choisira sa formation civique et citoyenne selon ses intérêts, avec un accompagnement sur l’interculturalité et l’engagement. Tutorat et accompagnement Un suivi régulier sera assuré pour soutenir le volontaire dans sa mission, ses apprentissages et la construction de son projet d’avenir. Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management",
+      "match_score": 68,
+      "match_summary": "该岗位为非营利组织的服务公民志愿项目（Service Civique），侧重跨文化交流、项目参与与弱势群体陪同。候选人的国际化背景与项目统筹能力较为契合，但由于岗位面向特定志愿性质且偏向社会公益，商科实习经历的商业导向与该公益项目存在一定契合差异。",
+      "strengths": [
+        "具备跨文化背景（EDHEC管理学硕士及法语学习经历），契合国际化与多元文化环境",
+        "拥有良好的项目协调与跨部门沟通能力，能迅速适应团队并提出倡议"
+      ],
+      "matched_keywords": [
+        "Gestion de projets",
+        "Interculturel",
+        "Accompagnement",
+        "Communication"
+      ],
+      "missing_keywords": [
+        "Service civique",
+        "Vulnérabilité",
+        "Bénévolat"
+      ],
+      "tailored_headline": "Stage Business Development / Gestion de Projet / Communication (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & conseil",
+          "bullets": [
+            "Coordination de réunions transverses et de projets internationaux avec des parties prenantes multiculturelles.",
+            "Production de supports de communication et de présentations vidéo pour sensibiliser différents publics cibles."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing",
+          "bullets": [
+            "Réalisation d'études de marché cible et identification de segments pour adapter les actions aux besoins des publics.",
+            "Conception de supports de communication ciblés et animation de relations de conseil personnalisées."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & suivi commercial",
+          "bullets": [
+            "Gestion de la relation avec des publics institutionnels et création de contenus éditoriaux pour renforcer l'engagement.",
+            "Suivi rigoureux des interactions et des besoins des utilisateurs au sein d'une structure organisationnelle."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des dynamiques relationnelles et des moteurs décisionnels dans des contextes interpersonnels complexes."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-21T08:24:38.704Z"
     }
   ]
 }

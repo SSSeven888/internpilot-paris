@@ -1,1112 +1,146 @@
 {
-  "updated_at": "2026-12-20T07:47:15.330Z",
+  "updated_at": "2026-12-21T08:24:38.704Z",
   "source": "apify-linkedin-paris-24h",
   "is_demo": false,
   "min_match_score": 65,
-  "total_fetched": 25,
-  "total_after_rules": 25,
-  "total_matched": 17,
+  "total_fetched": 12,
+  "total_after_rules": 12,
+  "total_matched": 4,
   "jobs": [
     {
-      "id": "2527668252",
-      "title": "Stage conseiller(e) en investissements",
-      "company": "Valmontis",
+      "id": "2528699743",
+      "title": "Event Organizer",
+      "company": "Proposal",
       "location": "France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-conseiller-e-en-investissements-at-valmontis-4504345876",
-      "posted_at": "2026-12-19T14:15:18",
+      "url": "https://fr.linkedin.com/jobs/view/event-organizer-at-proposal-4503624594",
+      "posted_at": "2026-12-21T00:06:43",
       "employment_type": "INTERN",
-      "description": "STAGE – Analyste / Consultant en Stratégie Patrimoniale – Valmontis 📍 6 rue Duret, 75016 | Stage 6 mois | Démarrage immédiat ───────────────────────────────────── 🔍 NOTRE CONSTAT ───────────────────────────────────── Aujourd’hui, une personne qui veut investir a souvent deux options : une plateforme digitale sans réel accompagnement, ou une banque privée réservée à une minorité. Entre les deux, un vide. C’est précisément là que s’installe Valmontis. ───────────────────────────────────── 🏛️ VALMONTIS, LA TROISIÈME VOIE ───────────────────────────────────── Fondé en 2026 par Ilan Chicheportiche, après plusieurs expériences en banque privée, family office et conseil patrimonial, Valmontis est un cabinet indépendant qui rend la gestion de fortune plus lisible, moderne et accessible. Notre conviction : un bon conseil ne devrait pas être réservé aux très grandes fortunes. Nous accompagnons cadres, entrepreneurs et dirigeants dans la structuration, l’investissement et l’optimisation de leur patrimoine avec une approche exigeante et long terme. ✦ Assurance-vie France & Luxembourg ✦ ETF, produits structurés, obligations ✦ Immobilier, private equity, dette privée ✦ 50+ partenaires institutionnels (Goldman Sachs, BlackRock, Rothschild, Lazard, Generali, Blackstone…) ───────────────────────────────────── 📋 TES MISSIONS ───────────────────────────────────── Aux côtés du fondateur, tu participeras activement au développement du cabinet. → Participation aux rendez-vous clients et suivi des dossiers → Construction de stratégies patrimoniales et d’investissement → Recherches financières et veille sur les marchés, fonds et solutions d’investissement → Analyse patrimoniale et accompagnement sur des dossiers clients réels → Participation au développement commercial du cabinet → Acquisition de nouveaux clients via la prospection et le développement de ton réseau → Participation au développement du média Valmontis (podcast, YouTube, contenus…) → Utilisation des outils du cabinet : CRM, reporting, ingénierie patrimoniale, outils digitaux ───────────────────────────────────── ⭐ CE QUE TU VAS APPRENDRE ───────────────────────────────────── 🎓 Une immersion concrète dans l’univers de la gestion de fortune, de la banque privée et du conseil patrimonial 📈 Une montée en compétence rapide sur les marchés financiers, l’allocation patrimoniale et les produits institutionnels 🤝 Une proximité directe avec le fondateur et une vraie place dans la construction du cabinet 🎙️ Une participation au développement du média Valmontis (podcast, YouTube, contenus…) 🚀 Une expérience entrepreneuriale forte dans une structure en lancement, avec une vision long terme ambitieuse ───────────────────────────────────── ✅ PROFIL RECHERCHÉ ───────────────────────────────────── ✔ Étudiant(e) en école de commerce, ingénieur, spécialisation finance, droit... ✔ Forte curiosité pour la finance, les marchés et l’investissement ✔ Excellent relationnel et bonne capacité d’analyse ✔ Sens du détail, autonomie et esprit entrepreneurial ✔ Intérêt pour les univers premium, finance et entrepreneuriat ✔ Envie de rejoindre une structure dès ses débuts et d’évoluer avec elle ───────────────────────────────────── 🗓️ PROCESSUS DE RECRUTEMENT ───────────────────────────────────── Entretien 1 — Découverte & échange avec le fondateur Entretien 2 — Étude de cas / discussion stratégique ───────────────────────────────────── 📩 candidature : contact@valmontis.fr 🌐 www.valmontis.fr",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Finance / Wealth Management / Strategy",
-      "match_score": 92,
-      "match_summary": "候选人背景高度契合财富管理与战略投资顾问岗位。EDHEC商科背景、扎实的财务分析、B2B商业拓展与客户关系管理能力，以及视频内容创作经验完美对应Valmontis的业务需求。",
-      "strengths": [
-        "具备顶尖商学院 EDHEC 背景及扎实的财务分析、资产配置与定价模型能力（EasySales优秀项目）",
-        "拥有丰富的B2B客户开发、商务谈判与高净值/机构客户关系管理经验（CGN、Oss实习及NUS谈判研究）",
-        "出色的内容创作与数字化营销能力（制作18个视频推介材料，播放量300-1000次，契合Valmontis媒体播客发展需求）"
-      ],
-      "matched_keywords": [
-        "Stratégie Patrimoniale",
-        "Investissements",
-        "Développement commercial",
-        "Relationnel",
-        "Analyse financière",
-        "Prospection",
-        "Esprit entrepreneurial",
-        "Contenus"
-      ],
-      "missing_keywords": [
-        "Assurance-vie",
-        "Produits structurés",
-        "Immobilier",
-        "Private equity"
-      ],
-      "tailored_headline": "Stage Analyste / Consultant en Stratégie Patrimoniale & Investissement (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial, analyse financière & conseil",
-          "bullets": [
-            "Réalisation de l'analyse financière et opérationnelle d'une base de 186 entreprises pour évaluer la solvabilité, la structure et la viabilité des investissements, combinée à la production de 18 présentations vidéo (300 à 1 000 vues).",
-            "Prospection B2B et identification de cibles à fort potentiel, sécurisant des entretiens de haut niveau et participant activement à la négociation et au suivi de 3 partenariats stratégiques internationaux.",
-            "Coordination de revues commerciales et techniques transverses avec des partenaires institutionnels pour structurer les grilles tarifaires et optimiser les conditions d'investissement."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire en marketing & analyse de marché",
-          "bullets": [
-            "Conduite d'études de marché et d'analyses concurrentielles ciblées, segmentant les profils prioritaires pour optimiser l'acquisition et le ciblage des clients.",
-            "Conception de supports de présentation sur mesure et de tableaux de bord de suivi des conversions, générant 74 visites qualifiées et 11 demandes de consultation approfondie."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en suivi commercial & relation client",
-          "bullets": [
-            "Création d'un outil structuré de suivi des négociations et du pipeline client sur Excel pour assurer une gestion rigoureuse des dossiers et optimiser la conversion commerciale.",
-            "Segmentation des prospects et gestion de comptes institutionnels à travers des contenus ciblés pour renforcer l'engagement et la relation client sur le long terme."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : Modèle de Pricing B2B & Dashboard d'Analyse Financière (EDHEC & EY)",
-          "bullets": [
-            "Construction d'un modèle quantitatif et data-driven d'analyse de rentabilité et d'optimisation tarifaire par segment client (Projet certifié 'Excellent').",
-            "Conception d'un dashboard décisionnel automatisé sur Excel pour le suivi des KPIs financiers et commerciaux, fluidifiant le reporting de gestion."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Comportement Décisionnel & Négociation Stratégique (NUS)",
-          "bullets": [
-            "Analyse approfondie des moteurs décisionnels des parties prenantes et des stratégies de négociation pour structurer des propositions de valeur et des accords gagnant-gagnant."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-20T07:47:15.330Z"
-    },
-    {
-      "id": "2527550971",
-      "title": "Sales / Account Executive B2B – Startup IA & Fintech – Stage (H/F)",
-      "company": "Apana.ai",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/sales-account-executive-b2b-%E2%80%93-startup-ia-fintech-%E2%80%93-stage-h-f-at-apana-4504339321",
-      "posted_at": "2026-12-19T09:12:30",
-      "employment_type": "INTERN",
-      "description": "Chez Apana, nous avons une ambition : transformer la manière dont les professionnels du patrimoine travaillent grâce à l’intelligence artificielle. Nous développons une suite de logiciels et d’agents IA qui accompagne les conseillers en gestion de patrimoine, les banques privées et les institutions financières dans leur quotidien. Préparer un rendez-vous client, analyser une situation patrimoniale, réaliser des simulations, automatiser un compte rendu ou encore produire des documents réglementaires… Autant de sujets sur lesquels nous intervenons. Avec la reprise de Capital Explorer et le développement de nos agents IA, Apana entre dans une nouvelle phase de son développement. Et pour accélérer notre croissance commerciale, nous recherchons notre prochain stagiaire Sales. 🚀 Le rôle 📅 Dès que possible, janvier ou février 2027, démarrage flexible Tu veux apprendre à vendre une solution d’intelligence artificielle, décrocher tes propres rendez-vous, réaliser tes démonstrations et signer tes premiers clients ? Chez Apana, tu vas découvrir l’intégralité du cycle de vente B2B SaaS, directement aux côtés d’Alix, notre Head of Sales, et des fondateurs. Tu évolueras sur un marché exigeant, face à des professionnels de la finance, avec des produits qui répondent à des problématiques concrètes. Notre objectif est de te faire progressivement gagner en autonomie jusqu’à te permettre de gérer tes propres opportunités commerciales. 🎯 Tes missions 1. Prospection et développement commercial Identifier et cibler de nouveaux prospects. Prospecter par téléphone, e-mail et LinkedIn. Construire des campagnes de prospection avec l’équipe. Décrocher des rendez-vous qualifiés. Tester et améliorer nos approches commerciales. 2. Qualification des prospects entrants Traiter les demandes générées par nos actions marketing et commerciales. Comprendre les besoins, les outils et les problématiques des prospects. Identifier les solutions Apana les plus pertinentes. Accompagner les professionnels dans leur découverte de l’IA. 3. Démonstrations et vente Préparer et participer aux rendez-vous commerciaux. Réaliser progressivement tes propres démonstrations. Construire un argumentaire adapté à chaque interlocuteur. Apprendre à répondre aux objections et à négocier. 4. Closing et suivi commercial Préparer et envoyer les propositions commerciales. Relancer tes prospects. Suivre tes opportunités jusqu’à la signature. Piloter ton activité commerciale dans HubSpot. 5. Participation à la stratégie commerciale Faire remonter les besoins et les retours du terrain aux équipes produit. Participer à l’amélioration de nos méthodes de vente. Proposer et expérimenter de nouvelles idées d’acquisition. Pourquoi nous rejoindre ? Un cycle de vente complet. De la première prise de contact à la signature du client. De vraies responsabilités. Tes propres rendez-vous, tes démonstrations et tes opportunités commerciales. Un accompagnement de proximité. Tu travailleras directement avec Alix, Head of Sales, Tristan, CEO, et Nicolas, COO. Une immersion dans l’IA. Tu découvriras comment vendre des solutions d’intelligence artificielle appliquées à un métier complexe. Une expérience entrepreneuriale. Tu participeras concrètement au développement d’une startup et à la construction de son organisation commerciale. À la fin de ton stage, notre ambition est que tu aies acquis les compétences fondamentales d’un Account Executive B2B SaaS. Le profil idéal Tu es en fin d’études en école de commerce, à l’université ou dans une formation équivalente. Tu te reconnais dans les qualités suivantes : Tu as le goût du challenge et une véritable envie de vendre. Tu es à l’aise à l’oral et tu n’as pas peur de décrocher ton téléphone. Tu sais écouter, poser les bonnes questions et convaincre. Tu es persévérant(e) et tu sais rebondir après un refus. Tu es curieux(se), organisé(e) et autonome. Tu t’intéresses à l’entrepreneuriat, à l’IA et aux nouvelles technologies. Tu as envie d’apprendre vite et de prendre des responsabilités. Une première expérience commerciale ou des connaissances en finance et en gestion de patrimoine sont un plus. Ce qui fera la différence ? Ton énergie, ta capacité d’apprentissage et ton envie de progresser. 1. Premier échange Avec Alix, Head of Sales, ou Nicolas, COO, pour découvrir ton parcours, tes motivations et tes ambitions professionnelles. 2. Cas pratique commercial Une mise en situation pour évaluer ta capacité à prospecter, comprendre les besoins d’un client, prés",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Sales / Business Development",
-      "match_score": 92,
-      "match_summary": "候选人在新能源展会及教育机构中展现出极强的 B2B 拓客、现场破冰与客户关系跟进能力，完美契合 Apana.ai 对于 SaaS 销售与主动开发（Prospection）的核心诉求。",
-      "strengths": [
-        "具备真实高强度的 B2B 拓客实战经验（EnerGaïa 零预约破冰并成功约见 EDF 等目标客户）",
-        "精通 Excel 客户跟进及谈判管道管理，具备极强的组织与结构化推进能力",
-        "EDHEC 商科背景与人工智能/数字化工具（AI workflow）高度契合初创企业基因"
-      ],
-      "matched_keywords": [
-        "prospection",
-        "B2B",
-        "rendez-vous",
-        "cycle de vente",
-        "autonomie",
-        "négociation",
-        "relation client"
-      ],
-      "missing_keywords": [
-        "HubSpot",
-        "SaaS",
-        "démonstrations"
-      ],
-      "tailored_headline": "Stage Business Development & Sales B2B (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & conseil",
-          "bullets": [
-            "Prospection B2B terrain au salon EnerGaïa sans rendez-vous préalable : segmentation rapide des leads et ciblage d'EPC majeurs (SPIE, EDF) pour décrocher 3 rendez-vous qualifiés avec des responsables marketing.",
-            "Coordination de revues commerciales et techniques avec 3 fournisseurs pour structurer l'offre, et suivi de 3 partenariats internationaux (1 contrat signé, 2 accords-cadres/NDA en revue).",
-            "Analyse financière et opérationnelle d'une base de 186 entreprises et production de 18 présentations vidéo (300 à 1 000 vues) pour soutenir la stratégie d'acquisition."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing",
-          "bullets": [
-            "Études de marché et cartographie de 5 segments cibles pour optimiser l'approche commerciale et l'acquisition de prospects.",
-            "Conception de supports de présentation et suivi des conversions via tableau de bord, générant 74 visites qualifiées et 11 demandes de consultation."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & suivi commercial",
-          "bullets": [
-            "Création d'un outil structuré de suivi des négociations sur Excel (profils, comptes rendus, dates de contact), assurant une gestion rigoureuse du pipeline client sans perte de leads.",
-            "Segmentation des prospects et gestion des comptes institutionnels pour renforcer l'engagement et stimuler la conversion commerciale."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": [
-            "Construction d'un modèle de pricing B2B data-driven et d'analyse de l'élasticité prix pour optimiser la rentabilité par segment (Projet certifié \"Excellent\").",
-            "Conception d'un Dashboard automatisé sur Excel pour le suivi des KPIs commerciaux, fluidifiant le pilotage et la prise de décision."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": [
-            "Analyse des biais cognitifs et des moteurs décisionnels dans les négociations commerciales pour structurer des propositions à valeur partagée et des accords gagnant-gagnant."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-20T07:47:15.330Z"
-    },
-    {
-      "id": "2527795946",
-      "title": "Stage de fin d’études – Consultant Explorateur Santé H/F",
-      "company": "Alcimed",
-      "location": "Fresnes, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-de-fin-d%E2%80%99%C3%A9tudes-%E2%80%93-consultant-explorateur-sant%C3%A9-h-f-at-alcimed-4504357564",
-      "posted_at": "2026-12-19T15:29:46",
-      "employment_type": "INTERN",
-      "description": "Qui sommes-nous ? Fondée en 1993, ALCIMED a pour vocation d’explorer et développer les terres inconnues. Nous accompagnons les industriels dans les enjeux d’innovation et le développement de nouveaux marchés à l’international, dans divers secteurs comme la santé, l’environnement, l’énergie, l’aéronautique/spatial/défense, … Notre équipe de plus de 180 explorateurs est répartie dans 6 camps de base à travers le monde, en Europe et aux États-Unis. Notre ambition ? Continuer à explorer de nouveaux territoires et faire grandir notre équipe d’explorateurs ! Rejoignez-nous et aidez-nous à construire le monde de demain ! Stage de fin d’études à pourvoir dans le domaine de : La santé à Paris Vos missions Intégré(e) dans une équipe et sous la supervision d’un Responsable de mission, vous êtes en charge de : Conduire des investigations via la réalisation d’analyses documentaires, la conduite d’entretiens avec des experts, la réalisation de visite sur site ou encore l’animation de groupes de travail ; Formaliser des analyses et recommandations stratégiques dans des livrables aux formes innovantes ; Entretenir un lien privilégié avec nos clients, le plus souvent des directeurs Innovation, R&D, Stratégie ou Marketing de grands groupes français et internationaux ; Soutenir nos actions de développement et de communication. Vous êtes formé(e) à nos méthodologies et bénéficiez de l’expérience de nos Consultants en France et à l’international Votre profil Vous êtes en dernière année d’une grande école d’ingénieur ou de commerce ou finalisez un Mastère Spécialisé / vous avez un parcours scientifique Vous êtes passionné(e) par les sciences, l’innovation et les nouvelles technologies ; Vous parlez couramment français et anglais ; Qualités recherchées : curiosité, ambition, bon relationnel, rigueur, goût pour le travail en équipe. Alcimed offre à toutes et tous les mêmes opportunités d’accès à l’emploi sans distinction de sexe ou de handicap.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Strategy / Consulting",
-      "match_score": 90,
-      "match_summary": "候选人教育背景高度契合（EDHEC Grande École），具备丰富的战略咨询、B2B调研及访谈经验（中广核欧洲能源与NUS科研项目），法语流利且对创新与战略分析充满热情，完美匹配Alcimed的咨询顾问实习岗位要求。",
-      "strengths": [
-        "EDHEC 顶尖商科背景与战略分析能力，高度契合咨询行业要求",
-        "具备扎实的定性/定量调研经验（如市场分析、专家访谈、企业尽调与行业报告撰写）",
-        "双语优势（法语流利/英语C1），出色的跨文化沟通与项目管理能力"
-      ],
-      "matched_keywords": [
-        "grande école",
-        "stratégie",
-        "innovation",
-        "analyses documentaires",
-        "entretiens",
-        "recommandations stratégiques",
-        "français",
-        "anglais",
-        "travail en équipe"
-      ],
-      "missing_keywords": [
-        "secteur de la santé",
-        "terres inconnues"
-      ],
-      "tailored_headline": "Stagiaire Consultant / Business Development & Stratégie (6 mois) | EDHEC PGE | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & conseil",
-          "bullets": [
-            "Conduite d'investigations de marché et d'analyses financières et opérationnelles (base de 186 entreprises) pour évaluer la viabilité de projets stratégiques.",
-            "Animation de réunions transverses et coordination d'entretiens et d'échanges avec des acteurs clés pour structurer des partenariats et des offres de valeur.",
-            "Formalisation de livrables et de présentations stratégiques (18 vidéos de pitch) à fort impact pour des investisseurs internationaux."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing",
-          "bullets": [
-            "Réalisation d'études de marché cible et d'analyses concurrentielles approfondies, cartographiant les segments prioritaires pour de nouveaux marchés.",
-            "Conception de supports de présentation stratégiques et de contenus ciblés pour optimiser l'engagement et l'acquisition."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & suivi commercial",
-          "bullets": [
-            "Création d'outils structurés de suivi et analyse rigoureuse des besoins clients pour optimiser les processus de prospection et de reporting.",
-            "Gestion de comptes et création de contenus ciblés pour renforcer la notoriété de la marque auprès de publics institutionnels."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": [
-            "Analyse quantitative et qualitative de marchés et construction de modèles data-driven pour optimiser la stratégie et la rentabilité (Projet certifié 'Excellent').",
-            "Conception d'outils de synthèse et de tableaux de bord pour fluidifier la prise de décision stratégique."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": [
-            "Analyse des moteurs décisionnels et des dynamiques d'acteurs en contexte complexe afin de structurer des recommandations et des accords à forte valeur ajoutée."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-20T07:47:15.330Z"
-    },
-    {
-      "id": "2527551464",
-      "title": "Project Assistant",
-      "company": "Association Esthétique de l'Est",
-      "location": "Fresnes, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/project-assistant-at-association-esth%C3%A9tique-de-l-est-4504356086",
-      "posted_at": "2026-12-19T11:51:44",
-      "employment_type": "INTERN",
-      "description": "Organization: Association Esthétique de l'Est (EDE) Location: Paris, France (Hybrid – On-site and Remote) Duration: 1–2 months Period: January–February 2027 Type: Short-term Internship (Convention de stage required) About QIANKUN 2027 QIANKUN is an international contemporary art exhibition organized by Association Esthétique de l'Est (EDE) in Paris. Under the theme “Gender: Yin, Yang and the Diversities of Life”, the 2027 edition brings together artists from around the world to explore gender, identity, diversity and the relationships between humans and the living world. Having received over 300 applications from more than 60 countries and regions, QIANKUN 2027 offers an opportunity to participate in an international cultural project and gain hands-on experience in art event management and international cultural exchange. Key Responsibilities Project Coordination: Assist with the planning, coordination and implementation of QIANKUN 2027. Artist Relations: Communicate with selected international artists, follow up on submissions and collect exhibition materials. Exhibition Management: Support artwork logistics, installation preparation and on-site exhibition coordination. Communication & Promotion: Assist in preparing communication materials and promoting the exhibition across digital platforms and social media. Event Organization: Participate in the preparation and coordination of the opening reception and related activities. Administrative Support: Assist with project documentation, scheduling and general organizational tasks. Candidate Profile Strong interest in contemporary art, cultural events and international exchange. Excellent organizational and communication skills. Ability to work independently, take initiative and manage multiple tasks. Comfortable working in an international and multicultural environment. Previous experience in event management, communications or the cultural sector is a plus. Available for a short-term internship of 1–2 months. Language Requirements Proficiency in at least one of the following languages: English, French or Chinese. Good command of two or more of these languages is a strong advantage. Fluency in all three languages is a plus. What We Offer Hands-on experience in organizing an international contemporary art exhibition in Paris. The opportunity to work with artists and cultural professionals from different countries. Practical experience in project management, artist relations, exhibition coordination and cultural communication. A hybrid working arrangement combining remote work and on-site activities in Paris. Meal provision and transportation allowance for on-site working days, subject to applicable arrangements. A collaborative and multicultural working environment. Practical Information Duration: 1–2 months. Period: January–February 2027. Location: Paris 9th arrondissement, with remote working arrangements. On-site participation: Particularly important during the exhibition preparation and public exhibition period (15–27 February 2027). Internship type: Unpaid internship. A valid convention de stage issued by an educational institution and signed by all relevant parties is mandatory. How to Apply Interested candidates are invited to send their CV and a brief cover letter to: info@asso-ede.com Email subject: Application – QIANKUN 2027 Project Assistant Join us in bringing an international artistic dialogue to Paris!",
+      "description": "Company Description Proposal is the fastest-growing Muslim matchmaking app that bring people together in real life events, designed to be highly interactive and results-oriented on both the App Store and Play Store. The company is based on the West Coast in Vancouver, British Columbia, Canada, and is known for its energetic, motivated, and diverse team. Proposal values people from various backgrounds and ethnicities, and considers its employees the foundation and strength of its business model. The culture emphasizes collaboration, innovation, and work-life balance, with team members who enjoy outdoor activities such as hiking, camping, and snow sports when they are not working. Role Description This is a temporary, freelance, on-site Event Organizer role based in Paris. The Event Organizer will plan, coordinate, and execute a variety of brand-related events, including community gatherings, promotional activities, and user-focused engagement events. Responsibilities include developing event concepts aligned with the app’s mission, managing logistics such as venues, vendors, and schedules, and ensuring high-quality experiences for attendees. The role involves working closely with marketing and sales teams, handling on-site coordination, overseeing event budgets and timelines, and gathering feedback to continuously improve future events. Qualifications Candidates should possess strong Event Planning and Event Management skills to design, organize, and deliver successful events. Candidates should possess excellent Communication and Customer Service skills to interact effectively with attendees, partners, and internal teams. Candidates should possess Sales and relationship-building skills to support event-related promotions, partnerships, and lead generation. Ability to manage multiple events and tasks simultaneously, with strong organizational and time-management skills. Experience in coordinating events in Dubai or the broader region is an asset. Comfort working in a fast-paced, culturally diverse environment and collaborating across teams. Formal education in Event Management, Marketing, Hospitality, or a related field is preferred but not mandatory. Fluency in English is required; knowledge of Arabic or other regional languages is a plus.",
       "language": "en",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Project Management",
-      "match_score": 90,
-      "match_summary": "候选人的项目管理、跨文化沟通以及多语言优势与该艺术展项目助理岗位高度契合，EDHEC在校身份和Convention de stage完全满足要求。",
-      "strengths": [
-        "具备扎实的国际化项目协调与跨部门沟通经验，曾在新能源展会与跨国机构中独立统筹复杂任务",
-        "精通英语、法语与中文，完美契合国际当代艺术展的多语言环境与艺术家联络需求",
-        "具备出色的组织、数字营销及文档管理能力，能高效推进活动落地与宣传"
-      ],
-      "matched_keywords": [
-        "Project Coordination",
-        "Artist Relations",
-        "Communication & Promotion",
-        "Event Organization",
-        "International Environment",
-        "Convention de stage"
-      ],
-      "missing_keywords": [
-        "Contemporary art",
-        "Exhibition management"
-      ],
-      "tailored_headline": "Seeking Project Management / Cultural Event Internship (1-2 Months) | Available January 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Business Development & Project Coordination Intern",
-          "bullets": [
-            "Coordinated cross-functional workflows and stakeholder communication across international teams to drive project execution and commercial partnership agreements.",
-            "Managed on-site B2B outreach and partner relations at international trade shows, demonstrating strong interpersonal skills and independent problem-solving.",
-            "Produced professional presentation decks and digital communication materials, enhancing project visibility and engagement."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Marketing & Event Communication Intern",
-          "bullets": [
-            "Designed targeted promotional copy, visual communication assets, and digital campaigns across multiple audience segments.",
-            "Monitored engagement metrics using structured tracking dashboards to optimize outreach performance and communication impact."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Brand Promotion & Client Pipeline Intern",
-          "bullets": [
-            "Maintained structured tracking systems for institutional accounts and client communications to ensure seamless operational coordination.",
-            "Managed digital communication channels and produced targeted editorial content to strengthen audience engagement and brand awareness."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": false,
-          "title": "Strategic Project: EasySales – B2B Pricing & Decision Support Dashboard (EDHEC & EY)",
-          "bullets": []
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Research Project: Organizational Behavior in Stakeholder Communication (National University of Singapore)",
-          "bullets": [
-            "Analyzed stakeholder decision-making drivers and communication dynamics in multicultural settings to structure effective collaborative agreements."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-20T07:47:15.330Z"
-    },
-    {
-      "id": "2527552110",
-      "title": "Stage – Assistant(e) Retail Merchandising Maroquinerie et Souliers (F/H)",
-      "company": "GIVENCHY",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-assistant-e-retail-merchandising-maroquinerie-et-souliers-f-h-at-givenchy-4488147541",
-      "posted_at": "2026-12-19T09:40:11",
-      "employment_type": "INTERN",
-      "description": "Intégré(e) au sein du Département Merchandising Monde, vous assisterez les Merchandisers sur le suivi de la performance produits (tous marchés et toutes catégories : Maroquinerie et Chaussures – Homme & Femme). Vos problématiques seront multiples et vos interlocuteurs variés (Merchandisers en zone, Collection Merchandisers, Visual Merchandisers, Supply Chain…). Job Responsibilities Support pendant les Périodes de Collection/Showrooms : Support sur la stratégie d’assortiment des Collections dans le Réseau Retail (dont E-Commerce) et sur la présentation aux régions Réalisation et coordination des outils d’achats Support sur les analyses des achats pendant et après le Showroom Réalisation des analyses nécessaires au pilotage des achats et de la performance des catégories sur le réseau Retail : Analyse hebdomadaire et saisonnière de la performance des produits au niveau mondial ainsi que par région, sur chaque catégorie de produit Réalisation de nombreuses analyses ad hoc variées afin d’aller plus dans le détail sur certaines lignes ou familles de produits Support sur les outils de lancement des collections (Calendriers de Lancements, suivi des livraisons, rebalancings, reorders, etc) Participation aux réunions hebdomadaires avec les régions, collection merchandising, etc Support sur le feedback produits à destination des Collection Merchandisers : Consolidation des feedback des régions sur les collections et produits en cours de saison afin de renforcer le développement des prochaines collections Analyses produits ad hoc Analyses de la concurrence Profile Vous êtes étudiant(e) en master en Ecole de Commerce ou équivalent universitaire. Vous avez une première expérience dans le monde du luxe/de la mode et une forte sensibilité produits. Vous maitrisez Excel. Vous parlez anglais couramment. Vous êtes enthousiaste, passionné(e) par les univers du luxe et de la mode et avez un bon relationnel. Vous êtes autonome et avez un sens de l’initiative, de l'organisation. Vous faites preuve d'aisance et de rigueur avec les données quantitatives et avez un esprit analytique. Givenchy reconnait et recrute tous les talents. Additional Information Convention de stage obligatoire (stage s'inscrivant dans le cursus de préparation d'un diplôme reconnu par l'Etat) Durée du stage : 6 mois Date de démarrage : Janvier 2027 Poste localisé sur Paris au sein de notre Siège situé à Paris 8 (Alma Marceau). GIVENCHY recrute et reconnait tous les talents",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Retail Merchandising / Business Control & Data Analysis",
-      "match_score": 88,
-      "match_summary": "候选人具备 EDHEC 商科背景、扎实的定量分析与 Excel/VBA 建模能力（EasySales 获 Excellent），并且拥有丰富的跨部门沟通与零售/商业数据分析经验。潜在短板在于缺少奢侈品行业直接实习，但其商业敏感度与数据能力高度匹配 Givenchy 零售买货与产品数据分析需求。",
-      "strengths": [
-        "EDHEC 商科背景与扎实的数据分析、Excel 建模与 KPI 仪表盘设计能力",
-        "极强的定量分析与产品组合/定价评估经验（EasySales 项目与 CGN 商业复盘）",
-        "出色的跨部门沟通、全球市场协调与多任务处理能力"
-      ],
-      "matched_keywords": [
-        "Ecole de Commerce",
-        "Excel",
-        "anglais",
-        "analyse de la performance",
-        "analyse des achats",
-        "données quantitatives",
-        "esprit analytique",
-        "suivi des livraisons"
-      ],
-      "missing_keywords": [
-        "luxe",
-        "mode",
-        "maroquinerie et souliers",
-        "showroom"
-      ],
-      "tailored_headline": "Stagiaire Retail Merchandising & Analyse de Performance (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & analyse de données",
-          "bullets": [
-            "Coordination de réunions transverses (commercial, marketing, technique) avec 3 fournisseurs pour structurer les grilles tarifaires, analyser les performances et optimiser les conditions commerciales.",
-            "Constitution et analyse quantitative d'une base de données de 186 entreprises pour évaluer la solvabilité, la viabilité opérationnelle et les tendances de marché.",
-            "Pilotage de projets internationaux, suivi des accords-cadres et consolidation des retours terrain pour adapter l'offre commerciale."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing & analyse de la demande",
-          "bullets": [
-            "Réalisation d'études de marché et d'analyses concurrentielles ciblées, identifiant 5 segments prioritaires pour optimiser la stratégie d'assortiment et de positionnement.",
-            "Conception de tableaux de bord de suivi des performances et des conversions, assurant un reporting quantitatif précis et un suivi des indicateurs clés."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en gestion de projets & suivi commercial",
-          "bullets": [
-            "Création d'un outil structuré de suivi sur Excel (profils, historiques d'échanges, indicateurs de performance) garantissant une visibilité optimale du pipeline et des analyses ad hoc.",
-            "Segmentation fine des besoins clients et consolidation de reportings réguliers pour améliorer la conversion et piloter l'efficacité des actions."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Modèle de Pricing & Dashboard d'Analyse (EDHEC & EY)",
-          "bullets": [
-            "Analyse quantitative et qualitative de l'élasticité prix et construction d'un modèle de pricing B2B data-driven pour optimiser la rentabilité par segment de produits (Projet certifié \"Excellent\").",
-            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers pour fluidifier le pilotage et le reporting."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": [
-            "Analyse des données comportementales et des moteurs décisionnels dans les négociations pour structurer des propositions à valeur partagée."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-20T07:47:15.330Z"
-    },
-    {
-      "id": "2527554439",
-      "title": "Stage Mars 2027 – Assistant Relation Client (F/H)",
-      "company": "Reworld Media",
-      "location": "France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-mars-2027-%E2%80%93-assistant-relation-client-f-h-at-reworld-media-4502537815",
-      "posted_at": "2026-12-18T16:49:53",
-      "employment_type": "INTERN",
-      "description": "Description de l'entreprise Reworld Media est un groupe média adtech international, premier groupe média thématique en France et le deuxième groupe média sur l’Open Web. À travers plus de 80 marques médias emblématiques couvrant l’ensemble des grands centres d’intérêt du quotidien (Marmiton, Science & Vie, Psychologies, Télé Star, Auto Plus, Grazia, etc.), le groupe informe et fédère chaque mois plus de 33 millions de visiteurs uniques. Positionné au cœur des transformations digitales, Reworld Media s’appuie sur une puissance éditoriale unique, portée par près de 80 millions d’abonnés sur les réseaux sociaux et plusieurs milliards de vues mensuelles sur ses contenus. Le groupe développe également des solutions innovantes de communication et de marketing digital à destination des entreprises, tout en renforçant sa présence dans les nouveaux environnements conversationnels alimentés par l’intelligence artificielle. https://www.reworldmedia.com/ Description du poste STAGE POUR UNE DUREE DE 6 MOIS A COMPTER DU 1ER MARS 2027. Rejoignez la Direction de la Relation Client de Reworld Media Acteur majeur de la presse magazine et digitale en France, Reworld Media accompagne chaque jour plusieurs millions de lecteurs et d'abonnés à travers des marques médias reconnues. Au sein de notre Direction de la Relation Client, nous veillons chaque jour à apporter un service de qualité à nos abonnés, à améliorer leur satisfaction et à développer leur fidélité. Dans ce contexte, nous recherchons un(e) Stagiaire Assistant(e) Relation Client pour accompagner notre équipe dans ses missions quotidiennes et participer à différents projets d'amélioration. Votre mission Intégré(e) à l'équipe Relation Client, vous interviendrez sur des missions variées, à la fois opérationnelles et transverses. Accompagnement de la relation client Prendre en charge le traitement de demandes abonnés complexes remontées par les équipes de relation client B2C et B2B. Assurer le suivi des dossiers nécessitant des échanges avec différents services internes. Assurer le suivi de demandes internes et du courrier reçu au siège. Échanger avec nos partenaires de relation client pour faciliter le suivi des demandes et leur résolution. Participer à l'amélioration de la qualité de service apportée aux abonnés. Suivi et analyse de l'activité Participer au suivi des indicateurs de satisfaction client. Analyser les retours et les réclamations des abonnés pour identifier les sujets récurrents. Participer aux instances sur la qualité avec les prestataires. Proposer des pistes d'amélioration pour simplifier les parcours clients et le travail des conseillers. Participation aux projets de la Relation Client Contribuer à l'amélioration de nos outils et de nos procédures. Participer à la mise à jour des supports et guides destinés aux équipes. Découvrir et contribuer à des projets autour de la digitalisation et de l'intelligence artificielle. Participer aux différents projets d'amélioration de l'expérience client. Profil recherché Vous préparez une formation de niveau Bac +3 à Bac +5, dans les domaines de la relation client, de la communication ou du management. Nous recherchons avant tout une personne débrouillarde, curieuse et impliquée, qui aime comprendre le fonctionnement d'une organisation et découvrir les enjeux d'un service client. Vous n'avez pas nécessairement besoin d'être spécialiste de la relation client : votre motivation, votre capacité à apprendre et votre envie de vous investir feront la différence. Toutefois, une première expérience en relation client serait un plus. Vous êtes reconnu(e) pour : Votre bon relationnel et votre sens du service. Votre curiosité et votre envie d'apprendre. Votre autonomie, votre débrouillardise et votre capacité à prendre des initiatives. Votre rigueur et votre sens de l'organisation. Vos qualités rédactionnelles. Votre aisance avec les outils bureautiques. Ce que nous vous proposons Une immersion au cœur d'une Direction de la Relation Client. Des missions variées mêlant opérationnel, analyse et projets. La découverte des enjeux de la relation client dans l'univers des abonnements presse. Un environnement dynamique qui favorise l'apprentissage, l'autonomie et la prise d'initiative.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Project Management",
-      "match_score": 88,
-      "match_summary": "候选人的项目管理、客户跟进（Oss 搭建 Excel 追踪表）及跨部门协调经历与 Reworld Media 客户关系助理岗位高度契合，展现出色的组织协调与数据分析能力。",
-      "strengths": [
-        "具备从零搭建结构化客户跟进追踪表与管理并行客户管道的实战经验",
-        "EDHEC 商科背景与跨部门沟通能力契合媒体集团运营与项目推进需求",
-        "精通 Excel 数据处理及 AI 工作流，能够高效支持客户满意度分析与工具优化"
-      ],
-      "matched_keywords": [
-        "relation client",
-        "suivi des demandes",
-        "analyse",
-        "projet",
-        "outils",
-        "autonomie",
-        "rigueur",
-        "Excel"
-      ],
-      "missing_keywords": [
-        "gestion de réclamations abonnés B2C/B2B",
-        "instances qualité prestataires"
-      ],
-      "tailored_headline": "Stagiaire Assistant(e) Relation Client & Gestion de Projet (6 mois) | Disponible dès mars 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & projets",
-          "bullets": [
-            "Coordination de réunions transverses (commercial, après-vente, technique) avec 3 fournisseurs pour structurer les grilles tarifaires et suivre les requêtes et contrats partenaires.",
-            "Constitution et analyse de bases de données et réalisation de supports de présentation pour optimiser les processus de suivi et la communication interne/externe."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing & relation bénéficiaires",
-          "bullets": [
-            "Conception de supports de communication ciblés par profil d'audience et suivi des interactions via tableau de bord pour améliorer l'expérience et la satisfaction des utilisateurs.",
-            "Analyse des retours et besoins des segments prioritaires pour optimiser les parcours et générer des consultations qualifiées."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en suivi commercial & relation client",
-          "bullets": [
-            "Création d'un outil structuré de suivi des négociations clients sur Excel (comptes rendus d'entretiens, dates de contact et relances), assurant un suivi rigoureux des requêtes sans perte de leads.",
-            "Segmentation des prospects, gestion des comptes et traitement des demandes pour renforcer la fidélisation et la qualité de service."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Dashboard de Suivi & Optimisation (EDHEC & EY)",
-          "bullets": [
-            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et opérationnels afin de fluidifier le reporting et la prise de décision."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": []
-        }
-      ],
-      "fetched_at": "2026-12-20T07:47:15.330Z"
-    },
-    {
-      "id": "2527674713",
-      "title": "Showroom Assistant Intern 6 months, AWWG, Paris",
-      "company": "Hackett London",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/showroom-assistant-intern-6-months-awwg-paris-at-hackett-london-4502359857",
-      "posted_at": "2026-12-17T11:23:20",
-      "employment_type": "INTERN",
-      "description": "Role overview and responsibilities As a Showroom Assistant Intern, you will support the daily running of the Paris showroom and contribute to an excellent brand experience for clients, partners and internal teams. You will work closely with the showroom and sales teams to help ensure the space is always organised, welcoming and aligned with AWWG standards. Your main responsibilities will include: Assisting with the preparation and upkeep of the showroom before, during and after appointments Welcoming visitors and supporting a professional client experience Helping manage samples, stock and product presentation Supporting the team with administrative and operational tasks Coordinating deliveries, returns and showroom materials when needed Assisting in the organisation of appointments, events and seasonal product presentations Maintaining an orderly, clean and visually appealing showroom environment Required qualifications and experience Currently studying or recently graduated in fashion, business, retail, communications or a related field Availability for a 6-month internship Interest in fashion, retail and showroom operations Good command of French and English; other languages are a plus Strong organisational skills and attention to detail Comfortable using Microsoft Office or similar tools Desired skills and competencies Positive, proactive and hands-on attitude Strong interpersonal and communication skills Ability to work in a fast-paced environment Team spirit and willingness to learn Reliability, flexibility and a strong sense of responsibility Passion for fashion, customer experience and brand image Benefits and perks 6-month internship in Paris Opportunity to gain hands-on experience in a global fashion group Exposure to showroom operations and brand presentation Collaborative environment with learning and development opportunities Experience working with international teams and recognised fashion brands Company culture and values At AWWG, we value passion, collaboration, ownership, innovation, inclusivity and adaptability. We are committed to creating a workplace where different perspectives are welcomed and where every team member can grow and contribute meaningfully. We also place sustainability at the heart of our business, promoting responsible materials, ethical sourcing and inclusive practices across our operations. Application process If this opportunity sounds like the right fit for you, we would love to hear from you. Apply with your CV and any relevant supporting information. If a question arises during the process and the answer is not yet available, candidates will be informed that the information can be provided if they progress to the next stage.",
-      "language": "en",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Project Management / Marketing & Retail Operations",
-      "match_score": 85,
-      "match_summary": "候选人具备EDHEC商科背景、流畅的法英语沟通能力、出色的组织协调与活动/展会现场接待经验（如EnerGaïa展会破冰与客户接待），高度契合Showroom助理实习对运营统筹与客户体验的要求。",
-      "strengths": [
-        "拥有扎实的商科教育背景（EDHEC商科硕士）及优秀的法英双语能力（法语B2流利、英语C1）",
-        "具备出色的线下活动运营、客户接待与跨部门沟通经验（如EnerGaïa展会现场迎宾与商务破冰）",
-        "卓越的组织协调与细节管理能力，熟练运用Microsoft Office及数据看板工具"
-      ],
-      "matched_keywords": [
-        "Showroom",
-        "internship",
-        "Paris",
-        "French",
-        "English",
-        "organizational skills",
-        "Microsoft Office",
-        "client experience",
-        "coordination"
-      ],
-      "missing_keywords": [
-        "fashion industry background",
-        "retail operations"
-      ],
-      "tailored_headline": "Seeking Showroom Assistant / Business Development / Project Management Internship (6 Months) | Available January 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Business Development & Consulting Intern",
-          "bullets": [
-            "Led on-site B2B client outreach and visitor reception at EnerGaïa (France) for client CLOU Electronics, successfully welcoming and securing face-to-face meetings with Marketing Managers from 3 key target companies including EDF.",
-            "Coordinated cross-functional commercial and operational reviews across 3 equipment suppliers to align product presentation and cooperation models, facilitating contract and agreement reviews.",
-            "Managed administrative and operational documentation, ensuring seamless communication and structured follow-ups for international partnership deals."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Marketing Intern",
-          "bullets": [
-            "Designed targeted presentation decks, promotional copy, and visual communication materials tailored to multiple audience segments, ensuring a polished brand presentation.",
-            "Built data tracking dashboards to monitor promotional reach, visitor engagement, and conversion performance, driving 74 qualified visits and 11 consultations."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Brand Promotion & Client Pipeline Intern",
-          "bullets": [
-            "Built a structured Excel client pipeline and negotiation tracker to organize meetings, track follow-up schedules, and maintain an orderly client database.",
-            "Managed institutional accounts and produced tailored editorial content to strengthen brand awareness, audience engagement, and overall brand image."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Strategic Project: EasySales – B2B Pricing & Decision Support Dashboard (EDHEC & EY)",
-          "bullets": [
-            "Designed an automated real-time decision-support dashboard in Excel to track commercial and operational KPIs, streamlining management reporting and workflow efficiency.",
-            "Applied data-driven analysis to evaluate segment performance and optimize commercial presentation standards (Certified 'Excellent')."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "Research Project: Organizational Behavior in Business Negotiation (National University of Singapore)",
-          "bullets": []
-        }
-      ],
-      "fetched_at": "2026-12-20T07:47:15.330Z"
-    },
-    {
-      "id": "2527668251",
-      "title": "Service Civique : Contribuer à la vie associative et la communication fédérale 🦔🌿",
-      "company": "TrouveTaMission.gouv.fr",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/service-civique-contribuer-%C3%A0-la-vie-associative-et-la-communication-f%C3%A9d%C3%A9rale-%F0%9F%A6%94%F0%9F%8C%BF-at-trouvetamission-gouv-fr-4504353700",
-      "posted_at": "2026-12-19T14:09:15",
-      "employment_type": "INTERN",
-      "description": "Mission de service civique proposée par FRANCE NATURE ENVIRONNEMENT. EN QUELQUES MOTS Le/la volontaire participera à l’animation et la vie démocratique de l'association, en favorisant la participation des adhérents aux temps forts, notamment lors de l'Assemblée Générale annuelle, et en participant à la construction des éléments statutaires et à la valorisatsation des activités. VOTRE MISSION DE SERVICE CIVIQUE Objectifs C'est une opportunité de découvrir la plus grande fédération d’associations de protection de la nature et de l'environnement! Cette mission vous offrira un aperçu du fonctionnement des associations qui agissent à toutes les échelles, et de contribuer à l’animation d’un réseau unique! Actions Le/la volontaire sera rattaché.e à la direction du lien fédéral, de la vie associative et de l’éducation, et pourra travailler avec les autres services de la fédération (en particulier le service communication), ainsi que la gouvernance bénévole. Participer à la préparation logistique et conviviale de l’Assemblée générale en lien avec l’association accueillante (FNE Bretagne). Aider à la création de supports de reporting et de communication (rapport d’activité en ligne, vidéos de valorisation, bilans illustrés, etc.) pour valoriser les actions réalisées durant l'année. Contribuer à la construction et la diffusion de la communication interne à la fédération, notamment dans le cadre de l’organisation de l’Assemblée générale. Participer à l’animation de la vie associative et aux activités de la direction du lien fédéral, de la vie associative et de l'éducation. Une appétence pour le monde associatif et les enjeux écologiques serait un plus. Déplacements occasionnels à prevoir. Capacité d’initiative Nous recherchons une personne motivée, organisée, et qui aime travailler en équipe et au contact de nombreux.ses interlocuteurices. Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Project Management",
-      "match_score": 78,
-      "match_summary": "候选人具备丰富的内容创作（如视频制作）、跨部门沟通协调及活动组织经验，能够较好对接社团与沟通事务；但由于该岗位实质为政府“志愿服务”（Service Civique），且主要针对青年公益组织，与EDHEC商科学生的常规商业实习定位略有偏差，部分薪资及身份条件需注意。",
-      "strengths": [
-        "具备视频制作与线上报告等宣传物料创作经验，高度契合JD中的沟通与价值传播需求",
-        "拥有跨部门协作与组织协调能力，能够适应联络内外部不同利益相关者的工作环境"
-      ],
-      "matched_keywords": [
-        "communication",
-        "animation",
-        "vidéos de valorisation",
-        "organisation",
-        "travail en équipe"
-      ],
-      "missing_keywords": [
-        "monde associatif",
-        "enjeux écologiques",
-        "service civique"
-      ],
-      "tailored_headline": "Stagiaire en gestion de projet, communication & animation de réseaux (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & communication de projet",
-          "bullets": [
-            "Coordination de réunions transverses et pilotage de la communication de projet, incluant la production de 18 présentations vidéo de valorisation (300 à 1 000 vues chacune).",
-            "Participation active à l'organisation d'événements et de salons professionnels (EnerGaïa), assurant l'accueil, la communication ciblée et le suivi des relations partenaires."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire en marketing & création de supports de communication",
-          "bullets": [
-            "Conception de supports de présentation, de contenus visuels et de communication ciblée par profil d'audience pour animer la communauté et valoriser les activités de la plateforme.",
-            "Suivi des indicateurs d'engagement et de participation via un tableau de bord, générant 74 visites qualifiées et 11 demandes de consultation."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & animation des réseaux",
-          "bullets": [
-            "Création d'un outil structuré de suivi et de gestion des relations pour assurer une communication régulière et un accompagnement personnalisé des différents interlocuteurs.",
-            "Animation des comptes institutionnels et création de contenus éditoriaux ciblés pour renforcer la notoriété, l'engagement et la vie associative de la marque."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": false,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": [
-            "Analyse quantitative et qualitative et construction d'un modèle data-driven pour optimiser la performance et la rentabilité par segment.",
-            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs pour fluidifier le reporting et la prise de décision."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation (NUS – Singapour)",
-          "bullets": [
-            "Analyse des dynamiques relationnelles et des moteurs décisionnels des parties prenantes afin de structurer des propositions d'accords gagnant-gagnant."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-20T07:47:15.330Z"
-    },
-    {
-      "id": "2527668608",
-      "title": "Service Civique : Promouvoir l’engagement citoyen.",
-      "company": "TrouveTaMission.gouv.fr",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/service-civique-promouvoir-l%E2%80%99engagement-citoyen-at-trouvetamission-gouv-fr-4503994825",
-      "posted_at": "2026-12-18T14:09:13",
-      "employment_type": "INTERN",
-      "description": "Mission de service civique proposée par Fédération Française des Clubs pour l'UNESCO. EN QUELQUES MOTS Cette mission vise à promouvoir l’engagement des jeunes citoyens en France et à l'international et à animer un dialogue avec la société civile afin de valoriser et encourager ces valeurs de l’UNESCO que sont le dialogue interculturel, la culture de la paix et le développement durable. VOTRE MISSION DE SERVICE CIVIQUE Objectifs La Fédération Française des Clubs pour l'Unesco a pour but de promouvoir la paix par l'éducation populaire. Nous fédérons des associations et des Clubs Unesco sur le territoire national et avons des projets internationaux. Actions Rédaction de fiches pédagogiques et de plaidoierie de droits humains Participer à l'organisation d'événements Participer à du montage de projets internationaux Conception et suivi de Magazines, Concours, Chroniques sur les droits humains Participer au Conseil des jeunes de la FFCUNESCO Participer à l'animation du réseau et à la rencontre d'autres organisations de la société civile Capacité d’initiative Les volontaires seront amenés à être force de proposition et polyvalents. Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Project Management / Communication",
-      "match_score": 78,
-      "match_summary": "候选人具备优秀的法语背景（法语专业+EDHEC）和跨文化沟通能力，非常契合 UNESCO 框架下的国际化与教育推广背景。过往经历中的展会组织、内容创作及多方协调经验可直接迁移至该岗位的活动策划与网络维护任务中。",
-      "strengths": [
-        "语言与跨文化背景：法语专业背景及在法留学经历，完全胜任法语文案与国际项目沟通",
-        "项目执行与协调能力：在 CGN 期间有成功的展会外联与多方供应商协调经验"
-      ],
-      "matched_keywords": [
-        "organisation d'événements",
-        "montage de projets",
-        "animation du réseau",
-        "conception de supports",
-        "dialogue interculturel"
-      ],
-      "missing_keywords": [
-        "droits humains",
-        "éducation populaire",
-        "plaidoyer"
-      ],
-      "tailored_headline": "Étudiante à l'EDHEC (PGE) | Passionnée par l'engagement citoyen et le dialogue interculturel | Disponible pour un stage de 6 mois dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en Développement de Projets & Coordination",
-          "bullets": [
-            "Représentation et prospection active lors du salon EnerGaïa : identification de partenaires clés (EDF, SPIE) et animation du dialogue avec des responsables marketing pour promouvoir des solutions énergétiques durables.",
-            "Coordination de réunions transverses entre partenaires internationaux (fournisseurs chinois et clients européens) pour structurer des accords-cadres et assurer le suivi des engagements contractuels.",
-            "Production de supports de communication vidéo (18 présentations) pour valoriser des opportunités d'investissement, générant jusqu'à 1 000 vues par contenu."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire Marketing & Communication",
-          "bullets": [
-            "Analyse de segments cibles au sein de l'Université Hohai pour adapter les messages de promotion d'une plateforme éducative internationale auprès de 5 profils étudiants distincts.",
-            "Conception de supports visuels et rédaction de contenus promotionnels ciblés, ayant généré 74 visites qualifiées et 11 consultations approfondies sur la plateforme."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire Promotion de la Marque & Animation de Réseau",
-          "bullets": [
-            "Gestion et animation des comptes institutionnels sur les réseaux sociaux pour renforcer la notoriété de la marque et l'engagement de la communauté via des contenus éditoriaux ciblés.",
-            "Optimisation du suivi des relations partenaires via la création d'un outil Excel structuré, garantissant une réactivité maximale dans les échanges et le développement du réseau."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation (NUS)",
-          "bullets": [
-            "Étude des dynamiques de décision et des leviers de dialogue interculturel pour structurer des propositions à valeur partagée et favoriser des accords durables entre parties prenantes."
-          ]
-        },
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": [
-            "Conception d'un outil automatisé de suivi de KPIs pour fluidifier le reporting et optimiser la gestion de projets complexes."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-20T07:47:15.330Z"
-    },
-    {
-      "id": "2527668250",
-      "title": "Service Civique : Accompagner le mentorat de jeunes motivés issus de territoires fragiles en Ile-de-France",
-      "company": "TrouveTaMission.gouv.fr",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/service-civique-accompagner-le-mentorat-de-jeunes-motiv%C3%A9s-issus-de-territoires-fragiles-en-ile-de-france-at-trouvetamission-gouv-fr-4504348807",
-      "posted_at": "2026-12-19T14:09:19",
-      "employment_type": "INTERN",
-      "description": "Mission de service civique proposée par Télémaque. EN QUELQUES MOTS 8 mois d'engagement aux côtés de Télémaque, association pionnière de l'égalité des chances ! Une mission pour accompagner des collégiens et lycéens en mentorat et co-construire les activités de Télémaque en Ile-de-France ! VOTRE MISSION DE SERVICE CIVIQUE Objectifs Une mission d'engagement citoyen concret au service de l’égalité des chances pour les jeunes : l'animation et le suivi des actions de mentorats à destination de collégiens et de lycéens issus de territoires défavorisés en Ile-de-France Actions ⭐ Animation De La Communauté Organiser des rencontres au sein des différents établissements scolaires partenaires Organiser et accompagner les animations collectives et sorties culturelles proposées par l'association Initier une activité civique et citoyenne afin de sensibiliser nos jeunes à l'idée d'engagement ⭐ Accompagnement Des Mentorats Accompagner le trinôme au quotidien dans le bon déroulement du mentorat Aider au suivi des mentorats par la réalisation de bilans réguliers avec les jeunes VOTRE ENVIRONNEMENT Tutorat et accompagnement Le volontaire serait tutoré par un.e chargé.e de mentorat en Ile-de-France, avec l'appui de la responsable du mentorat en Ile-de-France Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Project Management / Social Impact",
-      "match_score": 75,
-      "match_summary": "候选人在青年发展项目、社群活动组织和跨文化沟通方面经验丰富，契合该公益与指导类岗位，但由于该岗位为法国民事服务（Service Civique）而非传统商科实习，且偏向公益教育指导，商业契合度略有差异。",
-      "strengths": [
-        "具备丰富的青年支持与学生社群发展相关实习经历（如 Platform for Youth Employment Development 校园与学生调研）",
-        "出色的活动组织、沟通与跨部门协调能力，曾多次负责宣讲、宣推与社群活动",
-        "流利的法语工作能力（B2级）及EDHEC商科背景，具备良好的项目跟进与落地执行能力"
-      ],
-      "matched_keywords": [
-        "animation",
-        "accompagnement",
-        "jeunes",
-        "Ile-de-France",
-        "mentorat",
-        "suivi"
-      ],
-      "missing_keywords": [
-        "collégyens et lycéens",
-        "service civique",
-        "solidarité"
-      ],
-      "tailored_headline": "Stagiaire en gestion de projet, animation & accompagnement (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & animation de projets",
-          "bullets": [
-            "Représentation de clients et animation de réunions transverses (commercial, marketing, technique) avec des parties prenantes internationales, coordonnant la mise en œuvre de projets.",
-            "Gestion de la communication client, suivi rigoureux des dossiers et production de supports visuels et vidéo engageants (300 à 1 000 vues par support)."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire en marketing & animation de communautés étudiantes",
-          "bullets": [
-            "Réalisation d'études de marché et d'analyses de publics cibles pour identifier les segments prioritaires d'étudiants et adapter les actions d'accompagnement.",
-            "Conception de supports de communication ciblés et suivi de l'engagement des utilisateurs via un tableau de bord, générant 74 visites qualifiées et 11 demandes de consultation."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & suivi des relations",
-          "bullets": [
-            "Création d'un outil structuré de suivi des relations et des entretiens sur Excel pour assurer un suivi personnalisé et régulier sans perte de contact.",
-            "Segmentation des publics et gestion des comptes institutionnels avec la création de contenus ciblés pour renforcer l'engagement de la communauté."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": false,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": []
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation (NUS – Singapour)",
-          "bullets": [
-            "Analyse des dynamiques interpersonnelles, des moteurs décisionnels et des stratégies de communication pour structurer des accompagnements gagnant-gagnant."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-20T07:47:15.330Z"
-    },
-    {
-      "id": "2527673828",
-      "title": "Service Civique : Promouvoir le développement durable auprès des jeunes et du grand public à travers le cinéma.",
-      "company": "TrouveTaMission.gouv.fr",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/service-civique-promouvoir-le-d%C3%A9veloppement-durable-aupr%C3%A8s-des-jeunes-et-du-grand-public-%C3%A0-travers-le-cin%C3%A9ma-at-trouvetamission-gouv-fr-4504347904",
-      "posted_at": "2026-12-19T14:09:11",
-      "employment_type": "INTERN",
-      "description": "Mission de service civique proposée par UN ECRAN POUR LA PLANETE. EN QUELQUES MOTS Rejoignez un festival international de films engagés ! Allez à la rencontre de nouveaux publics, échangez avec les acteurs de l’audiovisuel et de la transition écologique, créez du lien et participez au rayonnement du festival au sein d’une équipe dynamique et engagée. VOTRE MISSION DE SERVICE CIVIQUE Objectifs Sensibiliser de nouveaux publics aux enjeux environnementaux et sociaux grâce à l’audiovisuel, favoriser l’accès à la culture et créer du lien entre les citoyens, les acteurs de la transition écologique et les professionnels du cinéma engagé. Actions Au quotidien, le volontaire participera au rayonnement des actions de sensibilisation du festival et ira à la rencontre de nouveaux publics. Il Sera Amené à Identifier et contacter des associations, établissements scolaires et structures culturelles pour leur faire découvrir les films et actions de sensibilisation du festival. Échanger avec les réalisateurs et les acteurs de la transition écologique afin de valoriser leurs initiatives auprès du public. Participer aux rencontres, projections et événements liés à l’audiovisuel engagé. Contribuer à la mobilisation, à l’accueil et à l’accompagnement des publics lors du festival. Imaginer de nouvelles actions pour sensibiliser davantage de citoyens aux enjeux environnementaux. Le volontaire évoluera au sein d’une équipe dynamique et internationale, tout en développant son aisance relationnelle, sa prise de parole, son autonomie et son esprit d’initiative. VOTRE ENVIRONNEMENT Formations obligatoires proposées communication, commercial, evenementiel Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
-      "language": "fr",
       "is_excluded_category": false,
       "exclude_reason": "",
       "category": "Marketing / Project Management / Partnerships",
-      "match_score": 75,
-      "match_summary": "该岗位为非营利性电影节的志愿服务/项目宣发，候选人在文化活动推广、B2B外联及受众细分方面经验契合，但由于候选人为EDHEC管理学硕士在读且目标为商科实习，此类 Service Civique 岗位在契约类型和职业路径上可能存在错配。",
+      "match_score": 88,
+      "match_summary": "该岗位为线下活动策划与执行（Event Organizer），候选人在市场营销、B2B活动拓展（如EnerGaïa展会破冰约见）及客户关系管理方面经验丰富，英语能力优秀，完美契合JD需求。",
       "strengths": [
-        "具备丰富的展会及线下活动外联与拓展经验（如EnerGaïa展会零预约约见EDF等机构）",
-        "拥有扎实的市场营销细分、受众定位及视频推介内容创作能力"
+        "具备在大型展会（如 EnerGaïa）进行现场破冰、客户拓展及多方沟通的实战经验",
+        "拥有市场营销、用户细分、活动物料制作与转化追踪的背景（Platform for Youth Employment）",
+        "精通多线程任务管理与结构化追踪工具（Excel Tracker），具备优秀的组织与时间管理能力"
       ],
       "matched_keywords": [
-        "sensibiliser",
-        "partenaires",
-        "communication",
-        "événementiel",
-        "relations"
+        "Event Planning",
+        "Event Management",
+        "Communication",
+        "Customer Service",
+        "Sales",
+        "Relationship-building",
+        "Marketing",
+        "Time-management",
+        "English"
       ],
       "missing_keywords": [
-        "cinéma",
-        "audiovisuel",
-        "bénévolat"
+        "Dubai or regional event experience",
+        "Arabic knowledge"
       ],
-      "tailored_headline": "Stage Business Development / Marketing & Gestion de Projet (6 mois) | Disponible dès janvier 2027",
+      "tailored_headline": "Seeking Event Planning / Marketing / Project Management Internship (6 Months) | Available January 2027",
       "tailored_experiences": [
         {
           "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & communication",
+          "role": "Business Development & Event Outreach Intern",
           "bullets": [
-            "Prospection B2B terrain et sensibilisation de nouveaux partenaires lors du salon EnerGaïa, débouchant sur des entretiens avec des responsables et acteurs clés.",
-            "Production de 18 supports vidéo de présentation (300 à 1 000 vues chacun) valorisant des initiatives auprès du public et des partenaires.",
-            "Coordination de réunions transverses et animation de partenariats internationaux dans un environnement multiculturel."
+            "Executed on-site B2B outreach and partner engagement at EnerGaïa trade show (France) with zero pre-booked meetings, segmenting target leads and securing face-to-face meetings with key marketing and industry managers.",
+            "Coordinated cross-functional stakeholder reviews and communication workflows across international equipment suppliers, ensuring seamless project execution and partnership development."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Marketing & Event Promotion Intern",
+          "bullets": [
+            "Conducted target market research and competitor analysis, identifying 5 priority student segments to design tailored promotional concepts and engagement strategies.",
+            "Designed segmented promotional copy, visual communication assets, and managed campaign tracking dashboards that drove 74 qualified platform visits and 11 in-depth consultations."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Brand Promotion & Client Engagement Intern",
+          "bullets": [
+            "Built a structured Excel client engagement and negotiation tracker from scratch to manage parallel communication pipelines, ensuring zero missed follow-ups and optimal customer service.",
+            "Segmented prospects by specific service needs and managed institutional accounts with targeted content to enhance brand awareness and audience engagement."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Strategic Project: EasySales – B2B Pricing & Decision Support Dashboard (EDHEC & EY)",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Research Project: Organizational Behavior in Business Negotiation (National University of Singapore)",
+          "bullets": [
+            "Analyzed stakeholder decision-making drivers and communication dynamics in commercial negotiations to structure value-based engagement proposals and win-win agreements."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-21T08:24:38.704Z"
+    },
+    {
+      "id": "2528282923",
+      "title": "Service Civique : PARIS 🌟 Accompagner l’avenir professionnel des Réfugié·e·s",
+      "company": "TrouveTaMission.gouv.fr",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/service-civique-paris-%F0%9F%8C%9F-accompagner-l%E2%80%99avenir-professionnel-des-r%C3%A9fugi%C3%A9%C2%B7e%C2%B7s-at-trouvetamission-gouv-fr-4503991990",
+      "posted_at": "2026-12-18T14:09:08",
+      "employment_type": "INTERN",
+      "description": "Mission de service civique proposée par KODIKO. EN QUELQUES MOTS Rejoins Kodiko pour une mission de Service Civique solidaire et humaine 💼🌍 ! Accompagne des personnes réfugiées vers l’emploi à travers des ateliers, du suivi individuel et des événements inspirants. Une mission concrète, utile et pleine de sens ! ✨ VOTRE MISSION DE SERVICE CIVIQUE Objectifs Contribuer à l’insertion professionnelle des personnes réfugiées à en facilitant leur accès à l’emploi, tout en valorisant leurs compétences et en favorisant la solidarité et l’engagement citoyen. Actions En Binôme Avec Une Cheffe De Projet, Tu Participes à L’accompagnement De Personnes Réfugiées Vers L’emploi. Au Quotidien, Tu 🤝 Contribues au processus de recrutement des participant·es : premiers contacts, échanges avec les candidat·es, participation aux entretiens de sélection et appui à l’identification des futur·es bénéficiaires du programme. ✨ Collabores à la coordination d’une promotion 📚 Participes à l’organisation et à la facilitation des ateliers et événements 💬 Soutiens les participant·es 🌱 Contribues à des projets transverses : création de ressources pratiques, recherches thématiques (emploi, logement, formation).Contribuer à l’insertion professionnelle des personnes réfugiées à en facilitant leur accès à l’emploi, tout en valorisant leurs compétences et en favorisant la solidarité et l’engagement citoyen. VOTRE ENVIRONNEMENT Formations obligatoires proposées 👉 « Tu bénéficieras du PSC1 et nous t’accompagnons pour choisir et t’inscrire à une formation civique et citoyenne qui t’intéresse. » Tutorat et accompagnement 👉 « Tout au long de ta mission, tu seras accompagné·e par un tuteur qui t’aidera aussi à réfléchir à ton projet d’avenir. » Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management / Social Impact & Partnerships",
+      "match_score": 85,
+      "match_summary": "该岗位为社会服务与项目统筹方向（Service Civique），候选人在B2B沟通、面试甄选、活动组织及跨部门协调方面的丰富经验高度契合岗位对项目协助与候选人跟进的要求。",
+      "strengths": [
+        "具备扎实的面试甄选、候选人/客户跟进与沟通经验",
+        "有丰富的跨部门项目协调及活动组织经验"
+      ],
+      "matched_keywords": [
+        "accompagnement",
+        "entretiens de sélection",
+        "ateliers",
+        "événements",
+        "projet"
+      ],
+      "missing_keywords": [
+        "réfugié·es",
+        "insertion professionnelle"
+      ],
+      "tailored_headline": "Stage Business Development / Gestion de Projet & Social Impact (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & conseil",
+          "bullets": [
+            "Participation active à la prospection, aux entretiens et aux échanges avec des partenaires et parties prenantes clés, assurant un suivi relationnel rigoureux.",
+            "Coordination de réunions transverses et facilitation d'ateliers de discussion pour structurer des projets internationaux et aligner les objectifs."
           ]
         },
         {
           "id": "exp-pyed",
           "role": "Stagiaire au département marketing",
           "bullets": [
-            "Réalisation d'études de marché cible et identification de 5 segments prioritaires pour adapter les actions de sensibilisation.",
-            "Conception de supports de communication ciblés et suivi de l'engagement, générant 74 visites qualifiées et 11 demandes de consultation."
+            "Conception de supports de présentation et animation d'ateliers ciblés par profil pour accompagner les étudiants, générant 74 visites qualifiées et 11 consultations.",
+            "Suivi des conversions et participation à l'organisation d'événements et projets transverses de communication."
           ]
         },
         {
           "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & relation publique",
+          "role": "Stagiaire en promotion de la marque & suivi commercial",
           "bullets": [
-            "Création d'un outil structuré de suivi des publics et partenaires sur Excel pour optimiser la communication et la fidélisation.",
-            "Gestion de comptes institutionnels et création de contenus éditoriaux pour renforcer la notoriété et l'engagement de la marque."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": false,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": [
-            "Analyse quantitative et qualitative et conception d'un Dashboard automatisé sur Excel."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": [
-            "Analyse des dynamiques relationnelles et des moteurs décisionnels pour structurer des propositions axées sur l'échange et la collaboration."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-20T07:47:15.330Z"
-    },
-    {
-      "id": "2527668573",
-      "title": "Service Civique : Ambassadeur·rice Citoyen·ne : Agir contre les discriminations et pour le vivre-ensemble",
-      "company": "TrouveTaMission.gouv.fr",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/service-civique-ambassadeur%C2%B7rice-citoyen%C2%B7ne-agir-contre-les-discriminations-et-pour-le-vivre-ensemble-at-trouvetamission-gouv-fr-4504344945",
-      "posted_at": "2026-12-19T14:09:10",
-      "employment_type": "INTERN",
-      "description": "Mission de service civique proposée par Agis, Note et Innove. EN QUELQUES MOTS Rejoins ANI International pour sensibiliser les jeunes à l'égalité ! Avec l'équipe, tu animes des ateliers ludiques sur différentes thématiques à Paris et en Île-de-France. Une mission de 11 mois pour agir concrètement pour l'inclusion sociale et t'ouvrir au monde. VOTRE MISSION DE SERVICE CIVIQUE Objectifs Réduire les discriminations en sensibilisant les jeunes et en leur donnant des outils pour agir Encourager la participation des jeunes à la vie démocratique Promouvoir une citoyenneté mondiale et solidaire Favoriser l'interculturalité et le vivre-ensemble Développer son esprit critique face au numérique Actions Co-créer et co-animer des ateliers ludiques auprès de différents publics et sur diverses thématiques telles que la Lutte Contre les Discriminations (sexisme, racisme, validisme, LGBTQIA+phobies...), l'Education à la Citoyenneté et à la Solidarité Internationale (droits humains, inégalités, écocitoyenneté, interculturalité...) ou encore sur les dangers du numérique (fakenews, images et vidéos générées par IA, discours de haine en ligne...) Utiliser des méthodes participatives : jeux de rôle, photolangage, débats mouvants, vidéos... Co-développer de nouveaux outils pédagogiques (fiches, jeux, trames d'ateliers...) Participer à l'organisation du Forum « Tous en Campagne Contre les Discriminations » (TCCD) Participer à la mobilisation de bénévoles Tenir des stands lors d'événements associatifs Participer aux réunions avec les partenaires Participer à la valorisation des actions (photos, vidéos, articles, réseaux sociaux...) Découvrir les projets européens de jeunesse (Erasmus+ etc) Capacité d’initiative Tu pourras proposer tes idées d'ateliers, de jeux, d'outils pédagogiques ou de contenus pour les réseaux sociaux, et animer ton propre atelier. VOTRE ENVIRONNEMENT Formations obligatoires proposées Formation interne : animation en éducation populaire, lutte contre les discriminations et ECSI. FCC et PSC1 inclus. Tutorat et accompagnement Tu es accompagné par une tutrice avec des points réguliers et un appui au projet d'avenir. Tu observes, puis co-animes puis animes certaines séquences Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Project Management / Social Impact",
-      "match_score": 75,
-      "match_summary": "该岗位为法国 Service Civique 公益/公民大使项目，主要涉及活动策划、工作坊动画、跨文化教育与青年项目。候选人在跨部门沟通、活动展会统筹、视频制作和多元文化背景方面有较强实力，法语能满足工作需要，但职位本身性质与商科间隔年常规实习略有偏差。",
-      "strengths": [
-        "具备优秀的项目协同、跨部门沟通及大型活动（如 EnerGaïa 展会）统筹经验",
-        "拥有视频制作、内容创作与社交媒体推广能力，高度契合岗位对宣传和数字工具运用的要求"
-      ],
-      "matched_keywords": [
-        "animation",
-        "ateliers",
-        "communication",
-        "événements",
-        "projets"
-      ],
-      "missing_keywords": [
-        "Service Civique",
-        "lutte contre les discriminations",
-        "éducation populaire"
-      ],
-      "tailored_headline": "Stage / Mission en Gestion de Projet, Communication & Événementiel (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & communication de projet",
-          "bullets": [
-            "Représentation d'un client lors du salon EnerGaïa pour engager des échanges avec divers partenaires et mener des actions de sensibilisation et de communication sur site.",
-            "Réalisation de 18 présentations vidéo (300 à 1 000 vues chacune) et coordination de réunions transverses pour structurer des projets internationaux."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire en marketing & animation de projets",
-          "bullets": [
-            "Réalisation d'études de public cible et conception de supports pédagogiques et de communication adaptés à différents segments de jeunes.",
-            "Suivi des actions via tableau de bord, générant 74 visites qualifiées et 11 demandes de consultation approfondie."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & relation publique",
-          "bullets": [
-            "Création d'un outil structuré de suivi des relations et des échanges sur Excel pour assurer une communication fluide et un suivi rigoureux des publics.",
-            "Gestion des comptes institutionnels et création de contenus ciblés pour renforcer la notoriété et l'engagement de la marque."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": false,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard",
-          "bullets": [
-            "Analyse quantitative et qualitative pour optimiser les performances et la structuration de données."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation (NUS)",
-          "bullets": [
-            "Analyse des dynamiques de groupe, des biais cognitifs et des moteurs relationnels afin de structurer des approches de communication collaborative et gagnant-gagnant."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-20T07:47:15.330Z"
-    },
-    {
-      "id": "2527668254",
-      "title": "Service Civique : Participer à l'animation de rue et aux actions dans les espaces publics pour le vivre-ensemble",
-      "company": "TrouveTaMission.gouv.fr",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/service-civique-participer-%C3%A0-l-animation-de-rue-et-aux-actions-dans-les-espaces-publics-pour-le-vivre-ensemble-at-trouvetamission-gouv-fr-4504344946",
-      "posted_at": "2026-12-19T14:09:15",
-      "employment_type": "INTERN",
-      "description": "Mission de service civique proposée par Association d'Education Populaire Charonne Réunion. EN QUELQUES MOTS Accompagné(e) par l'équipe, le (la) volontaire participera aux animations de rue et aux actions de l'AEPCR dans les espaces publics du quartier, en allant à la rencontre des habitants et des familles, en favorisant la participation des filles, et prendra part à la vie de l'association. VOTRE MISSION DE SERVICE CIVIQUE Objectifs Faire vivre l'espace public comme un lieu de rencontre et d'animation pour tous, favoriser l'accès des habitants à une offre culturelle, ludique et éducative de proximité, et faire le lien entre la rue et l'association, dans une démarche d'aller vers. Actions En appui de l'équipe, sans s'y substituer, le (la) volontaire : participe à la préparation et au bon déroulement des animations de rue et des actions dans les espaces publics (places, squares, pieds d'immeubles), à partir de ce que l'association fait déjà ; va à la rencontre des habitants, des enfants, des jeunes et des familles (aller vers) et leur fait découvrir les activités de l'association ; fait le lien entre la rue et l'association : informer, recueillir les idées, inviter à participer ; contribue à des animations ouvertes à tous : jeux, activités ludiques, culturelles et créatives ; contribue à l'inclusion des filles et des jeunes femmes et aux liens entre les générations ; participe aux fêtes et événements de quartier ; prend part aux autres activités : périscolaire, vacances, ludothèque, webradio ; vit l'association : événements, réunions de bénévoles et d'équipe, adhérents, idées. Pas d'encadrement seul(e) de groupe ni de fonction d'animateur. Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Project Management",
-      "match_score": 68,
-      "match_summary": "该岗位为法国民事服务（Service Civique）社区动画与公众活动项目，候选人具备丰富的主动外展沟通（Aller vers）、社群互动和跨文化项目管理经验，但其商科背景偏向企业端，属泛项目管理方向。",
-      "strengths": [
-        "拥有出色的公众沟通、外展破冰及利益相关者管理经验（如 EnerGaïa 展会零预约直接拜访及客户群体拓展）",
-        "具备跨客群沟通、活动策划、信息收集及社群互动能力（Platform for Youth Employment Development 实习经历）"
-      ],
-      "matched_keywords": [
-        "animation",
-        "partenaires",
-        "communication",
-        "événement",
-        "projet"
-      ],
-      "missing_keywords": [
-        "éducation populaire",
-        "espaces publics",
-        "bénévolat"
-      ],
-      "tailored_headline": "Stage Gestion de Projet / Communication & Animation (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & communication de projet",
-          "bullets": [
-            "Prospection de terrain et communication directe avec divers publics et partenaires institutionnels lors du salon EnerGaïa, favorisant les échanges et la présentation d'activités.",
-            "Coordination de réunions et suivi de projets transverses, assurant la bonne transmission de l'information entre les parties prenantes."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire en marketing & animation de projets",
-          "bullets": [
-            "Réalisation d'études de public cible et conception de supports de communication adaptés pour dynamiser l'engagement des participants.",
-            "Suivi des interactions et animation d'espaces d'échange, générant des retours qualifiés et une participation active."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & relation publique",
-          "bullets": [
-            "Mise en place d'un outil de suivi structuré pour optimiser la relation avec les différents publics et assurer un contact régulier.",
-            "Gestion des comptes institutionnels et création de contenus ciblés pour renforcer la visibilité et l'engagement de la communauté."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": false,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": []
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": [
-            "Analyse des dynamiques relationnelles et des leviers d'engagement pour structurer des approches de communication favorisant la collaboration et l'écoute active."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-20T07:47:15.330Z"
-    },
-    {
-      "id": "2527674815",
-      "title": "Service Civique : Chargé.e. de missions opérationnel.le : déploiement d’actions solidaires du RECHO en Ile-de-France",
-      "company": "TrouveTaMission.gouv.fr",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/service-civique-charg%C3%A9-e-de-missions-op%C3%A9rationnel-le-d%C3%A9ploiement-d%E2%80%99actions-solidaires-du-recho-en-ile-de-france-at-trouvetamission-gouv-fr-4503995774",
-      "posted_at": "2026-12-18T15:12:15",
-      "employment_type": "INTERN",
-      "description": "Mission de service civique proposée par LE RECHO. EN QUELQUES MOTS Rejoins le Recho pour agir concrètement contre l'isolement et la précarité par la cuisine et les repas partagés. Tu participeras à l’animation des ateliers de cuisine, de repas solidaires et des communautés de bénévoles, au cœur d'une association engagée sur le territoire francilien. VOTRE MISSION DE SERVICE CIVIQUE Objectifs Lutter contre l'isolement et l'exclusion sociale en créant du lien autour de repas cuisinés ou partagés. Contribuer à une société plus solidaire en mobilisant citoyens, bénévoles et entreprises autour d'actions concrètes d'inclusion en Île-de-France. Actions En binôme avec les chef·fes de projet, tu interviendras sur : Ateliers de cuisine solidaires (production d'aide alimentaire et sensibilisation) : contribuer au bon déroulement des ateliers - préparation en amont, installation et rangement (de la manutention physique pourra ponctuellement être requise), accueil et coordination des participants, veille à la qualité de l'expérience. Tables Des Voisin·es Participer à l'animation des repas solidaires : contribuer à l’organisation et la coordination avec les partenaires, assurer le bon déroulement (logistique, accueil, coordination ) et veiller à la qualité de l'expérience (convivialité, inclusion, respect). Participer à la mobilisation et formation des bénévoles Missions Transverses Participer à l’animation des communautés du Recho en ligne et en présentiel. Contribuer au suivi de l’impact et reporting : collecte des données liées aux actions (participation, profils, fréquence) et proposer des améliorations à partir des retours terrain. VOTRE ENVIRONNEMENT Formations obligatoires proposées La ou le volontaire reçoit à son arrivée un livret d'accueil et suit la formation civique et citoyenne (FCC) et la formation aux premiers secours Tutorat et accompagnement La ou le volontaire est accompagné·e tout au long de la mission par un·e tuteur·rice au sein de l'association. Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Project Management / Social Impact / Coordination",
-      "match_score": 68,
-      "match_summary": "该岗位为法国民事服务（Service Civique）项目，侧重于项目协调、社区运营与活动组织。候选人在商务拓展和项目管理方面经验丰富，能够胜任跨部门沟通与活动协调，但因该岗位性质特殊且申请年龄/身份有限制，综合匹配度适中。",
-      "strengths": [
-        "具备丰富的项目协调与跨部门沟通经验，能够胜任活动现场运营与合作伙伴对接",
-        "拥有数据收集、看板制作与现场执行能力，契合岗位对影响力追踪与活动落地的要求"
-      ],
-      "matched_keywords": [
-        "chef de projet",
-        "partenaires",
-        "animation",
-        "logistique",
-        "reporting",
-        "Île-de-France"
-      ],
-      "missing_keywords": [
-        "restauration solidaire",
-        "bénévolat associatif"
-      ],
-      "tailored_headline": "Stage Assistant.e Chef de Projet & Coordination (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & gestion de projet",
-          "bullets": [
-            "Coordination de réunions transverses et gestion de la logistique relationnelle avec plusieurs partenaires pour structurer des projets opérationnels.",
-            "Prospection de terrain et accueil des interlocuteurs clés lors d'événements majeurs en région française, assurant la qualité de l'expérience et le suivi des échanges."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire en coordination de projets & marketing",
-          "bullets": [
-            "Participation à l'organisation d'actions de sensibilisation et conception de supports de communication ciblés pour mobiliser les publics.",
-            "Suivi des indicateurs d'impact et reporting via des tableaux de bord pour optimiser l'engagement des communautés."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en suivi de projets & animation de communautés",
-          "bullets": [
-            "Mise en place d'outils de suivi structurés pour assurer la coordination, l'accueil et le suivi régulier des parties prenantes sans perte de données.",
-            "Animation de comptes et gestion de la relation avec les publics cibles pour renforcer l'engagement et la notoriété des actions."
+            "Création d'un outil structuré de suivi des interactions (profils, entretiens et relances) assurant un accompagnement personnalisé et sans perte de contacts.",
+            "Gestion des comptes et animation d'échanges ciblés pour renforcer l'engagement et l'insertion des publics cibles."
           ]
         }
       ],
@@ -1120,225 +154,150 @@
         {
           "id": "proj-nus",
           "included": true,
-          "title": "Projet de Recherche : Négociation & Communication Interpersonnelle",
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
           "bullets": [
-            "Analyse des dynamiques relationnelles et des moteurs décisionnels pour structurer des approches inclusives et des accords gagnant-gagnant."
+            "Analyse des interactions et des moteurs décisionnels dans les entretiens et négociations afin de structurer des accompagnements adaptés et des accords gagnant-gagnant."
           ]
         }
       ],
-      "fetched_at": "2026-12-20T07:47:15.330Z"
+      "fetched_at": "2026-12-21T08:24:38.704Z"
     },
     {
-      "id": "2527668509",
-      "title": "Service Civique : Favoriser les animations et la vie sociale auprès des séniors à l'EHPAD Les Jardins de Belleville",
-      "company": "TrouveTaMission.gouv.fr",
+      "id": "2528663447",
+      "title": "Ingénieur amélioration continue",
+      "company": "SNCF Voyageurs",
       "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/service-civique-favoriser-les-animations-et-la-vie-sociale-aupr%C3%A8s-des-s%C3%A9niors-%C3%A0-l-ehpad-les-jardins-de-belleville-at-trouvetamission-gouv-fr-4503497613",
-      "posted_at": "2026-12-17T14:09:18",
+      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-am%C3%A9lioration-continue-at-sncf-voyageurs-4504546150",
+      "posted_at": "2026-12-20T22:05:50",
       "employment_type": "INTERN",
-      "description": "Mission de service civique proposée par OMEG AGE GESTION LES JARDINS DE BELLEVILLE. EN QUELQUES MOTS Au sein de l’EHPAD, vous contribuerez à créer du lien avec les résidents et à encourager leur participation aux activités et aux temps de convivialité. En lien avec l’équipe, vous participerez à la mise en place d’animations et à des actions favorisant leur bien-être et la vie sociale des séniors. VOTRE MISSION DE SERVICE CIVIQUE Objectifs Cette mission contribue à lutter contre l’isolement des personnes âgées en favorisant le lien social et la participation des résidents à la vie collective. Actions Tout au long de votre volontariat, vous serez accompagnée par votre tutrice. Vos Missions Seront De Encourager et inciter les résidents à participer aux animations et aux temps conviviaux de l’établissement ; Participer aux activités et animations proposées, en soutien à l’équipe, et contribuer à créer une ambiance chaleureuse et dynamique ; Proposer et animer ponctuellement des activités ou des temps d’échange autour de vos centres d’intérêt (jeux, mémoire, lecture, musique, numérique, ateliers créatifs…) ; Aller à la rencontre des résidents pour des moments de discussion, des visites conviviales ou des activités en petit groupe afin de lutter contre l’isolement ; Participer à des projets collectifs valorisant la vie des résidents, comme la conception et la réalisation de la Gazette des résident ; Contribuer à l’organisation de moments de convivialité (goûters, temps festifs, sorties avec l’équipe). Capacité d’initiative Vous serez encouragé à proposer de nouvelles activités en fonction de vos intérêts et des attentes des personnes âgées. VOTRE ENVIRONNEMENT Formations obligatoires proposées Vous bénéficierez de la formation civique et citoyenne ainsi que de la formation aux premiers secours. Tutorat et accompagnement Vous serez accompagné tout au long de votre service civique dans vos missions et également dans le développement de votre projet d'avenir. Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
+      "description": "Lieu ? Technicentre de paris nord. Villetaneuse Quand ? des que possible. Description de l'entreprise : SNCF Voyageurs est la société du Groupe SNCF dédiée au transport de voyageurs sur le réseau ferré national français. Elle assure la mobilité quotidienne et longue distance de millions de personnes, en proposant une offre de services variée et accessible. Actrice majeure du transport durable, SNCF Voyageurs s’engage pour la transition écologique et l’amélioration continue de la performance opérationnelle. Rejoindre SNCF Voyageurs, c’est participer à un projet de service public d’envergure, au sein d’équipes pluridisciplinaires et engagées. Description du poste : En tant qu’Ingénieur·e amélioration continue en stage, vous contribuez à l’optimisation des processus opérationnels au sein de SNCF Voyageurs. Au quotidien, vous analysez les flux et indicateurs de performance, identifiez les sources de dysfonctionnement et proposez des actions correctives. Vous participez à la conception et au déploiement de démarches Lean et d’outils méthodologiques, en collaboration avec les équipes terrain et les fonctions support. Vous préparez et animez des ateliers de travail, formalisez les plans d’action et suivez leur mise en œuvre. Ce stage est à temps plein, en présentiel, basé à Paris. Qualifications Compétences en amélioration des processus : maîtrise des méthodes de Process Improvement et des principes d’Operational Excellence. Compétences en ingénierie : connaissances en Industrial Engineering appliquées aux environnements industriels ou de services. Compétences analytiques : solides Analytical Skills pour interpréter des données, élaborer des diagnostics et proposer des optimisations. Compétences en gestion de projet : aptitudes en Project Management pour structurer, planifier et suivre des projets d’amélioration continue. Autres qualifications appréciées : formation en école d’ingénieur ou université (niveau bac+4/5), maîtrise des outils bureautiques et de data visualisation, capacité à travailler en équipe, sens du terrain et bonnes compétences de communication écrite et orale.",
       "language": "fr",
       "is_excluded_category": false,
       "exclude_reason": "",
-      "category": "Project Management",
-      "match_score": 68,
-      "match_summary": "候选人在项目管理、活动策划、跨群体沟通及数字化传播方面具备丰富经验，能够有效支持EHPAD的日常社交与文娱活动；短板在于该岗位属于法国公民志愿服务（Service Civique），而候选人正处于EDHEC管理学硕士间隔年（Année de césure），其求职意向原为6个月企业实习。",
+      "category": "Project Management / Operations",
+      "match_score": 82,
+      "match_summary": "该岗位为SNCF Voyageurs的持续改进工程实习生。候选人具备EDHEC管理学背景、强劲的Excel数据分析、KPI仪表盘设计及跨部门项目统筹经验，高度契合运营优化与项目管理需求，但缺乏纯工程/工业工程学位。",
       "strengths": [
-        "具备出色的跨部门协同、活动策划与社群/项目推广经验（如EnerGaïa展会公关与视频制作）",
-        "拥有良好的沟通能力、客户/社群跟进及多维细分客群的个性化互动经验",
-        "多语言背景（精通中文、英语C1、法语B2），具备优秀的跨文化沟通与同理心基础"
+        "具备EDHEC商科背景与扎实的项目管理、跨部门协同能力",
+        "拥有极强的Excel数据分析、KPI Dashboard搭建与流程优化经验（如EasySales项目）",
+        "擅长现场走访、利益相关方访谈及行动方案落地跟进"
       ],
       "matched_keywords": [
-        "animation",
-        "vie sociale",
-        "activités",
-        "projet",
-        "communication",
-        "soutien"
+        "amélioration continue",
+        "analyse des flux et indicateurs de performance",
+        "gestion de projet",
+        "ateliers de travail",
+        "plan d'action",
+        "outils bureautiques"
       ],
       "missing_keywords": [
-        "bénévolat",
-        "seniors",
-        "service civique",
-        "EHPAD"
+        "Industrial Engineering",
+        "Lean Manufacturing",
+        "école d'ingénieur"
       ],
-      "tailored_headline": "Stagiaire Gestion de Projet / Marketing & Communication (6 mois) | Disponible dès janvier 2027",
+      "tailored_headline": "Stage Amélioration Continue & Gestion de Projet (6 mois) | Disponible dès janvier 2027",
       "tailored_experiences": [
         {
           "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & conseil",
+          "role": "Stagiaire en développement commercial & conseil opérationnel",
           "bullets": [
-            "Coordination de projets transverses et animation de réunions multi-acteurs auprès de partenaires et fournisseurs internationaux.",
-            "Production de 18 supports vidéo engageants (300 à 1 000 vues chacun) favorisant la transmission d'information et la communication externe."
+            "Coordination de réunions transverses et d'ateliers opérationnels avec 3 fournisseurs pour analyser les processus, structurer les grilles de performance et évaluer les modèles de coopération.",
+            "Constitution et analyse de bases de données et d'indicateurs opérationnels (186 entreprises) pour identifier les sources de dysfonctionnement et formuler des diagnostics.",
+            "Suivi rigoureux des plans d'action et des livrables de projets internationaux (1 contrat signé, 2 en cours de revue)."
           ]
         },
         {
           "id": "exp-pyed",
-          "role": "Stagiaire au département marketing",
+          "role": "Stagiaire en marketing opérationnel & analyse de données",
           "bullets": [
-            "Conception de supports de communication ciblés par profil d'audience et animation de la relation avec les publics cibles.",
-            "Suivi et analyse de la participation et de l'engagement des utilisateurs via des tableaux de bord dédiés."
+            "Réalisation d'analyses quantitatives et qualitatives pour cartographier les processus et identifier 5 segments prioritaires.",
+            "Conception de tableaux de bord de suivi (Dashboard) pour monitorer les indicateurs de performance et optimiser l'efficacité opérationnelle."
           ]
         },
         {
           "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & suivi commercial",
+          "role": "Stagiaire en optimisation de processus & suivi de projets",
           "bullets": [
-            "Organisation d'entretiens, animation de réunions d'échange et suivi personnalisé des publics pour renforcer l'engagement et la cohésion.",
-            "Création de contenus éditoriaux ciblés et gestion de la communication institutionnelle pour dynamiser la vie de la communauté."
+            "Création d'un outil structuré de suivi et de pilotage sur Excel (comptes rendus d'ateliers, jalons et indicateurs d'avancement), assurant une traçabilité optimale des flux.",
+            "Animation de la communication interne et institutionnelle pour fluidifier la collaboration entre les parties prenantes."
           ]
         }
       ],
       "tailored_projects": [
         {
           "id": "proj-easysales",
-          "included": false,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": []
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Optimisation de Processus & Dashboard de Pilotage",
+          "bullets": [
+            "Analyse quantitative et qualitative des flux et construction d'un modèle d'optimisation data-driven pour améliorer la performance opérationnelle et la rentabilité.",
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs pour fluidifier le reporting, l'analyse des écarts et la prise de décision."
+          ]
         },
         {
           "id": "proj-nus",
-          "included": true,
+          "included": false,
           "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
           "bullets": [
-            "Analyse des dynamiques relationnelles et des moteurs d'interaction interpersonnelle pour structurer des propositions d'accompagnement adaptées."
+            "Analyse des dynamiques de groupes et des moteurs décisionnels pour structurer des méthodes de résolution de problèmes et des accords collaboratifs."
           ]
         }
       ],
-      "fetched_at": "2026-12-20T07:47:15.330Z"
+      "fetched_at": "2026-12-21T08:24:38.704Z"
     },
     {
-      "id": "2527672184",
-      "title": "Service Civique : (PARIS) mécole maternelle AMIRAUX 18 : Bien-être et progrès scolaire pour chaque enfant",
+      "id": "2528702462",
+      "title": "Service Civique : Accompagnement des personnes en situation de vulnérabilité lors de nos ateliers interculturels",
       "company": "TrouveTaMission.gouv.fr",
       "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/service-civique-paris-m%C3%A9cole-maternelle-amiraux-18-bien-%C3%AAtre-et-progr%C3%A8s-scolaire-pour-chaque-enfant-at-trouvetamission-gouv-fr-4501966896",
-      "posted_at": "2026-12-14T14:09:12",
+      "url": "https://fr.linkedin.com/jobs/view/service-civique-accompagnement-des-personnes-en-situation-de-vuln%C3%A9rabilit%C3%A9-lors-de-nos-ateliers-interculturels-at-trouvetamission-gouv-fr-4499736695",
+      "posted_at": "2026-12-10T18:51:58",
       "employment_type": "INTERN",
-      "description": "Mission de service civique proposée par MINISTERE DE L'EDUCATION NATIONALE . EN QUELQUES MOTS Contribuer au bien-être et au vivre-ensemble des élèves dans le cadre des projets de l'école. Découvrir le fonctionnement d'une école, ses métiers et les spécificités et enjeux de l'éducation prioritaire. Apprendre à s'intégrer à une équipe et à collaborer avec la directrice et les équipes. VOTRE MISSION DE SERVICE CIVIQUE Objectifs Participer à la vie et aux projets éducatifs et pédagogiques de l'école, accompagner les élèves au quotidien (ateliers, sorties sous la responsabilité des enseignants...). Favoriser le bien-être des élèves en renforçant le respect de soi et des autres, l’entraide, la coopération et l'autonomie. Actions La Mission Consiste En Différentes Actions Assister les enseignants pendant les temps de classe : accompagnement d'élèves lors de petits ateliers sous la responsabilité de l'enseignant.e, préparation du matériel, assister les enseignant.es lors d'activités de motricité, de jeux coopératifs... - Participer à l’accompagnement de sorties scolaires sous la responsabilité de l'enseignant.e - Faciliter la transition entre le temps scolaire et les activités périscolaires - Contribuer à l'organisation et à l'animation des fêtes d'école - Participer au bien être des enfants, à l'éveil et aux progrès de chacun, en accord avec les enseignants. - Coopérer avec les accompagnants des élèves en situation de handicap (AESH) pour favoriser l'inclusion Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
+      "description": "Mission de service civique proposée par ELAN INTERCULTUREL. EN QUELQUES MOTS Vous avez entre 16 et 25 ans ? Vous souhaitez vous engager dans un cadre interculturel ? Vous avez envie de vivre une expérience personnelle enrichissante ? Rejoignez dès aujourd'hui Elan Interculturel dans le cadre du Service Civique ! VOTRE MISSION DE SERVICE CIVIQUE Objectifs L'objectif de notre association est de contribuer au dialogue interculturel pour une meilleure expérience de la diversité culturelle. Afin de contribuer à une société plus interculturelle,nous nous engageons dans des projets dont l'objectif est de développer de nouvelles méthodologies d'enseignement Actions Nous Cherchons Des Jeunes Motivé-e-s Pour Se Former Dans Une Ambiance Internationale Au Sein De Notre Association. Vous Serez Amené-e-s à Participer à Nos Activités Formation de professionnel-le-s qui travaillent avec un public ayant eu un parcours de migration Interventions auprès de populations vulnérables en vue d'une bonne intégration Formations internationales Gestion de projets européens Capacité d’initiative Il / elle pourra proposer des idées, adapter certaines activités et faire évoluer la mission selon ses intérêts et les besoins du public. VOTRE ENVIRONNEMENT Formations obligatoires proposées Le volontaire choisira sa formation civique et citoyenne selon ses intérêts, avec un accompagnement sur l’interculturalité et l’engagement. Tutorat et accompagnement Un suivi régulier sera assuré pour soutenir le volontaire dans sa mission, ses apprentissages et la construction de son projet d’avenir. Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
       "language": "fr",
       "is_excluded_category": false,
       "exclude_reason": "",
-      "category": "Project Management / Education Support",
+      "category": "Project Management",
       "match_score": 68,
-      "match_summary": "该岗位为法国国民教育部幼儿园的 Service Civique 志愿/民事服务。候选人在项目管理、跨团队协作及活动组织方面有丰富经验，但该岗位属于公共教育/志愿服务性质，与EDHEC商科学生的商业拓展与财务方向略有偏离，且补贴远低于商科实习标准。",
+      "match_summary": "该岗位为非营利组织的服务公民志愿项目（Service Civique），侧重跨文化交流、项目参与与弱势群体陪同。候选人的国际化背景与项目统筹能力较为契合，但由于岗位面向特定志愿性质且偏向社会公益，商科实习经历的商业导向与该公益项目存在一定契合差异。",
       "strengths": [
-        "具备跨团队沟通与项目协助经验",
-        "法语沟通流利（B2），能胜任法国本土学校环境中的日常协作"
+        "具备跨文化背景（EDHEC管理学硕士及法语学习经历），契合国际化与多元文化环境",
+        "拥有良好的项目协调与跨部门沟通能力，能迅速适应团队并提出倡议"
       ],
       "matched_keywords": [
-        "projet",
-        "équipe",
-        "collaborer",
-        "accompagnement",
-        "activités",
-        "organisation"
+        "Gestion de projets",
+        "Interculturel",
+        "Accompagnement",
+        "Communication"
       ],
       "missing_keywords": [
-        "éducation nationale",
-        "école maternelle",
-        "pédagogie",
-        "enfants"
+        "Service civique",
+        "Vulnérabilité",
+        "Bénévolat"
       ],
       "tailored_headline": "Stage Business Development / Gestion de Projet / Communication (6 mois) | Disponible dès janvier 2027",
       "tailored_experiences": [
         {
           "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & projet",
-          "bullets": [
-            "Coordination de réunions transverses et de projets multi-partenariaux avec plusieurs équipes pour structurer les accords.",
-            "Gestion de la communication et suivi des relations clients/partenaires dans un environnement international."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire en marketing & coordination de projets",
-          "bullets": [
-            "Conception de supports de communication et animation de projets ciblés pour différents publics.",
-            "Suivi des activités et de l'engagement des utilisateurs via des tableaux de bord dédiés."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en communication & suivi de projets",
-          "bullets": [
-            "Création d'outils de suivi structurés pour optimiser la coordination et la gestion des flux de travail.",
-            "Animation de comptes institutionnels et création de contenus ciblés pour renforcer l'engagement."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": false,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
-          "bullets": []
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation",
-          "bullets": [
-            "Analyse des dynamiques de groupe et des moteurs relationnels pour structurer des approches de collaboration gagnant-gagnant."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-20T07:47:15.330Z"
-    },
-    {
-      "id": "2527669303",
-      "title": "Service Civique : SC2S75 - Développe le lien social intergénérationnel dans le 19ème !",
-      "company": "TrouveTaMission.gouv.fr",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/service-civique-sc2s75-d%C3%A9veloppe-le-lien-social-interg%C3%A9n%C3%A9rationnel-dans-le-19%C3%A8me-%21-at-trouvetamission-gouv-fr-4501033452",
-      "posted_at": "2026-12-10T19:38:52",
-      "employment_type": "INTERN",
-      "description": "Mission de service civique proposée par SC2S Ile-de-France. EN QUELQUES MOTS Association loi 1901 créée par des étudiants, nous souhaitons rompre l'isolement des séniors et renforcer le lien intergénérationnel en dépassant les stéréotypes liés à l'âge et en changeant la façon dont interagissent les jeunes et les séniors. Nous proposons des ateliers dans des EHPAD. VOTRE MISSION DE SERVICE CIVIQUE Objectifs Tu souhaites participer à la création de lien social intergénérationnel dans le cadre d'ateliers d'échanges entre jeunes et personnes âgées ? Tu as envie d'aller à la rencontre des habitants du quartier et de contribuer aux démarches d'aller-vers de l'association ? Cette mission est faite pour toi ! Actions Participer à l'animation des ateliers et de leur organisation : art, cuisine, peinture Participer aux activités de diffusion pour faire connaitre l'association et favoriser l'engagement citoyen : forums, interventions en établissement scolaire... Aider les membres du bureau à accompagner un petit groupe de SNU Libre à toi de proposer des activités qui te tente de mettre en place ! Capacité d’initiative Montre-nous ta créativité, ta motivation, sois acteur de ton service civique ! VOTRE ENVIRONNEMENT Formations obligatoires proposées Echanges/analyse de pratiques, Personnes âgées et isolement, Bâtir une relation avec les personnes âgées ,Accompagnement projet d'avenir... Tutorat et accompagnement Encadré par une tutrice, viens composer un binôme si tu es dynamique, autonome, souriant-e, créatif(ve),que tu as envie de vivre de belles aventures. Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Project Management & Community Outreach",
-      "match_score": 68,
-      "match_summary": "该岗位为法国民事服务（Service Civique）项目，侧重于跨代社交、老年人关怀、活动组织与社区外联。候选人在项目管理、活动组织及跨文化沟通上有一定经验，但该岗位定位偏向公益与社会服务，而候选人为EDHEC商科背景，且薪酬及性质与商科间隔年实习定位存在差距。",
-      "strengths": [
-        "具备优秀的项目组织与协调能力，能够进行活动策划与现场执行",
-        "具备良好的沟通、跨部门协作及与不同群体交流的经验"
-      ],
-      "matched_keywords": [
-        "animation des ateliers",
-        "organisation",
-        "créativité",
-        "projet"
-      ],
-      "missing_keywords": [
-        "Service Civique",
-        "lien social intergénérationnel",
-        "EHPAD"
-      ],
-      "tailored_headline": "Stage Gestion de Projet / Animation & Communication (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
           "role": "Stagiaire en développement commercial & conseil",
           "bullets": [
-            "Coordination de réunions transverses et animation de présentations vidéo (300 à 1 000 vues) démontrant de solides compétences en communication et engagement de public.",
-            "Prospection terrain et organisation d'échanges ciblés avec des interlocuteurs variés lors d'événements majeurs (salon EnerGaïa)."
+            "Coordination de réunions transverses et de projets internationaux avec des parties prenantes multiculturelles.",
+            "Production de supports de communication et de présentations vidéo pour sensibiliser différents publics cibles."
           ]
         },
         {
           "id": "exp-pyed",
           "role": "Stagiaire au département marketing",
           "bullets": [
-            "Conception de supports de communication ciblés et organisation d'activités de diffusion pour promouvoir des services auprès de différents publics.",
-            "Suivi des interactions et animation de sessions d'information générant 74 visites et 11 consultations approfondies."
+            "Réalisation d'études de marché cible et identification de segments pour adapter les actions aux besoins des publics.",
+            "Conception de supports de communication ciblés et animation de relations de conseil personnalisées."
           ]
         },
         {
           "id": "exp-oss",
           "role": "Stagiaire en promotion de la marque & suivi commercial",
           "bullets": [
-            "Création d'outils de suivi structurés et gestion des comptes institutionnels pour renforcer l'engagement de la communauté et la notoriété de la marque.",
-            "Animation de la relation avec les prospects et coordination d'entretiens personnalisés."
+            "Gestion de la relation avec des publics institutionnels et création de contenus éditoriaux pour renforcer l'engagement.",
+            "Suivi rigoureux des interactions et des besoins des utilisateurs au sein d'une structure organisationnelle."
           ]
         }
       ],
@@ -1354,11 +313,11 @@
           "included": true,
           "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
           "bullets": [
-            "Analyse des dynamiques relationnelles et des moteurs décisionnels des parties prenantes afin de structurer des approches de communication collaborative et des accords mutuellement bénéfiques."
+            "Analyse des dynamiques relationnelles et des moteurs décisionnels dans des contextes interpersonnels complexes."
           ]
         }
       ],
-      "fetched_at": "2026-12-20T07:47:15.330Z"
+      "fetched_at": "2026-12-21T08:24:38.704Z"
     }
   ]
 }
