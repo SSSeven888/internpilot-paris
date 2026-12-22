@@ -1,225 +1,235 @@
 {
-  "updated_at": "2026-12-21T08:24:38.704Z",
+  "updated_at": "2026-12-22T08:01:49.407Z",
   "source": "apify-linkedin-paris-24h",
   "is_demo": false,
   "min_match_score": 65,
-  "total_fetched": 12,
-  "total_after_rules": 12,
-  "total_matched": 4,
+  "total_fetched": 25,
+  "total_after_rules": 25,
+  "total_matched": 21,
   "jobs": [
     {
-      "id": "2528699743",
-      "title": "Event Organizer",
-      "company": "Proposal",
-      "location": "France",
-      "url": "https://fr.linkedin.com/jobs/view/event-organizer-at-proposal-4503624594",
-      "posted_at": "2026-12-21T00:06:43",
+      "id": "2530170169",
+      "title": "Bras droit du CEO - Growth, développement & partenariats",
+      "company": "Martha",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/bras-droit-du-ceo-growth-d%C3%A9veloppement-partenariats-at-martha-4504088389",
+      "posted_at": "2026-12-21T23:36:24",
       "employment_type": "INTERN",
-      "description": "Company Description Proposal is the fastest-growing Muslim matchmaking app that bring people together in real life events, designed to be highly interactive and results-oriented on both the App Store and Play Store. The company is based on the West Coast in Vancouver, British Columbia, Canada, and is known for its energetic, motivated, and diverse team. Proposal values people from various backgrounds and ethnicities, and considers its employees the foundation and strength of its business model. The culture emphasizes collaboration, innovation, and work-life balance, with team members who enjoy outdoor activities such as hiking, camping, and snow sports when they are not working. Role Description This is a temporary, freelance, on-site Event Organizer role based in Paris. The Event Organizer will plan, coordinate, and execute a variety of brand-related events, including community gatherings, promotional activities, and user-focused engagement events. Responsibilities include developing event concepts aligned with the app’s mission, managing logistics such as venues, vendors, and schedules, and ensuring high-quality experiences for attendees. The role involves working closely with marketing and sales teams, handling on-site coordination, overseeing event budgets and timelines, and gathering feedback to continuously improve future events. Qualifications Candidates should possess strong Event Planning and Event Management skills to design, organize, and deliver successful events. Candidates should possess excellent Communication and Customer Service skills to interact effectively with attendees, partners, and internal teams. Candidates should possess Sales and relationship-building skills to support event-related promotions, partnerships, and lead generation. Ability to manage multiple events and tasks simultaneously, with strong organizational and time-management skills. Experience in coordinating events in Dubai or the broader region is an asset. Comfort working in a fast-paced, culturally diverse environment and collaborating across teams. Formal education in Event Management, Marketing, Hospitality, or a related field is preferred but not mandatory. Fluency in English is required; knowledge of Arabic or other regional languages is a plus.",
-      "language": "en",
+      "description": "Le rôle Vous êtes le bras droit de notre CEO sur la croissance de MARTHA. Vous travaillez à ses côtés au quotidien, vous participez aux décisions et vous en portez une partie. Vous disposez d'une grande autonomie : vous lancez vos propres chantiers et vous les menez jusqu'au bout. Vos résultats se lisent directement dans notre développement. Le poste s'organise autour de quatre missions. Aux côtés du CEO Définir avec lui les priorités de croissance et suivre leur avancement Tenir à jour les tableaux de bord du développement : prospects, partenariats signés, chiffre d'affaires généré Préparer les rendez-vous et les présentations importantes Prendre en main des projets transverses selon les besoins du moment, notamment autour de l'ouverture des prochaines MAISONS Entreprises et CSE Repérer et prospecter les entreprises et les CSE avec qui travailler Construire et présenter des offres pensées pour leurs collaborateurs Tisser un réseau de prescripteurs et de relais RH Organiser des activations et des événements en entreprise Suivre vos prospects, vos partenariats signés et vos résultats commerciaux Partenariats et collaborations Repérer les marques, plateformes et acteurs proches de l'univers de MARTHA Les contacter, négocier et mettre en place les partenariats Imaginer des opérations de visibilité croisée : contenus, offres, événements, jeux-concours Faire grandir les partenariats existants Mesurer leurs retombées en visibilité, en acquisition et en chiffre d'affaires Faire connaître MARTHA Développer la présence de MARTHA sur LinkedIn et dans l'écosystème entrepreneurial Repérer les événements, conférences et réseaux professionnels où MARTHA a sa place, et y participer Organiser des rencontres pour faire connaître la MAISON Construire un réseau de contacts auprès des entreprises, des entrepreneurs, des médias et de nos partenaires Contribuer aux contenus et aux prises de parole qui racontent MARTHA, ses artisans et son modèle Une rémunération fixe selon votre profil, complétée d'une part variable liée à vos résultats Des tickets restaurant Trois jours de télétravail par mois Le profil idéal Vous êtes étudiant·e en école de commerce ou dans une formation équivalente, idéalement dans une école de premier plan. Vous avez envie d'apprendre l'entrepreneuriat de l'intérieur, au plus près des décisions. Vous êtes autonome et structuré·e, et vous savez tenir plusieurs sujets de front sans perdre le fil. La prospection, la prise de contact et la négociation vous plaisent. Vous avez un excellent relationnel et vous écrivez comme vous parlez, avec clarté et aisance. Une première expérience en développement commercial, en vente ou en création d'entreprise est un plus. Déroulement des entretiens Un entretien de découverte avec notre Chief of Staff Un entretien technique, avec un test de compétences et des mises en situation Un entretien final avec notre CEO",
+      "language": "fr",
       "is_excluded_category": false,
       "exclude_reason": "",
-      "category": "Marketing / Project Management / Partnerships",
-      "match_score": 88,
-      "match_summary": "该岗位为线下活动策划与执行（Event Organizer），候选人在市场营销、B2B活动拓展（如EnerGaïa展会破冰约见）及客户关系管理方面经验丰富，英语能力优秀，完美契合JD需求。",
+      "category": "Partnerships / BD",
+      "match_score": 95,
+      "match_summary": "该岗位为CEO右臂（Growth, développement & partenariats），候选人的商科背景、B2B开发经验与高自主性能完美契合。加分项包括丰富的大客户拓展与展会破冰实战、结构化Excel仪表盘管理追踪能力，潜在短板为非CEO直属实习经历（但商业拓展与项目推动能力完全匹配）。",
       "strengths": [
-        "具备在大型展会（如 EnerGaïa）进行现场破冰、客户拓展及多方沟通的实战经验",
-        "拥有市场营销、用户细分、活动物料制作与转化追踪的背景（Platform for Youth Employment）",
-        "精通多线程任务管理与结构化追踪工具（Excel Tracker），具备优秀的组织与时间管理能力"
+        "具备极强的B2B拓客与独立推进能力（如EnerGaïa展会零预约突破EDF等大型客户）",
+        "熟练掌握商业仪表盘维护、销售线索跟踪与数据化商务决策（EasySales及OSS追踪表）",
+        "EDHEC商科背景与出色的跨部门沟通、文案展示及商务谈判能力"
       ],
       "matched_keywords": [
-        "Event Planning",
-        "Event Management",
-        "Communication",
-        "Customer Service",
-        "Sales",
-        "Relationship-building",
-        "Marketing",
-        "Time-management",
-        "English"
+        "développement",
+        "partenariats",
+        "prospect",
+        "tableau de bord",
+        "négocier",
+        "autonomie",
+        "événements"
       ],
       "missing_keywords": [
-        "Dubai or regional event experience",
-        "Arabic knowledge"
+        "réseau de prescripteurs",
+        "CSE"
       ],
-      "tailored_headline": "Seeking Event Planning / Marketing / Project Management Internship (6 Months) | Available January 2027",
+      "tailored_headline": "Stagiaire Bras droit CEO - Growth, Business Development & Partenariats (6 mois) | Disponible dès janvier 2027",
       "tailored_experiences": [
         {
           "id": "exp-cgn",
-          "role": "Business Development & Event Outreach Intern",
+          "role": "Stagiaire en développement commercial & croissance",
           "bullets": [
-            "Executed on-site B2B outreach and partner engagement at EnerGaïa trade show (France) with zero pre-booked meetings, segmenting target leads and securing face-to-face meetings with key marketing and industry managers.",
-            "Coordinated cross-functional stakeholder reviews and communication workflows across international equipment suppliers, ensuring seamless project execution and partnership development."
+            "Prospection B2B et approche directe sur le terrain (salon EnerGaïa) sans rendez-vous préalable auprès de grands comptes (SPIE, EDF), débouchant sur des entretiens ciblés avec des responsables marketing.",
+            "Suivi et mise à jour rigoureuse des dossiers de partenariats et des indicateurs commerciaux pour sécuriser l'avancement des accords-cadres et contrats internationaux.",
+            "Coordination de projets transverses et préparation de supports de présentation percutants pour appuyer la stratégie de croissance et les négociations."
           ]
         },
         {
           "id": "exp-pyed",
-          "role": "Marketing & Event Promotion Intern",
+          "role": "Stagiaire marketing & acquisition",
           "bullets": [
-            "Conducted target market research and competitor analysis, identifying 5 priority student segments to design tailored promotional concepts and engagement strategies.",
-            "Designed segmented promotional copy, visual communication assets, and managed campaign tracking dashboards that drove 74 qualified platform visits and 11 in-depth consultations."
+            "Études de marché ciblées et segmentation des publics prioritaires pour optimiser les actions d'acquisition et de visibilité de la marque.",
+            "Conception de supports de communication et suivi des performances via des tableaux de bord dédiés afin d'accroître l'engagement et les conversions."
           ]
         },
         {
           "id": "exp-oss",
-          "role": "Brand Promotion & Client Engagement Intern",
+          "role": "Stagiaire en développement & suivi commercial",
           "bullets": [
-            "Built a structured Excel client engagement and negotiation tracker from scratch to manage parallel communication pipelines, ensuring zero missed follow-ups and optimal customer service.",
-            "Segmented prospects by specific service needs and managed institutional accounts with targeted content to enhance brand awareness and audience engagement."
+            "Création d'un outil structuré de suivi des négociations et des prospects sur Excel, garantissant une gestion rigoureuse et proactive du pipeline commercial.",
+            "Animation de comptes institutionnels et mise en place d'actions ciblées pour renforcer le réseau de partenaires et dynamiser la prospection."
           ]
         }
       ],
       "tailored_projects": [
         {
           "id": "proj-easysales",
-          "included": false,
-          "title": "Strategic Project: EasySales – B2B Pricing & Decision Support Dashboard (EDHEC & EY)",
-          "bullets": []
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Pricing & Tableau de bord de pilotage (EDHEC & EY)",
+          "bullets": [
+            "Construction d'un modèle de pricing B2B orienté croissance et rentabilité par segment, validé par la mention \"Excellent\".",
+            "Conception d'un tableau de bord de pilotage sur Excel pour automatiser le suivi des KPIs commerciaux et faciliter la prise de décision stratégique."
+          ]
         },
         {
           "id": "proj-nus",
           "included": true,
-          "title": "Research Project: Organizational Behavior in Business Negotiation (National University of Singapore)",
+          "title": "Projet de Recherche : Négociation Commerciale & Stratégie Partenariale (NUS)",
           "bullets": [
-            "Analyzed stakeholder decision-making drivers and communication dynamics in commercial negotiations to structure value-based engagement proposals and win-win agreements."
+            "Analyse des dynamiques de négociation et des leviers décisionnels pour concevoir des propositions de valeur gagnant-gagnant."
           ]
         }
       ],
-      "fetched_at": "2026-12-21T08:24:38.704Z"
+      "fetched_at": "2026-12-22T08:01:49.407Z"
     },
     {
-      "id": "2528282923",
-      "title": "Service Civique : PARIS 🌟 Accompagner l’avenir professionnel des Réfugié·e·s",
-      "company": "TrouveTaMission.gouv.fr",
+      "id": "2530168468",
+      "title": "Marketing Digital - Intern",
+      "company": "Jint (ex-Mozzaik365)",
       "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/service-civique-paris-%F0%9F%8C%9F-accompagner-l%E2%80%99avenir-professionnel-des-r%C3%A9fugi%C3%A9%C2%B7e%C2%B7s-at-trouvetamission-gouv-fr-4503991990",
-      "posted_at": "2026-12-18T14:09:08",
+      "url": "https://fr.linkedin.com/jobs/view/marketing-digital-intern-at-jint-ex-mozzaik365-4504098225",
+      "posted_at": "2026-12-22T00:20:28",
       "employment_type": "INTERN",
-      "description": "Mission de service civique proposée par KODIKO. EN QUELQUES MOTS Rejoins Kodiko pour une mission de Service Civique solidaire et humaine 💼🌍 ! Accompagne des personnes réfugiées vers l’emploi à travers des ateliers, du suivi individuel et des événements inspirants. Une mission concrète, utile et pleine de sens ! ✨ VOTRE MISSION DE SERVICE CIVIQUE Objectifs Contribuer à l’insertion professionnelle des personnes réfugiées à en facilitant leur accès à l’emploi, tout en valorisant leurs compétences et en favorisant la solidarité et l’engagement citoyen. Actions En Binôme Avec Une Cheffe De Projet, Tu Participes à L’accompagnement De Personnes Réfugiées Vers L’emploi. Au Quotidien, Tu 🤝 Contribues au processus de recrutement des participant·es : premiers contacts, échanges avec les candidat·es, participation aux entretiens de sélection et appui à l’identification des futur·es bénéficiaires du programme. ✨ Collabores à la coordination d’une promotion 📚 Participes à l’organisation et à la facilitation des ateliers et événements 💬 Soutiens les participant·es 🌱 Contribues à des projets transverses : création de ressources pratiques, recherches thématiques (emploi, logement, formation).Contribuer à l’insertion professionnelle des personnes réfugiées à en facilitant leur accès à l’emploi, tout en valorisant leurs compétences et en favorisant la solidarité et l’engagement citoyen. VOTRE ENVIRONNEMENT Formations obligatoires proposées 👉 « Tu bénéficieras du PSC1 et nous t’accompagnons pour choisir et t’inscrire à une formation civique et citoyenne qui t’intéresse. » Tutorat et accompagnement 👉 « Tout au long de ta mission, tu seras accompagné·e par un tuteur qui t’aidera aussi à réfléchir à ton projet d’avenir. » Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
+      "description": "Le rôle Nous recherchons un/e stagiaire en Digital Marketing pour assister notre Lead Marketing Manager sur la génération de leads. Tes missions : SEO/GEO : Tu assisteras la lead Marketing dans l'amélioration technique du site web interne, la mise en place d'une stratégie de backlinks, et le ciblage des mots-clés. Content : Ton rôle consistera à mettre à jour les contenus existants, notamment les articles de blog. Evènementiel : Tu apporteras ton soutien à la création d'événements physiques tels que des salons ou des expériences immersives, ainsi qu'à l'organisation d'événements virtuels tels que des webinars. Nurturing : Tu soutiendras la Lead Marketing dans la création de la stratégie de nurturing, en travaillant sur la segmentation de la base de données, la rédaction d'emails, et la mise en place des séquences d'envoi. Ton équipe : La Lead Marketing qui sera ton manager direct et collaborateur principal. Le profil idéal En cours de parcours Master/Bac +5 en école de commerce pour un stage de césure ou de fin d’études. Une première expérience (stage inclus) en Marketing digital ou Growth Marketing est un plus. Doté/e d’excellentes capacités écrites et orales en français et anglais. Entrepreneur/se dans l’âme, tu aimes avoir de l’impact. Orienté/e résultat. Dynamique, énergique et proactif/ve. Curieux/se et impliqué/e. Organisé/e, bonne gestion du temps et des priorités, rigoureux/se. Ce que nous proposons Une culture d'entreprise est basée sur 4 piliers : la transparence, l' entraide, l'excellence et l'engagement. Un poste responsabilisant, challengeant et formateur. Un parcours d'onboarding et une formation continue. Des tickets restaurants (Swile). Des événements fréquents (afterworks, Christmas Party, Summer Party, séminaires, team buildings…). Nous te fournissons le matériel (ordinateur, etc.). C'est obligatoire mais nous avons aussi le remboursement de l'abonnement transports à hauteur de 50%. Déroulement des entretiens Etape 1 : Entretien avec Suzanne, notre Lead Marketing Manager (15-20 minutes) Etape 2 : Cas pratique avec Suzanne & Florian (CEO) (1h) Etape 3 : Etape finale 📅 Entretien final avec Florian, CEO (30-45 minutes) Team Fit pour rencontrer toutes nos équipes 🎉 Etape 4 : Remise d’offre ⭐",
       "language": "fr",
       "is_excluded_category": false,
       "exclude_reason": "",
-      "category": "Project Management / Social Impact & Partnerships",
-      "match_score": 85,
-      "match_summary": "该岗位为社会服务与项目统筹方向（Service Civique），候选人在B2B沟通、面试甄选、活动组织及跨部门协调方面的丰富经验高度契合岗位对项目协助与候选人跟进的要求。",
+      "category": "Marketing",
+      "match_score": 92,
+      "match_summary": "该岗位为数字营销实习生，与候选人在青年就业发展平台及中广核欧洲能源公司的市场活动策划、客户细分与线索培育（Nurturing）经验高度契合； EDHEC 商科背景与双语能力完美匹配要求。",
       "strengths": [
-        "具备扎实的面试甄选、候选人/客户跟进与沟通经验",
-        "有丰富的跨部门项目协调及活动组织经验"
+        "拥有扎实的市场营销与客户线索培育（Nurturing）实战经验，曾搭建数据看板并提升转化率",
+        "具备出色的活动统筹与内容创作能力（如 EnerGaïa 展会破冰、制作多条视频推介与社媒运营）",
+        "EDHEC 管理学硕士在读，拥有法国实习协议，法语（B2）与英语（C1）流利，完美适配巴黎职场"
       ],
       "matched_keywords": [
-        "accompagnement",
-        "entretiens de sélection",
-        "ateliers",
-        "événements",
-        "projet"
+        "Digital Marketing",
+        "Génération de leads",
+        "Segmentation",
+        "Événementiel",
+        "Nurturing",
+        "Master/Bac +5"
       ],
       "missing_keywords": [
-        "réfugié·es",
-        "insertion professionnelle"
+        "SEO/GEO",
+        "Backlinks",
+        "Mots-clés"
       ],
-      "tailored_headline": "Stage Business Development / Gestion de Projet & Social Impact (6 mois) | Disponible dès janvier 2027",
+      "tailored_headline": "Stage Digital Marketing & Gestion de Projet (6 mois) | Disponible dès janvier 2027",
       "tailored_experiences": [
         {
           "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & conseil",
+          "role": "Stagiaire en marketing digital & développement commercial",
           "bullets": [
-            "Participation active à la prospection, aux entretiens et aux échanges avec des partenaires et parties prenantes clés, assurant un suivi relationnel rigoureux.",
-            "Coordination de réunions transverses et facilitation d'ateliers de discussion pour structurer des projets internationaux et aligner les objectifs."
+            "Participation active à la stratégie d'acquisition et de génération de leads lors du salon EnerGaïa, en segmentant les cibles (EPC, EDF) pour créer des opportunités de RDV marketing.",
+            "Production de 18 vidéos de présentation pitch (générant 300 à 1 000 vues chacune) et coordination de la création de contenus promotionnels pour renforcer la visibilité de la marque.",
+            "Collaboration transversale avec les équipes marketing et commerciales pour aligner les messages et optimiser l'engagement des partenaires."
           ]
         },
         {
           "id": "exp-pyed",
           "role": "Stagiaire au département marketing",
           "bullets": [
-            "Conception de supports de présentation et animation d'ateliers ciblés par profil pour accompagner les étudiants, générant 74 visites qualifiées et 11 consultations.",
-            "Suivi des conversions et participation à l'organisation d'événements et projets transverses de communication."
+            "Réalisation d'études de marché cible et segmentation de la base de données en 5 profils prioritaires pour optimiser les campagnes d'acquisition et de nurturing.",
+            "Conception de supports visuels et de contenus textuels ciblés, suivis via un tableau de bord de conversion générant 74 visites qualifiées et 11 demandes de consultation."
           ]
         },
         {
           "id": "exp-oss",
           "role": "Stagiaire en promotion de la marque & suivi commercial",
           "bullets": [
-            "Création d'un outil structuré de suivi des interactions (profils, entretiens et relances) assurant un accompagnement personnalisé et sans perte de contacts.",
-            "Gestion des comptes et animation d'échanges ciblés pour renforcer l'engagement et l'insertion des publics cibles."
+            "Création d'un outil structuré de suivi des leads et de la base de données clients sur Excel pour fluidifier les séquences de nurturing et la gestion de la relation.",
+            "Animation des comptes institutionnels et création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et l'engagement de l'audience."
           ]
         }
       ],
       "tailored_projects": [
         {
           "id": "proj-easysales",
-          "included": false,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
-          "bullets": []
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Dashboard Marketing & KPIs (EDHEC & EY)",
+          "bullets": [
+            "Analyse quantitative de l'élasticité et segmentation client data-driven pour optimiser l'efficacité des campagnes (Projet certifié \"Excellent\").",
+            "Conception d'un Dashboard automatisé sur Excel pour le suivi en temps réel des KPIs marketing et commerciaux."
+          ]
         },
         {
           "id": "proj-nus",
-          "included": true,
+          "included": false,
           "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
           "bullets": [
-            "Analyse des interactions et des moteurs décisionnels dans les entretiens et négociations afin de structurer des accompagnements adaptés et des accords gagnant-gagnant."
+            "Analyse des moteurs décisionnels et de la psychologie des consommateurs pour structurer des argumentaires à forte valeur ajoutée."
           ]
         }
       ],
-      "fetched_at": "2026-12-21T08:24:38.704Z"
+      "fetched_at": "2026-12-22T08:01:49.407Z"
     },
     {
-      "id": "2528663447",
-      "title": "Ingénieur amélioration continue",
-      "company": "SNCF Voyageurs",
+      "id": "2530065403",
+      "title": "M&A/LBO/Levée de fonds – Industrie & Services énergétiques (stage)",
+      "company": "Tevali Partners",
       "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-am%C3%A9lioration-continue-at-sncf-voyageurs-4504546150",
-      "posted_at": "2026-12-20T22:05:50",
+      "url": "https://fr.linkedin.com/jobs/view/m-a-lbo-lev%C3%A9e-de-fonds-%E2%80%93-industrie-services-%C3%A9nerg%C3%A9tiques-stage-at-tevali-partners-4504403006",
+      "posted_at": "2026-12-22T00:20:28",
       "employment_type": "INTERN",
-      "description": "Lieu ? Technicentre de paris nord. Villetaneuse Quand ? des que possible. Description de l'entreprise : SNCF Voyageurs est la société du Groupe SNCF dédiée au transport de voyageurs sur le réseau ferré national français. Elle assure la mobilité quotidienne et longue distance de millions de personnes, en proposant une offre de services variée et accessible. Actrice majeure du transport durable, SNCF Voyageurs s’engage pour la transition écologique et l’amélioration continue de la performance opérationnelle. Rejoindre SNCF Voyageurs, c’est participer à un projet de service public d’envergure, au sein d’équipes pluridisciplinaires et engagées. Description du poste : En tant qu’Ingénieur·e amélioration continue en stage, vous contribuez à l’optimisation des processus opérationnels au sein de SNCF Voyageurs. Au quotidien, vous analysez les flux et indicateurs de performance, identifiez les sources de dysfonctionnement et proposez des actions correctives. Vous participez à la conception et au déploiement de démarches Lean et d’outils méthodologiques, en collaboration avec les équipes terrain et les fonctions support. Vous préparez et animez des ateliers de travail, formalisez les plans d’action et suivez leur mise en œuvre. Ce stage est à temps plein, en présentiel, basé à Paris. Qualifications Compétences en amélioration des processus : maîtrise des méthodes de Process Improvement et des principes d’Operational Excellence. Compétences en ingénierie : connaissances en Industrial Engineering appliquées aux environnements industriels ou de services. Compétences analytiques : solides Analytical Skills pour interpréter des données, élaborer des diagnostics et proposer des optimisations. Compétences en gestion de projet : aptitudes en Project Management pour structurer, planifier et suivre des projets d’amélioration continue. Autres qualifications appréciées : formation en école d’ingénieur ou université (niveau bac+4/5), maîtrise des outils bureautiques et de data visualisation, capacité à travailler en équipe, sens du terrain et bonnes compétences de communication écrite et orale.",
+      "description": "Le rôle Au sein de l'équipe M&A de Tevali Partners, vous participerez à l'origination et à l'exécution d'opérations de cession, d'acquisition, de LBO et de levée de fonds pour des entreprises du secteur de l'industrie et des services énergétiques. Vous serez impliqué(e) dans les différentes phases des transactions : Réalisation d'analyses financières et stratégiques ; Construction et revue de modèles financiers ; Préparation des supports transactionnels (teasers, mémorandums d'information, présentations investisseurs) ; Participation aux due diligences et à l'analyse des data rooms ; Suivi des échanges avec les dirigeants, investisseurs et conseils ; Réalisation d'études de marché et de veilles sectorielles ; Participation à la préparation et à la présence sur des événements et salons professionnels du secteur. Ce stage offre une forte exposition aux opérations et aux dirigeants d'entreprises accompagnés par Tevali Partners. Le profil idéal Étudiant(e) en école de commerce, école d'ingénieurs ou université de premier plan ; Première expérience en banque d'affaires, audit, Transaction Services, Private Equity ou conseil financier appréciée ; Bonnes connaissances en finance d'entreprise, comptabilité et évaluation d'entreprises (DCF, multiples boursiers, multiples de transactions) ; Excellente maîtrise d'Excel et PowerPoint ; Solides capacités d'analyse et de synthèse ; Rigueur, autonomie et esprit d'initiative ; Intérêt pour les secteurs de l'industrie, des services énergétiques et du M&A ; Français courant et anglais professionnel. Déroulement des entretiens Étape 1 : Premier échange téléphonique (10 à 15 minutes) Un échange avec un Analyste ou un Associate afin de valider les principaux éléments de votre candidature, votre motivation pour le poste ainsi que vos connaissances de base en finance d'entreprise. Étape 2 : Étude de cas Réalisation d'un cas pratique permettant d'évaluer vos capacités d'analyse financière, votre raisonnement et votre compréhension des opérations de M&A. Étape 3 : Rencontre avec Jonathan, Managing Director Échange avec Jonathan afin d'approfondir les aspects techniques, de revenir sur votre étude de cas et de discuter de votre intérêt pour les métiers du conseil en M&A et levée de fonds.",
       "language": "fr",
       "is_excluded_category": false,
       "exclude_reason": "",
-      "category": "Project Management / Operations",
-      "match_score": 82,
-      "match_summary": "该岗位为SNCF Voyageurs的持续改进工程实习生。候选人具备EDHEC管理学背景、强劲的Excel数据分析、KPI仪表盘设计及跨部门项目统筹经验，高度契合运营优化与项目管理需求，但缺乏纯工程/工业工程学位。",
+      "category": "Finance / M&A",
+      "match_score": 92,
+      "match_summary": "候选人极度匹配该 M&A 实习岗位。其 EDHEC 背景、在中广核欧洲能源（CGN）完成的财务尽调与新能源行业项目、EasySales 定价建模及财务/Excel 优势高度吻合 Tevali Partners 的业务需求。",
       "strengths": [
-        "具备EDHEC商科背景与扎实的项目管理、跨部门协同能力",
-        "拥有极强的Excel数据分析、KPI Dashboard搭建与流程优化经验（如EasySales项目）",
-        "擅长现场走访、利益相关方访谈及行动方案落地跟进"
+        "EDHEC 顶尖高商背景及财务/公司金融课程基础",
+        "在中广核具备真实的新能源行业项目、186 家企业财务/运营尽调与多部门商务沟通经验",
+        "精通 Excel 建模与数据分析，EasySales 项目获评 Excellent 并掌握定价与看板设计"
       ],
       "matched_keywords": [
-        "amélioration continue",
-        "analyse des flux et indicateurs de performance",
-        "gestion de projet",
-        "ateliers de travail",
-        "plan d'action",
-        "outils bureautiques"
+        "M&A",
+        "analyse financière",
+        "modèles financiers",
+        "due diligences",
+        "études de marché",
+        "industrie et services énergétiques",
+        "Excel",
+        "PowerPoint"
       ],
       "missing_keywords": [
-        "Industrial Engineering",
-        "Lean Manufacturing",
-        "école d'ingénieur"
+        "DCF",
+        "multiples boursiers"
       ],
-      "tailored_headline": "Stage Amélioration Continue & Gestion de Projet (6 mois) | Disponible dès janvier 2027",
+      "tailored_headline": "Stagiaire M&A / Financement / Private Equity (6 mois) | Disponible dès janvier 2027",
       "tailored_experiences": [
         {
           "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & conseil opérationnel",
+          "role": "Stagiaire M&A & Développement Commercial – Énergies Renouvelables",
           "bullets": [
-            "Coordination de réunions transverses et d'ateliers opérationnels avec 3 fournisseurs pour analyser les processus, structurer les grilles de performance et évaluer les modèles de coopération.",
-            "Constitution et analyse de bases de données et d'indicateurs opérationnels (186 entreprises) pour identifier les sources de dysfonctionnement et formuler des diagnostics.",
-            "Suivi rigoureux des plans d'action et des livrables de projets internationaux (1 contrat signé, 2 en cours de revue)."
+            "Réalisation d'analyses financières et stratégiques, incluant la constitution et l'évaluation financière/opérationnelle d'une base de 186 entreprises françaises en redressement judiciaire pour des investisseurs internationaux.",
+            "Participation à l'origination et au suivi de 3 transactions internationales dans le secteur des équipements énergétiques (1 contrat signé, 2 en cours de revue), impliquant des revues de structures tarifaires et de notes d'information.",
+            "Présence et prospection ciblée au salon EnerGaïa pour identifier des opportunités sectorielles et nouer des contacts stratégiques auprès d'acteurs majeurs de l'énergie et d'EPC (SPIE, EDF)."
           ]
         },
         {
           "id": "exp-pyed",
-          "role": "Stagiaire en marketing opérationnel & analyse de données",
+          "role": "Stagiaire en Analyse de Marché & Marketing Stratégique",
           "bullets": [
-            "Réalisation d'analyses quantitatives et qualitatives pour cartographier les processus et identifier 5 segments prioritaires.",
-            "Conception de tableaux de bord de suivi (Dashboard) pour monitorer les indicateurs de performance et optimiser l'efficacité opérationnelle."
+            "Réalisation d'études de marché, d'analyses concurrentielles et de segmentation ciblée afin d'évaluer le positionnement et le potentiel de croissance de plateformes internationales.",
+            "Conception de supports de présentation transactionnels/marketing et suivi de tableaux de bord quantitatifs pour optimiser les performances de conversion."
           ]
         },
         {
           "id": "exp-oss",
-          "role": "Stagiaire en optimisation de processus & suivi de projets",
+          "role": "Stagiaire en Suivi Commercial & Opérations",
           "bullets": [
-            "Création d'un outil structuré de suivi et de pilotage sur Excel (comptes rendus d'ateliers, jalons et indicateurs d'avancement), assurant une traçabilité optimale des flux.",
-            "Animation de la communication interne et institutionnelle pour fluidifier la collaboration entre les parties prenantes."
+            "Mise en place d'un outil structuré de suivi des pipelines sur Excel pour piloter rigoureusement les calendriers de négociation, les comptes rendus et les interactions avec les contreparties.",
+            "Segmentation des prospects institutionnels et élaboration de contenus ciblés pour renforcer l'efficacité du suivi opérationnel et commercial."
           ]
         }
       ],
@@ -227,77 +237,500 @@
         {
           "id": "proj-easysales",
           "included": true,
-          "title": "Projet Stratégique : EasySales – Optimisation de Processus & Dashboard de Pilotage",
+          "title": "Projet Stratégique : EasySales – Modélisation Financière & Dashboard de Décision (EDHEC & EY)",
           "bullets": [
-            "Analyse quantitative et qualitative des flux et construction d'un modèle d'optimisation data-driven pour améliorer la performance opérationnelle et la rentabilité.",
-            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs pour fluidifier le reporting, l'analyse des écarts et la prise de décision."
+            "Construction d'un modèle financier et de pricing data-driven pour évaluer l'élasticité prix, la rentabilité par segment et optimiser la structure de valorisation (Projet certifié \"Excellent\").",
+            "Conception d'un Dashboard automatisé sur Excel pour le suivi des KPIs financiers et commerciaux, facilitant le reporting de gestion et la prise de décision."
           ]
         },
         {
           "id": "proj-nus",
-          "included": false,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation d'Actifs (NUS – Singapour)",
           "bullets": [
-            "Analyse des dynamiques de groupes et des moteurs décisionnels pour structurer des méthodes de résolution de problèmes et des accords collaboratifs."
+            "Analyse quantitative et qualitative des moteurs décisionnels dans les négociations complexes pour structurer des propositions à valeur partagée et sécuriser des accords stratégiques."
           ]
         }
       ],
-      "fetched_at": "2026-12-21T08:24:38.704Z"
+      "fetched_at": "2026-12-22T08:01:49.407Z"
     },
     {
-      "id": "2528702462",
-      "title": "Service Civique : Accompagnement des personnes en situation de vulnérabilité lors de nos ateliers interculturels",
-      "company": "TrouveTaMission.gouv.fr",
+      "id": "2530169321",
+      "title": "Stage chef·fe de Projet équipe Care",
+      "company": "United Heroes",
       "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/service-civique-accompagnement-des-personnes-en-situation-de-vuln%C3%A9rabilit%C3%A9-lors-de-nos-ateliers-interculturels-at-trouvetamission-gouv-fr-4499736695",
-      "posted_at": "2026-12-10T18:51:58",
+      "url": "https://fr.linkedin.com/jobs/view/stage-chef%C2%B7fe-de-projet-%C3%A9quipe-care-at-united-heroes-4504099106",
+      "posted_at": "2026-12-22T00:08:25",
       "employment_type": "INTERN",
-      "description": "Mission de service civique proposée par ELAN INTERCULTUREL. EN QUELQUES MOTS Vous avez entre 16 et 25 ans ? Vous souhaitez vous engager dans un cadre interculturel ? Vous avez envie de vivre une expérience personnelle enrichissante ? Rejoignez dès aujourd'hui Elan Interculturel dans le cadre du Service Civique ! VOTRE MISSION DE SERVICE CIVIQUE Objectifs L'objectif de notre association est de contribuer au dialogue interculturel pour une meilleure expérience de la diversité culturelle. Afin de contribuer à une société plus interculturelle,nous nous engageons dans des projets dont l'objectif est de développer de nouvelles méthodologies d'enseignement Actions Nous Cherchons Des Jeunes Motivé-e-s Pour Se Former Dans Une Ambiance Internationale Au Sein De Notre Association. Vous Serez Amené-e-s à Participer à Nos Activités Formation de professionnel-le-s qui travaillent avec un public ayant eu un parcours de migration Interventions auprès de populations vulnérables en vue d'une bonne intégration Formations internationales Gestion de projets européens Capacité d’initiative Il / elle pourra proposer des idées, adapter certaines activités et faire évoluer la mission selon ses intérêts et les besoins du public. VOTRE ENVIRONNEMENT Formations obligatoires proposées Le volontaire choisira sa formation civique et citoyenne selon ses intérêts, avec un accompagnement sur l’interculturalité et l’engagement. Tutorat et accompagnement Un suivi régulier sera assuré pour soutenir le volontaire dans sa mission, ses apprentissages et la construction de son projet d’avenir. Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
+      "description": "Le rôle Nous recherchons aujourd’hui notre futur.e Project Manager en stage pour rejoindre notre équipe Care ! Ton rôle sera d’accompagner nos utilisateurs dans l’utilisation de notre produit, de répondre à leurs questions, et s’ils rencontrent une difficulté de les rassurer et rassembler les informations nécessaires à remonter aux équipes Technique et Produit. En parallèle, tu seras en soutien de l’équipe Customer Success pour aider à garantir la satisfaction de nos clients implantés en France et à l’international. L’équipe Care se place au coeur des interactions entre nos utilisateurs, les équipes en facing Client et l’équipe Produit/Technique. C’est un stage parfait pour découvrir les métiers du Produit et de la Relations Clients au coeur de l’entreprise. Entre autres, il te faudra: Être à l’écoute de nos utilisateurs et de nos clients pour leur répondre le plus clairement et efficacement possible via plusieurs outils (Notion, Zendesk, etc.) Assurer la satisfaction de tes clients au quotidien et participer au déploiement de l’application chez le client: paramétrage, communication, partage de bonnes pratiques et analyse des KPI fixés Préparer et présenter des reportings sur l’activité de nos clients, et de nos utilisateurs, sur le nombre de tickets reçus, les sujets les plus récurrents, etc. aux équipes en interne. Apprendre à définir une stratégie d’animation adaptée aux enjeux de nos clients et à faire l’étude de l’implication d’une communauté d’utilisateurs (comment les collaborateurs utilisent l’application dans leur quotidien) et à formuler des recommandations, Participer aux phases de tests de QA (Quality Assurance) lorsque nous développons de nouvelles fonctionnalités pour y repérer des corrections ou améliorations (pas de connaissance technique ou en code requise!); Lors de ce stage, tu auras l’opportunité de: Travailler dans un secteur qui a du sens pour toi, qui apporte du bonheur et du bien-être; Monter en compétence dans le métier du Product et du Care, c’est à dire de prendre soin de nos utilisateurs et de nos clients tout en travaillant étroitement avec les équipes Produit et Technique; Découvrir la relation client et l’animation de communauté Avoir une parfaite connaissance de notre produit et de notre Back-Office, et monter en compétences sur les outils CSM (Braze, Mixpanel, Metabase, …), Le profil idéal Ton profil 🔎:Tu ne te reconnais pas à 100% dans les critères ci-dessous ? Envoie quand même ton CV! Tous ces critères ne sont pas obligatoires : Ta passion, ta curiosité et ta motivation à apprendre nous aideront à te faire grandir. Tu es d’une grande rigueur et organisé.e: tu t’assures de livrer du travail bien fait, tu as le sens du détail, tu aimes comprendre comment ça fonctionne et tu as envie d’apprendre, tu as le tempérament de Sherlock Holmes, tu mènes l’enquête et résous les problèmes et tu sais identifier les points d’amélioration; Tu possèdes des qualités rédactionnelles et une orthographe irréprochable - rédaction en français et en anglais ! Tu as une personnalité altruiste et empathique tu aimes aider les autres et les comprendre; Tu sais te faire comprendre et expliquer clairement et simplement; Tu es à l’aise sur les outils Tech - tu fuses sur l’ordi et tu sais utiliser l**'IA à bon escient !** (et quand tu bloques tu es capable d’aller trouver la solution (FAQ, IA …)) Tu as envie d’en savoir plus sur le secteur du SaaS et des technologies de demain; Tu souhaites découvrir toutes les facettes du Product (support aux Utilisateurs, analyse de data, coopération avec l’équipe Technique...); Tu possèdes l’esprit startup, une appétence pour le digital et un intérêt particulier pour l'engagement collaborateur alors tu feras un grand pas dans notre processus de recrutement pour rejoindre notre équipe ! Déroulement des entretiens Ton processus de recrutement ⚙️ Si pour toi comme pour nous, le feeling passe, tu rencontreras : 💻 Une visio de 30 minutes avec Mathilde, notre DRH, afin de faire connaissance et de comprendre tes motivations; 🎧 Un échange avec Hugo, ton futur manager (30 min), pour faire te présenter plus en détail les missions, et cerner tes attentes; ✍️ Un cas pratique simple - (45 min) Tes avantages 💸 Les classiques Pass Navigo - pris en charge à 50% pour les jours où le vélo et les baskets restent à la maison Tickets restaurant - Swile - 9€ pris en charge à 50% Ce qui fait notre force Un CSE qui prend soin des employés avec de multiples avantages au cours de l'année 4 jours d",
       "language": "fr",
       "is_excluded_category": false,
       "exclude_reason": "",
-      "category": "Project Management",
-      "match_score": 68,
-      "match_summary": "该岗位为非营利组织的服务公民志愿项目（Service Civique），侧重跨文化交流、项目参与与弱势群体陪同。候选人的国际化背景与项目统筹能力较为契合，但由于岗位面向特定志愿性质且偏向社会公益，商科实习经历的商业导向与该公益项目存在一定契合差异。",
+      "category": "Project Management / Customer Success & Care",
+      "match_score": 92,
+      "match_summary": "该岗位属于 United Heroes 的 Care 与客户成功团队，高度契合候选人在项目管理、跨部门沟通、客户关系支持及 AI 工具赋能方面的真实经历。加分项包括优秀的结构化沟通与看板搭建能力，短板为缺少纯 SaaS Zendesk 产线直接客服经验，但可通过快速学习能力弥补。",
       "strengths": [
-        "具备跨文化背景（EDHEC管理学硕士及法语学习经历），契合国际化与多元文化环境",
-        "拥有良好的项目协调与跨部门沟通能力，能迅速适应团队并提出倡议"
+        "拥有跨部门沟通协作与客户问题追踪的丰富实操经验（如 CGN 协调商务、技术与售后团队，以及 OSS 搭建结构化跟进追踪看板）",
+        "熟练运用 Excel 及 AI 提效工具辅助数据看板搭建与 B2B 调研，完美呼应 JD 对 Tech 工具与 AI 应用的要求",
+        "具备优秀的中、英、法多语言沟通及文本编写能力，契合国际化 SaaS 客户支持与社群运营环境"
       ],
       "matched_keywords": [
-        "Gestion de projets",
-        "Interculturel",
-        "Accompagnement",
+        "Project Manager",
+        "Customer Success",
+        "Support",
+        "Relation Clients",
+        "Reporting",
+        "KPI",
+        "IA",
+        "Qualité / QA",
         "Communication"
       ],
       "missing_keywords": [
-        "Service civique",
-        "Vulnérabilité",
-        "Bénévolat"
+        "Zendesk",
+        "Braze",
+        "Mixpanel"
       ],
-      "tailored_headline": "Stage Business Development / Gestion de Projet / Communication (6 mois) | Disponible dès janvier 2027",
+      "tailored_headline": "Stage Chef·fe de Projet & Care / Customer Success (6 mois) | Disponible dès janvier 2027",
       "tailored_experiences": [
         {
           "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & conseil",
+          "role": "Stagiaire en développement commercial, relation client & coordination de projet",
           "bullets": [
-            "Coordination de réunions transverses et de projets internationaux avec des parties prenantes multiculturelles.",
-            "Production de supports de communication et de présentations vidéo pour sensibiliser différents publics cibles."
+            "Coordination de réunions transverses (technique, après-vente, marketing) avec 3 fournisseurs pour structurer les grilles d'offres et fluidifier la transmission d'informations auprès des clients.",
+            "Gestion de la relation client sur le terrain et suivi de 3 partenariats internationaux (contrats et accords-cadres), démontrant une forte capacité d'écoute active et de résolution de problèmes.",
+            "Constitution d'une base de données analytique et production de supports de présentation vidéo clairs et structurés pour accompagner le déploiement et la communication des projets."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing & support utilisateur",
+          "bullets": [
+            "Identification de 5 segments utilisateurs prioritaires et conception de supports de communication ciblés pour répondre aux interrogations des étudiants internationaux.",
+            "Suivi des performances et de la satisfaction via la mise en place d'un tableau de bord de conversion, générant 74 visites qualifiées et 11 demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en relation client & suivi opérationnel",
+          "bullets": [
+            "Création d'un outil structuré sur Excel pour centraliser les profils, les comptes rendus d'entretiens et les plannings de relance, garantissant un suivi rigoureux et sans perte de leads.",
+            "Gestion de comptes institutionnels et animation de contenus ciblés pour renforcer l'engagement et la satisfaction de la communauté cible."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Tableau de bord de décision & KPIs (EDHEC & EY)",
+          "bullets": [
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers pour fluidifier le reporting et la prise de décision de l'équipe (Certifié \"Excellent\").",
+            "Analyse quantitative et qualitative rigoureuse pour structurer des recommandations orientées performance et satisfaction client."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement des parties prenantes & Négociation (NUS – Singapour)",
+          "bullets": [
+            "Analyse des moteurs décisionnels et des besoins utilisateurs dans les interactions complexes afin de structurer des solutions relationnelles à valeur partagée."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-22T08:01:49.407Z"
+    },
+    {
+      "id": "2530169305",
+      "title": "Stage – Assistant(e) Marketing & Communication Automobile H/F",
+      "company": "BYD Harmony Auto France",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-assistant-e-marketing-communication-automobile-h-f-at-harmony-auto-france-4504081847",
+      "posted_at": "2026-12-22T00:06:28",
+      "employment_type": "INTERN",
+      "description": "Marketing & Communication Participer à la mise en place des campagnes marketing locales Aider à l’organisation d’événements en concession Créer des supports de communication print et digitaux Participer à l’animation des réseaux sociaux (Instagram, LinkedIn, TikTok…) Contribuer à la création de contenus photo / vidéo Digital & CRM Suivre et répartir les leads commerciaux Mettre à jour les outils CRM et bases de données clients Participer au suivi des performances marketing Réaliser des reportings simples sur les campagnes et actions commerciales Expérience Client Participer à l’amélioration de l’expérience client en showroom Veiller à la qualité de l’image de marque Contribuer au suivi de la e-réputation et des avis clients Le profil idéal Étudiant(e) en école de commerce, communication ou marketing Intérêt pour l’automobile, les nouvelles technologies ou les véhicules électriques Bonne maîtrise des réseaux sociaux et des outils digitaux À l’aise avec Canva, PowerPoint et Excel Créatif(ve), organisé(e) et dynamique Une première expérience en communication ou marketing est un plus Français courant requis ; l’anglais ou le chinois est un avantage Déroulement des entretiens Notre processus de recrutement est simple et rapide : 1️⃣ Un premier échange téléphonique ou visio (15–20 minutes) Pour faire connaissance et échanger sur votre parcours et vos motivations. 2️⃣ Un entretien avec le responsable Marketing Pour discuter plus en détail des missions du stage et de votre profil. Une réponse vous sera donnée rapidement après les entretiens.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Marketing & Communication",
+      "match_score": 92,
+      "match_summary": "Profil EDHEC très pertinent avec une double compétence Marketing et Business Development. L'expérience en création de contenu vidéo et la maîtrise du CRM/Excel sont des atouts majeurs pour BYD.",
+      "strengths": [
+        "Maîtrise trilingue (Français/Chinois/Anglais) idéale pour un groupe automobile international comme BYD",
+        "Expérience concrète en événementiel (Salon EnerGaïa) et création de contenus digitaux (18 vidéos)",
+        "Capacité démontrée à gérer des bases de données CRM et des reportings de performance"
+      ],
+      "matched_keywords": [
+        "Marketing",
+        "Communication",
+        "Réseaux sociaux",
+        "Canva",
+        "Excel",
+        "CRM",
+        "Contenus vidéo",
+        "Événementiel",
+        "Reporting"
+      ],
+      "missing_keywords": [
+        "Secteur Automobile",
+        "TikTok",
+        "E-réputation"
+      ],
+      "tailored_headline": "Stage Assistant Marketing & Communication (6 mois) | Disponible dès janvier 2027 | Bilingue Français/Chinois",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en Développement Commercial & Communication",
+          "bullets": [
+            "Représentation au salon EnerGaïa : prospection terrain auprès de grands comptes (EDF, SPIE), sécurisation de rendez-vous stratégiques et promotion de l'image de marque.",
+            "Création de contenus digitaux : réalisation de 18 supports vidéo promotionnels générant jusqu'à 1 000 vues par vidéo pour des investisseurs internationaux.",
+            "Coordination transverse : alignement des équipes techniques et commerciales pour structurer les offres et assurer le suivi des partenariats."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire Marketing Digital",
+          "bullets": [
+            "Études de marché et segmentation : identification de 5 segments cibles et création de supports de communication (Canva, PPT) adaptés à chaque audience.",
+            "Performance digitale : génération de 74 visites qualifiées et 11 consultations via des campagnes de contenu ciblées et suivi via dashboard."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire Promotion de Marque & CRM",
+          "bullets": [
+            "Gestion du pipeline CRM : création d'un outil de suivi structuré sur Excel pour optimiser la relance client et la gestion des leads commerciaux.",
+            "Animation éditoriale : production de contenus pour les réseaux sociaux institutionnels afin de renforcer l'engagement et la notoriété de la marque."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Dashboard & Analyse de Performance",
+          "bullets": [
+            "Conception d'un dashboard automatisé sur Excel pour le suivi des KPIs commerciaux et l'aide à la décision (Certifié 'Excellent')."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Négociation & Comportement Organisationnel (NUS)",
+          "bullets": [
+            "Analyse des leviers de décision pour structurer des propositions de valeur et des accords gagnant-gagnant dans un contexte B2B."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-22T08:01:49.407Z"
+    },
+    {
+      "id": "2530168733",
+      "title": "Stage – Customer Success Manager (CSM)",
+      "company": "Wiztrust",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-customer-success-manager-csm-at-wiztrust-4504080827",
+      "posted_at": "2026-12-22T00:01:05",
+      "employment_type": "INTERN",
+      "description": "Le rôle Stage · 6 mois · Paris · début janvier 2027 Le poste Stage de fin d'études de 6 mois à Paris, à partir de janvier 2027. Tu rejoins l'équipe Customer Success, qui accompagne après la signature des directions communication de grands groupes, du CAC 40, d'ETI et d'institutions. Tu es rattaché(e) à la Head of Customer Success. Ta mission : faire réussir nos clients au quotidien. Qu'ils utilisent vraiment Wiztrust, qu'ils en voient la valeur, qu'ils restent et qu'ils grandissent avec nous. Le timing compte. Nous lançons notre nouvelle offre, le Blueprint GEO : la réputation des marques dans les réponses des IA est un sujet que nos clients découvrent en ce moment. Tu participes à son déploiement dès le départ. Bon à savoir : certains jours, tu assures aussi la permanence du chat support, qui peut commencer dès 7h30. Ce n'est pas le cœur du poste, mais c'est important pour nos clients, qui publient souvent leurs annonces les plus sensibles tôt le matin. Ces jours-là, tu termines plus tôt ta journée. Nous recrutons en stage de fin d'études parce que nous voulons pouvoir te proposer un CDI à l'issue, si les résultats et l'envie sont là des deux côtés. Ton rôle Tu es intégré(e) à l'équipe Customer Success, dans un environnement soudé, exigeant et bienveillant. Tu travailles en binôme avec les CSM sur leurs comptes, et tu prends progressivement la main sur tes propres sujets. Tes missions Accompagner l'équipe CS sur notre nouvelle offre, le Blueprint GEO : préparer les documents et supports clients (présentations, guides, bilans), mettre en place les outils de suivi et de reporting, et contribuer à structurer la façon dont nous la déployons chez nos clients. Accompagner l'onboarding et la formation des nouveaux utilisateurs, pour une adoption forte de la plateforme. Participer aux permanences du chat support (Intercom) avec l'équipe, certains jours dès 7h30, d'abord en binôme, puis en autonomie. Préparer les bilans d'usage : analyser la performance d'un compte, en tirer des recommandations claires et actionnables. Suivre la santé des comptes : repérer les signaux faibles (baisse d'usage, départ d'un interlocuteur, licences dormantes) avant qu'ils ne deviennent des risques. Repérer les opportunités d'élargir la collaboration et les remonter aux CSM avec les éléments qui les justifient. Tenir la donnée client au cordeau dans Planhat et Notion : interlocuteurs à jour, historique des échanges, comptes rendus de rendez-vous. Remonter au Produit, de façon structurée, les irritants et les demandes récurrentes des clients. Contribuer aux projets de l'équipe : newsletters clients, Club Wiztrust, contenus de formation. Utiliser l'IA au quotidien pour préparer un rendez-vous, analyser un compte ou rédiger une réponse, avec les assistants construits en interne. Réussir dans ce stage, c'est Au bout de 3 mois : tu es autonome sur le chat. Tu connais la plateforme assez bien pour former un utilisateur seul(e), et tu livres des bilans d'usage que les CSM présentent tels quels à leurs clients. Au bout de 6 mois : tu suis toi-même quelques comptes, tu as livré des supports et des outils qui servent à l'équipe pour déployer le Blueprint GEO, et tu as documenté ce qui marche pour que le prochain stagiaire démarre plus vite. C'est sur cette base que se décide la suite en CDI. Ce que tu trouveras en arrivant Un produit installé depuis des années chez des grands comptes que tout le monde connaît. Des outils en place : Planhat, Intercom, Notion, et des assistants IA construits en interne. Un onboarding structuré sur le produit, nos clients et le marché de la communication corporate. Une appétence IA forte, avec des IA Days réguliers où toute l'entreprise teste, apprend et progresse ensemble. Ce que l'on cherche Tu pourrais t'épanouir dans ce stage si… Tu es en dernière année d'école de commerce, de communication, d'IEP ou de master, et tu cherches un stage de fin d'études de 6 mois sous convention. Tu as déjà une première expérience (stage, alternance, job étudiant) au contact de clients. Commencer certains jours à 7h30 ne te pose pas de problème. Tu es rigoureux(se) jusque dans le détail : une date fausse, un nom mal orthographié ou une demande sans suivi te dérangent vraiment. Tu écris un français impeccable : tes interlocuteurs sont des directeurs et directrices de la communication, ils lisent tout. Tu aimes comprendre le besoin derrière une demande, et tu préfères anticiper un problème plutôt que d'attendre qu'il arrive. Tu es à l'aise ave",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Customer Success / Partnerships & Project Management",
+      "match_score": 92,
+      "match_summary": "该岗位为 Wiztrust 的 Customer Success Manager 实习生，高度契合候选人的商务沟通、客户跟进与项目管理能力；候选人具备扎实的 B2B 客户追踪、法语书面表达及 AI 工具应用经验，但需在简历中进一步突出客户关系管理、跟进及交付细节。",
+      "strengths": [
+        "具备出色的 B2B 客户沟通、跟进与关系维护经验（如 Oss 客户谈判进度追踪、CGN 展会大客户破冰），完全契合 Customer Success 核心要求。",
+        "法语达到 B2B 商务沟通水平（B2C/B2B 实习和法语专业背景），能自如撰写面向企业高管的专业材料。",
+        "熟练掌握 Excel 数据看板与 AI 工具（AI workflow），契合 Wiztrust 对数据追踪与 AI 协作的期望。"
+      ],
+      "matched_keywords": [
+        "Customer Success",
+        "B2B",
+        "Stage",
+        "Paris",
+        "Reporting",
+        "Excel",
+        "Notion",
+        "IA",
+        "Communication"
+      ],
+      "missing_keywords": [
+        "Intercom",
+        "Planhat",
+        "Onboarding client",
+        "Blueprint GEO"
+      ],
+      "tailored_headline": "Stage Customer Success & Gestion de Projet (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & relation client",
+          "bullets": [
+            "Prospection B2B terrain au salon EnerGaïa sans rendez-vous préalable : segmentation des leads, échange avec des grands comptes et sécurisation de rendez-vous ciblés avec des responsables marketing.",
+            "Coordination de réunions transverses et suivi rigoureux de dossiers clients internationaux (contrats, accords-cadres et NDA) garantissant une communication fluide et documentée.",
+            "Constitution de bases de données structurées et réalisation de supports de présentation de qualité pour appuyer les décisions commerciales et le suivi des comptes."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en marketing & accompagnement utilisateur",
+          "bullets": [
+            "Réalisation d'études de marché ciblées et identification de segments prioritaires pour optimiser l'approche et l'engagement des utilisateurs de la plateforme.",
+            "Conception de supports de communication adaptés par profil et suivi des performances via des tableaux de bord, générant 74 visites qualifiées et 11 demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en suivi commercial & relation client",
+          "bullets": [
+            "Création d'un outil structuré de suivi des relations et négociations sur Excel (profils, comptes rendus d'entretiens et historiques de contact), assurant un suivi sans faille des comptes.",
+            "Segmentation des prospects par besoins spécifiques et gestion des comptes pour améliorer la satisfaction et fidéliser les utilisateurs."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Outils de Suivi & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Conception d'un modèle de tarification B2B et analyse de la rentabilité par segment client, garantissant une cohérence tarifaire optimale (Projet certifié \"Excellent\").",
+            "Création d'un dashboard automatisé sur Excel pour synthétiser les KPIs de performance et fluidifier le reporting et le suivi opérationnel."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des moteurs décisionnels et des besoins des parties prenantes pour structurer des propositions orientées vers la valeur et la satisfaction client."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-22T08:01:49.407Z"
+    },
+    {
+      "id": "2530168648",
+      "title": "Strategy & Operations - Bras droit Directeur Commercial",
+      "company": "Climb",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/strategy-operations-bras-droit-directeur-commercial-at-climb-4504093376",
+      "posted_at": "2026-12-22T00:01:03",
+      "employment_type": "INTERN",
+      "description": "Ton rôle : Tu seras le bras droit du Directeur Commercial, au cœur de la performance de l'entreprise ! Comment ? En aidant Climb à structurer, piloter et optimiser son activité commerciale grâce à la data, à l'analyse et à l'IA. Concrètement, tu analyseras la performance de l'équipe, construiras les outils de pilotage, automatiseras les tâches à faible valeur ajoutée et prendras en charge de bout en bout des projets commerciaux : tu prends un problème, tu l'analyses, tu proposes une solution et tu l'exécutes. Ton équipe : Tu travailleras main dans la main avec la direction et l'équipe commerciale. Rattaché(e) à Claude (Directeur Gestion Privée), tu seras son interlocuteur privilégié sur les sujets d'analyse, de pilotage et de structuration. Tu seras l'appui de l'équipe pour lui fournir des outils, des analyses et des recommandations qui l'aident à performer. Quand peux-tu commencer ? Le poste est à pourvoir dès que possible ! Tes 3 missions principales : (i) Analyse de la performance et pilotage commercial (ii) Structuration, automatisation et IA (iii) Exécution de projets stratégiques et opérationnels Concrètement, en quelques missions : Analyser la performance commerciale (pipe, conversion, collecte, productivité) et identifier les leviers de croissance Construire et faire évoluer les tableaux de bord et reportings de pilotage (Salesforce, Google Sheets…) Automatiser les process et reportings en t'appuyant sur Claude et les outils d'IA Structurer les process commerciaux et formaliser les bonnes pratiques Préparer les supports de réunion et de présentation (réunions d'équipe, points de pilotage, supports de présentation produits : SCPI, allocation d'actifs, private equity…) Piloter de bout en bout des projets commerciaux, de l'analyse du problème à la mise en œuvre de la solution Formuler des recommandations fiables et étayées à destination de la direction Tu veux en savoir plus ? Postule et échangeons ensemble ! Formation : Étudiant(e) en M1 / M2 ou en année de césure Université Paris Dauphine, école de commerce, IAE ou master universitaire de premier plan en Finance, Gestion ou Data Aucune connaissance préalable en gestion de patrimoine n'est requise Compétences et qualités requises : Esprit analytique & rigueur → structurer un problème, exploiter la donnée et en tirer des conclusions claires et actionnables Autonomie & rapidité d'exécution → prendre un sujet, le faire avancer et le mener à terme sans attendre qu'on te dise comment faire Aisance avec Excel / Google Sheets et la data, et un vrai réflexe d'utilisation de Claude et des outils d'IA au quotidien Bon relationnel et sens de la communication pour travailler efficacement avec la direction et les équipes (on ne cherche pas un profil commercial) Ce qui fera la différence : Une première expérience en conseil, Strategy & Ops, RevOps, business analysis ou en startup / fintech Une capacité à proposer des idées pour améliorer la performance et à les mettre en œuvre toi-même Une bonne maîtrise des outils de suivi et de reporting : CRM Salesforce, Google Workspace (Sheets, Slides, Docs)… Une appétence pour l'automatisation et le no-code Processus de recrutement : Un entretien avec notre stagiaire pour mieux te connaître, te parler du stage et répondre à tes questions Un entretien avec notre Directeur Gestion Privée, idéalement dans nos bureaux Un entretien final avec Aldric, notre CEO, pour poser tes dernières questions",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Strategy / Consulting / RevOps",
+      "match_score": 92,
+      "match_summary": "候选人的EDHEC背景、Excel建模与AI工作流能力与Climb的Strategy & Operations岗位高度契合。EasySales项目的Pricing与Dashboard经验完美对标JD的商务数据分析与看板搭建需求。",
+      "strengths": [
+        "EDHEC商科背景及间隔年协议完全符合招聘要求",
+        "具备扎实的Excel数据分析、仪表盘搭建及AI工具辅助工作流经验",
+        "兼具商务运营与项目独立交付能力（从问题分析到落地执行）"
+      ],
+      "matched_keywords": [
+        "analyse de la performance",
+        "tableaux de bord",
+        "Excel",
+        "IA",
+        "automatisation",
+        "projets stratégiques",
+        "autonomie",
+        "esprit analytique"
+      ],
+      "missing_keywords": [
+        "Salesforce",
+        "gestion de patrimoine"
+      ],
+      "tailored_headline": "Stage Strategy & Operations / Bras droit Directeur Commercial (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & analyse de performance",
+          "bullets": [
+            "Pilotage et structuration de la prospection B2B au salon EnerGaïa (segmentation des leads EPC, suivi des entretiens et coordination des comptes-rendus) pour optimiser l'efficacité commerciale.",
+            "Analyse financière et opérationnelle d'une base de 186 entreprises en redressement judiciaire ; conception de 18 supports de présentation vidéo (300 à 1 000 vues) pour appuyer les décisions d'investissement.",
+            "Coordination de revues transverses avec 3 fournisseurs pour structurer les grilles tarifaires, les conditions commerciales et le suivi des contrats (1 signé, 2 en cours)."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en marketing & analyse de données",
+          "bullets": [
+            "Réalisation d'études de marché et d'analyses concurrentielles pour identifier 5 segments prioritaires et structurer l'approche par cible.",
+            "Conception de tableaux de bord de suivi des conversions et d'outils de pilotage, générant 74 visites qualifiées et 11 demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en structuration des processus & suivi commercial",
+          "bullets": [
+            "Création d'un outil de suivi structuré sur Excel (profils clients, comptes-rendus d'entretiens, et indicateurs de relance) pour fiabiliser le pipeline et automatiser le suivi des leads.",
+            "Segmentation des prospects et gestion des comptes institutionnels pour optimiser les performances commerciales et les taux de conversion."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard de Pilotage (EDHEC & EY)",
+          "bullets": [
+            "Construction d'un modèle de pricing B2B data-driven et analyse d'élasticité prix pour optimiser la rentabilité par segment (Projet certifié 'Excellent').",
+            "Conception d'un dashboard automatisé sur Excel pour centraliser les KPIs commerciaux et financiers, fluidifiant le reporting et l'aide à la décision."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des moteurs décisionnels dans les négociations pour structurer des propositions à valeur partagée."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-22T08:01:49.407Z"
+    },
+    {
+      "id": "2530168900",
+      "title": "Stage Marketing",
+      "company": "TRESO2",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-marketing-at-pytheas-capital-treso2-4504091454",
+      "posted_at": "2026-12-22T00:01:02",
+      "employment_type": "INTERN",
+      "description": "Le rôle TRESO2 est une fintech française partenaire de Bpifrance. Sa plateforme, utilisée par plus de 1 000 entreprises, automatise la gestion des factures électroniques et permet de les faire financer pour préserver la trésorerie. Nous recherchons un(e) stagiaire pour rejoindre l’équipe marketing de TRESO2 et soutenir la création et la diffusion de contenu. Le poste se situe au croisement entre la rédaction, la gestion de réseaux sociaux (LinkedIn) et la création de contenus multi-formats (guides, vidéos, checklists, etc.) Tu travailleras au quotidien avec la Content Manager, Agathe, et la Directrice Marketing, Mathilde, pour contribuer à faire de TRESO2 une référence sur ses sujets d’expertise et rendre visible la marque auprès de ses cibles, sur un marché de plus en plus concurrentiel. Missions principales Contenu et SEO Tu seras formé(e) sur les sujets pour pouvoir les expliquer de manière pédagogique et sans jargon à une cible de directeurs financiers ou de dirigeants. Articles : écrire des articles de blog pensés pour le référencement SEO et GEO Contenus de fond : participer à la création de contenus qui nous distinguent (checklists, guides, one-pagers…) Emailing : participer à la rédaction des emails clients sur les mises à jour produit et les séquences de nurturing destinées aux prospects Veille : suivre les sujets et les formats du marché et proposer des idées de contenus IA : intégrer l’IA pour améliorer les processus, en gardant la touche humaine indispensable Augmenter la visibilité de TRESO2 sur LinkedIn Tenir le calendrier éditorial en intégrant les priorités de communication de l’équipe Écrire les posts et coordonner la création de contenus multi-formats (photo, vidéo produit, cas clients, etc.) Ghostwriting : écrire les posts du fondateur, dans sa voix Engager la communauté en commentant les posts sur nos sujets Améliorer notre visibilité : suivre les résultats des posts, recommander les meilleurs formats, être en veille permanente sur les bonnes pratiques et les nouveautés. Le profil idéal Formation : Bac +4/5 - Formation littéraire, école de commerce, communication ou journalisme Ce qui compte vraiment pour nous : Une excellente plume, capable de changer de ton selon la personne qui signe Une première expérience en marketing/communication avec idéalement une expérience en ghostwriting Une pratique de l’IA appliquée au contenu : tu sais utiliser l’IA pour optimiser tes tâches en gardant du recul pour ne pas rogner sur la qualité et l’authenticité des productions Une appétence ou une curiosité pour le secteur de la finance serait un plus Ce qu'on t'offre Une mission avec de vraies responsabilités, dans une fintech en croissance où ton travail a un impact direct Une formation concrète aux meilleures pratiques du marketing à l’ère de l’IA Un environnement bienveillant et exigeant : on te fait confiance, on te challenge, on t'accompagne Une gratification de 1000€ par mois Des locaux au cœur du 8e arrondissement de Paris Carte Edenred+ pour tes repas 50 % de ton abonnement transport pris en charge Déroulement des entretiens Premier entretien avec Agathe, Content Manager : faire connaissance, comprendre ton parcours, tes motivations et te présenter la vision marketing de TRESO2 et le détail de tes missions. Cas pratique : Test de rédaction servant de base de discussion à un second entretien. 2e entretien avec Agathe et Mathilde, Directrice Marketing : présentation et débriefing du cas pratique.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Marketing",
+      "match_score": 92,
+      "match_summary": "该岗位为TRESO2的Marketing实习生，候选人具备商科背景（EDHEC）、扎实的内容创作与视频制作经验（CGN 18条推介视频）、出色的跨文化沟通能力及AI工具工作流应用，与JD高度契合。",
+      "strengths": [
+        "拥有丰富的多媒体内容创作与视频推介经验（CGN 18条视频，单条播放量达300-1000次）",
+        "具备扎实的市场调研与细分客群运营经验（Platform for Youth Employment）",
+        "熟练运用AI辅助工具及高级Excel提升工作流效率"
+      ],
+      "matched_keywords": [
+        "marketing",
+        "réseaux sociaux",
+        "LinkedIn",
+        "création de contenu",
+        "IA",
+        "veille",
+        "finance"
+      ],
+      "missing_keywords": [
+        "SEO",
+        "ghostwriting",
+        "emailing"
+      ],
+      "tailored_headline": "Stage Marketing & Communication (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en marketing & développement commercial",
+          "bullets": [
+            "Réalisation de 18 présentations vidéo et supports de communication (300 à 1 000 vues chacun) pour valoriser des solutions d'investissement et accroître la visibilité de la marque.",
+            "Coordination de campagnes de communication et de réunions transverses avec les équipes marketing et techniques pour structurer l'offre de contenu."
           ]
         },
         {
           "id": "exp-pyed",
           "role": "Stagiaire au département marketing",
           "bullets": [
-            "Réalisation d'études de marché cible et identification de segments pour adapter les actions aux besoins des publics.",
-            "Conception de supports de communication ciblés et animation de relations de conseil personnalisées."
+            "Réalisation d'études de marché et segmentation des audiences cibles pour concevoir des supports de communication et des contenus visuels adaptés par profil.",
+            "Suivi des performances et de la portée des campagnes via un tableau de bord de conversion, générant 74 visites qualifiées et 11 demandes de consultation."
           ]
         },
         {
           "id": "exp-oss",
           "role": "Stagiaire en promotion de la marque & suivi commercial",
           "bullets": [
-            "Gestion de la relation avec des publics institutionnels et création de contenus éditoriaux pour renforcer l'engagement.",
-            "Suivi rigoureux des interactions et des besoins des utilisateurs au sein d'une structure organisationnelle."
+            "Gestion des comptes institutionnels et création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et l'engagement de l'audience.",
+            "Mise en place d'un outil de suivi structuré sur Excel pour optimiser la conversion des prospects et la gestion des campagnes de relance."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Dashboard d'Aide à la Décision & Analyse B2B (EDHEC & EY)",
+          "bullets": [
+            "Conception d'un Dashboard automatisé sur Excel et analyse quantitative pour synthétiser les KPIs commerciaux et financiers (Projet certifié \"Excellent\")."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": []
+        }
+      ],
+      "fetched_at": "2026-12-22T08:01:49.407Z"
+    },
+    {
+      "id": "2530170152",
+      "title": "Business Development Representative (BDR) - Stage",
+      "company": "Jint (ex-Mozzaik365)",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/business-development-representative-bdr-stage-at-jint-ex-mozzaik365-4504086498",
+      "posted_at": "2026-12-21T23:50:27",
+      "employment_type": "INTERN",
+      "description": "Le rôle Nous recherchons un/e Business Development Representative pour générer de la croissance en assurant la génération de leads et gérer le début du cycle de vente. Tes missions : Identifier les prospects, trouver les contacts des décisionnaires. Contacter les prospects de manière créative et personnalisée pour décrocher des rendez-vous. Appeler, pré-qualifier et convaincre ces prospects par téléphone. Effectuer des rendez-vous d'intro avec des décisionnaires en grands comptes B2B. Obtenir des rendez-vous pour les Account Executives. Effectuer un suivi de ces prospects jusqu’à la passation. Faire une veille sur les best practices et outils outbound. Ton équipe : Une équipe de 5 Sales (SAE + BDR). L’équipe Partnerships qui fait partie intégrante du cycle de vente. Le profil idéal En parcours Bac +5 en école de commerce (ou similaire) Une première expérience en prospection ou sur un poste commercial est un plus. Doté/e d’excellentes capacités écrites et orales en français et anglais. Entrepreneur/se dans l’âme, tu aimes avoir de l’impact. Ambitieux/se, tu aimes te fixer des objectifs et aimes les dépasser. Orienté/e résultat, tu as une vraie capacité à écouter et à animer un groupe. Dynamique, énergique et proactif/ve. Curieux/se et impliqué/e. Organisé/e, bonne gestion du temps et des priorités, rigoureux/se. Ce que nous proposons Une culture d'entreprise est basée sur trois piliers : la transparence, l'entraide, l'excellence et l'engagement. Un poste responsabilisant, challengeant et formateur. Des perspectives d’embauche en CDI. Un parcours d'onboarding et une formation Sales continue. Une évolution rapide dans une boite en croissance. Un jour de télétravail par semaine. Des tickets restaurants (Swile). Des événements fréquents (afterworks, Christmas Party, Summer Party, séminaires, team buildings…). Nous fournissons le matériel (ordinateur, etc.). C'est obligatoire mais nous avons aussi : mutuelle (Alan) et remboursement de l'abonnement transports à hauteur de 50%. Déroulement des entretiens Entretien RH Mise en situation avec Antoine, notre CRO Un entretien final avec Florian, notre CEO, et Antoine. En fin de process, tu rencontreras aussi les équipes autour d'un team fit, pour mieux te projeter parmi nous !",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Partnerships / BD",
+      "match_score": 92,
+      "match_summary": "候选人高度契合该 BDR 岗位：EDHEC 商科背景、具备扎实的 B2B 拓客与展会现场破冰经验（EnerGaïa 零预约约见 EDF 等 3 家市场经理），且在 OSS 实习中熟练使用 Excel 追踪表管理客户漏斗，法语流利且充满创业精神与结果导向。",
+      "strengths": [
+        "具备真实的高强度 B2B 拓客、展会破冰与直面决策者的实战战绩（EnerGaïa 零预约约见 EDF 市场经理）",
+        "精通 Excel 结构化客户跟进与谈判进度追踪，拥有出色的时间管理和多线程漏斗管理能力",
+        "EDHEC 商科背景，具备极强的语言表达、跨部门沟通及跨文化商务谈判能力（英语 C1，法语 B2）"
+      ],
+      "matched_keywords": [
+        "Business Development",
+        "Génération de leads",
+        "Prospection B2B",
+        "Rendez-vous",
+        "Décisionnaires",
+        "Suivi",
+        "École de commerce",
+        "Français",
+        "Anglais"
+      ],
+      "missing_keywords": [
+        "Sales automation tools",
+        "Cold calling outbounds"
+      ],
+      "tailored_headline": "Stage Business Development & BDR (6 mois) | EDHEC PGE · Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en Business Development & Prospection B2B",
+          "bullets": [
+            "Prospection B2B terrain au salon EnerGaïa sans rendez-vous préalable : segmentation rapide des grands EPC (SPIE, EDF) en leads tièdes et froids, débouchant sur des entretiens directs avec des responsables marketing dont EDF.",
+            "Coordination de revues commerciales et techniques avec 3 fournisseurs pour structurer les grilles tarifaires ; suivi de 3 partenariats internationaux (1 contrat signé, 2 accords-cadres et NDA en revue).",
+            "Élaboration d'une base de prospection ciblée et de présentations pitch vidéo (300 à 1 000 vues) pour engager de nouveaux partenaires et décideurs."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire Marketing & Génération de Leads",
+          "bullets": [
+            "Conception de supports ciblés par profil et qualification de segments prioritaires pour optimiser l'acquisition et l'engagement des prospects.",
+            "Suivi des conversions via tableau de bord, générant 74 visites qualifiées et 11 demandes de consultation approfondie."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en Développement Commercial & Suivi Pipeline",
+          "bullets": [
+            "Création d'un outil structuré de suivi des négociations clients sur Excel (profils, comptes rendus, dates de contact et relances), assurant une gestion rigoureuse du pipeline sans perte de leads.",
+            "Segmentation des prospects et gestion des comptes institutionnels pour améliorer les taux de conversion et l'efficacité des relances."
           ]
         }
       ],
@@ -311,13 +744,997 @@
         {
           "id": "proj-nus",
           "included": true,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "title": "Projet de Recherche : Négociation Commerciale & Comportement des Décideurs (NUS)",
           "bullets": [
-            "Analyse des dynamiques relationnelles et des moteurs décisionnels dans des contextes interpersonnels complexes."
+            "Analyse des moteurs décisionnels et des leviers relationnels dans les négociations B2B afin de structurer des propositions commerciales convaincantes et des accords gagnant-gagnant."
           ]
         }
       ],
-      "fetched_at": "2026-12-21T08:24:38.704Z"
+      "fetched_at": "2026-12-22T08:01:49.407Z"
+    },
+    {
+      "id": "2530169335",
+      "title": "Stagiaire Product Marketing",
+      "company": "Padam Mobility",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stagiaire-product-marketing-at-padam-mobility-4504096184",
+      "posted_at": "2026-12-21T23:50:27",
+      "employment_type": "INTERN",
+      "description": "Le rôle En tant que Stagiaire Product Marketing, vous avez pour rôle principal de rendre la solution SaaS vendue par Padam Mobility la plus compréhensible possible pour nos partenaires et clients (territoires, opérateurs de transport...) afin qu’ils appréhendent au mieux l’impact que nous pouvons avoir pour leurs usagers. Rattaché(e) à l'équipe Marketing et en collaboration avec votre tutrice Carla, Product Marketing Manager, vous travaillez étroitement avec des parties prenantes variées, en interne (produit, avant-vente, customer success) comme en externe (partenaires, prospects et clients de Padam Mobility). Vos missions : Vous pilotez le cycle des notes de mises à jour : collecte des infos clés auprès de l’équipe Produit, puis rédaction et diffusion des communications pour valoriser les évolutions de nos interfaces auprès de nos clients. Vous créez des supports de présentation simples et visuels pour transformer les nouveautés techniques en arguments clairs. L’objectif : aider les commerciaux et les clients à comprendre l’intérêt des fonctionnalités. Vous assurez la veille stratégique à travers des analyses comparatives sur la concurrence et le marché, et une synthèse mensuelle à destination de l’ensemble de l’entreprise. Vous contribuez au lancement de nouvelles fonctionnalités en participant au choix des canaux de communication et à la création des contenus (webinaires, tutoriels vidéo, mailings dédiés). Vous suivez les performances d’utilisation de nos interfaces en suivant les indicateurs d’adoption des fonctionnalités sur Metabase. Vous participez à la conception des “Clubs Clients” : déroulé de l’événement, création des supports (présentations, guides de discussion pour les équipes internes, outils d’animation d’ateliers). Vous épaulez l’équipe sur des projets transverses : amélioration de nos outils de communication et de nos processus marketing selon les projets du moment. Le profil idéal Vos 2 plus grandes qualités sont votre rigueur et votre capacité à avoir de l’impact ? Vous êtes au bon endroit ! Plus précisément, quelques signes qui ne trompent pas : Vous parlez et écrivez couramment français et anglais (niveau C1/C2). Toute autre langue européenne est un plus, Vous avez d’excellentes capacités rédactionnelles et êtes capable de rédiger des contenus clairs. Comme un influenceur LinkedIn, mais en mieux. Pas comme un influenceur LinkedIn, du coup. 🤔 Vous avez le goût du détail pour créer des supports (présentations, fiches...) modernes et professionnels. Vous suivez une formation orientée Marketing, Communication, Sciences Politiques, Urbanisme, Aménagement du territoire… Votre curiosité vous pousse à essayer de nouvelles choses, quitte à vous tromper et à apprendre de vos erreurs. C’est un gros plus si : Un peu à la manière de Thomas Anderson, vous êtes à l’aise avec les chiffres, les données, les outils de data vizualisation... Vous êtes intéressé(e) par le monde des transports en commun, de la mobilité, de l'aménagement du territoire... Vous avez déjà travaillé sur une newsletter, Vous maîtrisez (ou souhaitez apprendre) l’usage de Salesforce, Confluence, Notion, Claude, Gemini, etc... Vous ne dites non aux cookies que sur internet. 🍪 Ce que Padam Mobility vous offre : Télétravail possible, Parking à vélo et forfait mobilités durables (FMD), Des collaborateurs compétents et passionnés qui vous tireront vers le haut, Une équipe pluridisciplinaire de haut vol, à taille humaine où votre travail sera indispensable et reconnu, Un environnement responsabilisant favorable aux essais, aux erreurs, encourageant les prototypes et la prise d’initiative, Un secteur passionnant où il reste tant de choses à inventer... Et bien sûr : participer à la vie de l’équipe et ne pas se prendre trop au sérieux. 😍 A bientôt, futur(e) collègue ! Mesdames, candidatez ! Il est démontré par plusieurs études que les femmes ont tendance à moins candidater que les hommes aux offres d'emploi si elles ne remplissent pas tous les critères*. Pourtant, ceux-ci sont essentiellement indicatifs et ne font donc pas office de référence absolue lorsque nous traitons les candidatures. Sautez le pas, donnez-vous une chance de nous rencontrer ! *Gender Insights Report for LinkedIn Déroulement des entretiens Un premier échange en visioconférence avec Camille, Responsable du Recrutement (30 minutes), Une étude de cas à réaliser chez vous... ... Et à restituer dans le cadre d'un entretien avec Delphine, Chief Marketing Officer et Carla, Product M",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Marketing",
+      "match_score": 92,
+      "match_summary": "候选人在产品/市场营销、数据看板追踪、竞品分析及面向多方受众的内容产出方面拥有扎实的实习经验，极度匹配 Padam Mobility 的 Product Marketing 岗位需求。",
+      "strengths": [
+        "具备扎实的市场营销调研、受众细分与视觉/文字内容呈现能力",
+        "熟练使用数据看板与分析工具，能够进行产品功能采用指标追踪",
+        "拥有出色的跨部门协同与内外部利益相关方沟通经验"
+      ],
+      "matched_keywords": [
+        "Product Marketing",
+        "supports de présentation",
+        "veille stratégique",
+        "analyses comparatives",
+        "indicateurs d'adoption",
+        "projets transverses"
+      ],
+      "missing_keywords": [
+        "Salesforce",
+        "Confluence",
+        "Notion",
+        "Metabase"
+      ],
+      "tailored_headline": "Stage Product Marketing & Communication (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en marketing produit & développement commercial",
+          "bullets": [
+            "Coordination de réunions transverses avec les équipes techniques et marketing pour structurer les présentations d'offres et valoriser les innovations auprès des partenaires et clients.",
+            "Réalisation de 18 présentations vidéo et supports de communication visuelle (300 à 1 000 vues chacune) pour vulgariser des solutions techniques et orienter les décisions d'investissement."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing",
+          "bullets": [
+            "Conception de supports de présentation visuels et de contenus ciblés par profil d'audience (SHS, commerce, sciences) pour clarifier la proposition de valeur de la plateforme.",
+            "Mise en place d'un tableau de bord de suivi des performances d'utilisation et de conversion, générant 74 visites qualifiées et 11 demandes de consultation approfondie."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & suivi commercial",
+          "bullets": [
+            "Création de contenus éditoriaux ciblés et gestion des comptes institutionnels pour renforcer la notoriété de la marque et l'engagement des utilisateurs.",
+            "Mise en place d'outils de suivi structurés pour analyser l'efficacité des campagnes de communication et optimiser les interactions avec les clients."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
+          "bullets": [
+            "Analyse quantitative et qualitative et construction d'un modèle data-driven pour optimiser la clarté et la rentabilité par segment (Projet certifié \"Excellent\").",
+            "Conception d'un Dashboard automatisé sur Excel pour suivre les KPIs d'adoption et de performance, fluidifiant le reporting et l'aide à la décision."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale",
+          "bullets": [
+            "Analyse des moteurs décisionnels des parties prenantes afin de structurer des messages et des présentations à forte valeur ajoutée."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-22T08:01:49.407Z"
+    },
+    {
+      "id": "2530169142",
+      "title": "Stage - Communication, Création & Événementiel",
+      "company": "Starburst",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-communication-cr%C3%A9ation-%C3%A9v%C3%A9nementiel-at-starburst-4504095280",
+      "posted_at": "2026-12-21T23:50:27",
+      "employment_type": "INTERN",
+      "description": "Le rôle Vous êtes passionné(e) par la création de contenu, le design et les environnements innovants ? Vous aimez autant concevoir un visuel impactant que participer à l’organisation d’un événement ou échanger avec des acteurs clés d’un écosystème ? Vous souhaitez évoluer dans un environnement dynamique, à la croisée de la communication, du business et de l’innovation, avec une forte dimension internationale ? Rejoignez-nous ! Au cœur de l’écosystème aérospatial & défense, nous travaillons avec des startups, des grands groupes et des institutions pour connecter les bons acteurs, faire émerger des opportunités et valoriser des projets à fort impact. Dans ce cadre, nous recherchons un(e) stagiaire capable d’intervenir sur des sujets variés, créatifs et exposés, avec une vraie place donnée à l’initiative. En collaboration directe avec l’équipe innovation et l’équipe communication, vous bénéficierez d’une forte autonomie et contribuerez activement à nos projets, notamment sur : La création de contenus visuels et marketing (supports de communication, brochures, réseaux sociaux) La structuration et le déploiement de la communication digitale La refonte et l’amélioration de nos supports web L’organisation et le support à des événements (conférences, programmes d’accélération) L’interaction avec un écosystème varié (startups, grands groupes, partenaires institutionnels) Ce stage offre une expérience très complète et 360°, au croisement des enjeux innovation et communication, avec une exposition directe à des projets concrets et la possibilité de prendre rapidement des responsabilités. Le profil idéal Étudiant(e) en communication, marketing, design ou équivalent À l’aise avec les outils de création (Canva minimum) Intérêt pour le web, le design et les environnements digitaux Français et anglais courants (obligatoire) Soft skills clés : Excellent relationnel, à l’aise en interaction Curiosité et intérêt pour l’innovation Autonomie et proactivité Esprit d’initiative Capacité à gérer plusieurs projets en parallèle À l’aise dans des environnements dynamiques et événementiels 👉 Une appétence ou une première expérience dans les secteurs technologiques, aérospatial ou défense est un vrai plus. Déroulement des entretiens Un premier échange avec le/la Manager Marketing & Communication Un second entretien avec l’équipe Un cas pratique pourra être proposé selon les profils 👉 La présentation d’un portfolio (fortement recommandé) sera un réel plus pour appuyer votre candidature.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Marketing & Communication",
+      "match_score": 92,
+      "match_summary": "候选人在展会公关破冰、多媒体内容创作（如18个视频推介300-1000次播放）及跨部门活动/生态圈拓展方面表现优异，完美契合Starburst传播、内容创作与活动支持的需求；中法英三语及EDHEC商科背景为核心加分项。",
+      "strengths": [
+        "具备大型展会现场B2B破冰、客户互动及活动跟进经验（EnerGaïa展会与EDF等高管直接对接）",
+        "拥有扎实的内容创作与多媒体营销经验（制作18个视频推介、社媒运营、设计宣传物料）",
+        "EDHEC商科背景，中法英流利，具备出色的跨文化沟通与项目多任务并行能力"
+      ],
+      "matched_keywords": [
+        "création de contenu",
+        "communication",
+        "événementiel",
+        "écosystème",
+        "startups",
+        "partenaires",
+        "Canva",
+        "Français et anglais courants",
+        "Autonomie et proactivité"
+      ],
+      "missing_keywords": [
+        "aérospatial",
+        "défense",
+        "portfolio"
+      ],
+      "tailored_headline": "Stage Communication, Marketing & Événementiel (6 mois) | EDHEC PGE · Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en communication, développement commercial & événementiel",
+          "bullets": [
+            "Participation active au salon EnerGaïa pour le client CLOU Electronics : prospection terrain, animation des échanges avec les acteurs clés (SPIE, EDF) et valorisation de l'offre auprès de l'écosystème énergétique.",
+            "Conception de 18 présentations vidéo de pitch (générant 300 à 1 000 vues chacune) et production de supports de communication visuelle et marketing pour des projets innovants.",
+            "Coordination de réunions transverses avec des partenaires internationaux et gestion des supports documentaires et des accords-cadres."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing & communication digitale",
+          "bullets": [
+            "Réalisation d'études de marché cible, d'analyses concurrentielles et segmentation des audiences (5 segments prioritaires) pour optimiser le positionnement de la marque.",
+            "Création de supports de présentation, de contenus promotionnels ciblés et animation de la communication digitale, générant 74 visites qualifiées et 11 demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & gestion de projets",
+          "bullets": [
+            "Création d'un outil structuré de suivi des interactions clients et des prospects sur Excel pour optimiser le pipeline relationnel et le suivi des campagnes.",
+            "Gestion des comptes institutionnels, segmentation des prospects et création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et l'engagement de l'audience."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Dashboard de Pilotage & Stratégie B2B (EDHEC & EY)",
+          "bullets": [
+            "Conception d'un modèle de stratégie B2B orienté data et optimisation des segments clients (Projet certifié 'Excellent').",
+            "Création d'un dashboard visuel et automatisé sur Excel pour le suivi des KPIs de performance et la communication de gestion."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": []
+        }
+      ],
+      "fetched_at": "2026-12-22T08:01:49.407Z"
+    },
+    {
+      "id": "2530168603",
+      "title": "Stage - Assistant(e) Account Manager",
+      "company": "FAUME",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-e-account-manager-at-faume-4504091351",
+      "posted_at": "2026-12-21T23:38:25",
+      "employment_type": "INTERN",
+      "description": "Le rôle En tant qu’Assistant(e) Account Manager chez Faume, vous jouerez un rôle clé dans la croissance et la performance de nos clients, un portefeuille de plus de 50 marques de mode premier plan parmi lesquelles Soeur, Ami Paris, Isabel Marant, Lacoste, ba&sh. En binôme avec une Account Manager, vous serez l’interlocuteur privilégié des marques et les accompagnerez au quotidien dans le développement et l’optimisation de leur stratégie de seconde main et donc d’un nouveau business model circulaire. Vos principales missions seront : Monitorer la performance des marques : Suivre les KPIs clés (ventes, taux de conversion, volumes de reprise, panier moyen, etc.) Analyser les performances mensuelles et identifier les leviers d’optimisation Mettre à jour les dashboards et outils de reporting afin de piloter l’activité Aider à la réalisation d'analyses de pricing Mener des analyses ad hoc en fonction des activations, performances et enjeux spécifiques de chaque compte Préparer les business reviews : Participer à la préparation des revues de performance (mensuelles / trimestrielles) Construire des présentations claires et orientées business pour les clients Formuler des recommandations stratégiques basées sur l’analyse des données Participer aux échanges clients aux côtés de l’Account Manager Contribuer à la coordination transverse et à l’optimisation des comptes clients : Travailler en étroite collaboration avec les équipes Ops, Tech, Produit, Finance et Marketing Participer à l’identification de leviers d’upsell ou d’optimisation du business existant Être force de proposition pour améliorer l’expérience client et les performances globales Participer à l’amélioration continue des process Account Management Ce stage vous permettra de : Analyser et piloter la performance business de marques de mode premium Développer une vision stratégique et data-driven dans la fashion tech Accompagner des marques dans la mise en place d’un business model circulaire et innovant Monter en compétences sur la gestion de comptes clients B2B grands comptes Évoluer dans une startup fashion tech en forte croissance, engagée et responsabilisante au cœur des enjeux de transformation de l’industrie de la mode Le profil idéal Stage de 6 mois - césure ou de fin d’étude dans une top école de commerce ou d’ingénieur Vous êtes intéressé(e) par la mode, la fashion tech et les modèles circulaires à impact Vous êtes à l’aise avec les chiffres, l’analyse de données et les sujets business Vous êtes organisé(e), rigoureux(se) et capable de gérer plusieurs projets en parallèle Vous êtes doté(e) d’un excellent relationnel et à l’aise à l’écrit comme à l’oral en B2B Vous êtes proactif(ve), curieux(se), avec une forte envie d’apprendre Vous êtes à l’aise dans un environnement startup en forte croissance Vous êtes à l'aise à l'écrit comme à l'oral en français et anglais Déroulement des entretiens Un call de présentation avec Clara ou Marie, Account Managers Un use case en live avec Clara ou Marie Un entretien final avec deux des fondateurs",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Partnerships / BD & Account Management",
+      "match_score": 92,
+      "match_summary": "该岗位为时尚科技企业 Faume 的 Account Management 实习生，候选人在 B2B 客户关系、数据分析、定价模型（EasySales 项目）及跨部门协同（CGN 实习）上高度契合，完美匹配法英双语及 6 个月间隔年实习要求。",
+      "strengths": [
+        "拥有扎实的 B2B 客户管理、多线程关系追踪及跨部门协同实战经验（CGN 与 Oss 经历）",
+        "具备突出的数据分析与定价能力，EasySales 项目的 B2B 定价与 KPI 仪表盘设计直击 JD 核心痛点",
+        "EDHEC 商科背景及流利的中、英、法三语能力完美符合时尚科技企业国际化大客户的要求"
+      ],
+      "matched_keywords": [
+        "Account Management",
+        "KPIs",
+        "dashboards",
+        "pricing",
+        "analyse de données",
+        "relationnel",
+        "proactif",
+        "bilingue"
+      ],
+      "missing_keywords": [
+        "mode de seconde main",
+        "fashion tech",
+        "marques de mode"
+      ],
+      "tailored_headline": "Stage Assistant(e) Account Manager / Business Development (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & gestion de comptes",
+          "bullets": [
+            "Coordination de réunions transverses avec 3 fournisseurs pour évaluer les grilles tarifaires, structurer les conditions commerciales et assurer le suivi opérationnel de comptes internationaux.",
+            "Prospection B2B et animation de la relation client lors du salon EnerGaïa, identifiant les besoins clés pour proposer des solutions alignées et sécuriser des accords de partenariat.",
+            "Constitution et analyse de bases de données stratégiques (186 entreprises) et réalisation de 18 supports de présentation orientés business (300 à 1 000 vues par support)."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire marketing & analyse de performance",
+          "bullets": [
+            "Réalisation d'analyses ciblées et d'études de marché pour segmenter les publics prioritaires et optimiser l'approche client.",
+            "Conception de supports de présentation clairs et orientés business, et suivi des performances via des tableaux de bord pour améliorer l'engagement et la conversion."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en relation client & pilotage de portefeuille",
+          "bullets": [
+            "Création d'un outil structuré de suivi des négociations et des comptes clients sur Excel (comptes rendus, indicateurs de suivi et relances), garantissant une gestion rigoureuse du pipeline B2B.",
+            "Segmentation des prospects par besoins spécifiques et animation des comptes institutionnels pour renforcer l'expérience client et soutenir la performance commerciale."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Construction d'un modèle de pricing B2B data-driven pour analyser la rentabilité par segment et optimiser les grilles tarifaires (Projet certifié 'Excellent').",
+            "Conception d'un dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers pour fluidifier le reporting et le pilotage de l'activité."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des moteurs décisionnels dans les négociations commerciales afin de structurer des propositions à valeur partagée et d'accompagner la relation partenariale."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-22T08:01:49.407Z"
+    },
+    {
+      "id": "2530169107",
+      "title": "Community Manager - Stage H/F",
+      "company": "Campus.coach",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/community-manager-stage-h-f-at-campus-coach-4504080806",
+      "posted_at": "2026-12-21T23:54:25",
+      "employment_type": "INTERN",
+      "description": "L’usage du masculin dans cette annonce n’a pour but que d’alléger le texte : nous encourageons bien évidemment toutes les personnes passionnées, sans distinction de genre, à postuler. Campus Coach est une plateforme qui propose un espace aux coureurs pour s’entraîner et atteindre leur plein potentiel. Notre plateforme mêle technologie et expertise sportive pour que chaque coureur puisse progresser tout en comprenant le sens de ses séances. C’est aussi un espace pour apprendre et échanger avec une communauté active de passionnés, pour rester soutenu et motivé. Notre terrain de course ? La France, la Suisse, la Belgique et le Québec (et ce n’est pas fini !) Nous sommes fiers d’accompagner 500 000 coureurs, du débutant qui boucle son premier 5 km au traileur qui s’attaque à l’UTMB 🏔️, vers leur propre ligne d’arrivée ! Le rôle Chez Campus, le running n'est pas qu'une histoire de datas et de chronos : c'est avant tout une aventure humaine, collective et de terrain. Nous recherchons donc un Stagiaire Community Managerenstage de fin d'études qui a l'intuition pour engager et fédérer des communautés passionnées. Tu seras la voix de Campus sur les réseaux, en étroite collaboration avec Justine, notre Community Strategist : tu prends en charge l'opérationnel au quotidien. Et tu portes, en plus, un projet pilote dont tu es l'owner de A à Z. Cette mission est faite pour toi si tu es un véritable insider de la culture running, que tu maîtrises les codes d'Instagram et de TikTok sur le bout des doigts, et que tu sais transformer chaque commentaire ou message privé en une occasion de renforcer le lien avec nos coureurs. Missions Un Community Manager chez Campus, ça fait quoi ? Animer nos communautés (Instagram, TikTok, YouTube) : tu modères, tu réponds aux commentaires et aux messages privés, mais pas que ! Tu lances des discussions, tu occupes l'espace sur tous les sujets running et tu crées une proximité unique avec nos coureurs. On attend de toi de la vivacité et de la répartie pour marquer les esprits. Contribuer au calendrier éditorial : tu proposes des idées, tu rédiges et tu publies des contenus qui arrêtent le scroll et apportent de la valeur. Coordonner les publications sur les comptes de nos partenaires (courses officielles essentiellement) : environ 2 à 3 posts par course. Tu es force de proposition pour renouveler les concepts et faire de Campus un partenaire incontournable de chaque évènement. Assurer une veille active et structurée : tendances du secteur, formats émergents, activités des concurrents. Tu nous proposes régulièrement de nouveaux concepts à tester. Analyser les performances : tu mesures ce qui marche (formats, hooks, angles, timing) et tu en tires des enseignements pour les contenus suivants. 1 Side project sur 6 mois : Tu es owner d'un projet, de A à Z : tu définis les objectifs et les KPI en amont, tu déploies, tu analyses les retombées et tu documentes ce qui a marché ou non (do & don't). Nous adaptons le projet à tes forces et tes envies, ou selon les contraintes de ton école. Quelques pistes : Audit YouTube : analyse de notre chaîne et recommandations de nouvelles idées, en lien notre société de production. Test de ghost UGC sur TikTok : des nano-créateurs produisent du contenu authentique, rémunérés au CPM. Tu t'assures de la pertinence des profils et de la qualité des contenus livrés. Stratégie autour des courses locales : série vidéo ou concept créatif pour animer nos réseaux avant et pendant les grands évènements (par exemple le Marathon de Paris). Le profil idéal Tu es étudiant.e en Bac +3 à Bac +5 en Communication, Marketing Digital, ou Création de Contenu à la recherche d'un stage de 6 mois pour Janvier ou Février. On cherche avant tout une personne qui vit les réseaux sociaux de l'intérieur, pas simplement quelqu'un qui sait programmer des publications. Instagram est ton terrain de jeu favori, tu connais les formats qui captent l'attention, les tendances qui émergent et les contenus qui donnent envie de s'arrêter de scroller. Tu as un œil créatif, des idées à revendre et l'envie de les transformer en contenus concrets. Tu t'intéresses autant à ce qui se passe chez les créateurs que dans les communautés sportives. Le running et le sport ne te sont pas étrangers : comprendre nos utilisateurs, leurs habitudes et leurs références doit être naturel. Enfin, on cherche quelqu'un qui aime expérimenter, qui ose proposer et qui a envie de voir l'impact direct de son travail. Conditions et avantages S",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Marketing",
+      "match_score": 88,
+      "match_summary": "该岗位为 Campus.coach 的 Community Manager 实习生，高度契合候选人在市场营销、社群运营、内容创作及项目管理方面的真实经历。加分项包括过往制作过 18 份视频推介、社群定位分析及结构化数据追踪经验；潜在短板是缺少直接的跑步/体育垂直社群全职运营背景。",
+      "strengths": [
+        "具备扎实的市场营销、内容创作与视频推介制作经验（如生产 18 条视频获取 300-1000 浏览量）",
+        "出色的社群互动、客户定位分析及 Excel 数据追踪看板搭建能力",
+        "EDHEC 商科背景与强烈的项目自驱力（侧重 A 到 Z 的项目 owner 能力）"
+      ],
+      "matched_keywords": [
+        "Community Manager",
+        "réseaux sociaux",
+        "Instagram",
+        "TikTok",
+        "calendrier éditorial",
+        "analyser les performances",
+        "stage de 6 mois",
+        "projet pilote"
+      ],
+      "missing_keywords": [
+        "running",
+        "ghost UGC",
+        "veille active"
+      ],
+      "tailored_headline": "Stagiaire Community Manager / Marketing & Création de Contenu (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & marketing de contenu",
+          "bullets": [
+            "Création et production de 18 présentations vidéo engageantes (générant 300 à 1 000 vues chacune) pour valoriser des propositions de valeur auprès de cibles diversifiées.",
+            "Animation et coordination de campagnes de communication et de prospection B2B, renforçant la proximité et l'engagement avec de grands partenaires stratégiques."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing",
+          "bullets": [
+            "Réalisation d'études de marché cible et d'analyses concurrentielles ; identification de 5 segments prioritaires pour adapter les messages aux différents publics.",
+            "Conception de supports visuels, de contenus rédactionnels ciblés et suivi des performances via tableau de bord (74 visites qualifiées et 11 consultations)."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & suivi relationnel",
+          "bullets": [
+            "Gestion des comptes institutionnels et création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et stimuler l'engagement de l'audience.",
+            "Mise en place d'un outil structuré de suivi des interactions sur Excel pour optimiser la réactivité et la personnalisation des échanges."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS)",
+          "bullets": [
+            "Analyse des dynamiques d'audience et des leviers comportementaux pour concevoir des messages pertinents et orientés vers l'engagement des parties prenantes."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-22T08:01:49.407Z"
+    },
+    {
+      "id": "2530169132",
+      "title": "Stage social media - Paris",
+      "company": "pass Culture",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-social-media-paris-at-pass-culture-4504078779",
+      "posted_at": "2026-12-21T23:52:41",
+      "employment_type": "INTERN",
+      "description": "Le rôle Le stagiaire Social Media sera rattaché à l’équipe Marque et Création et sera en charge de participer à l’animation des différents comptes du pass Culture, à savoir : le compte Instagram pass Culture (344k abonnés) et le compte Instagram pass Culture Club (76k abonnés), le compte TikTok (241k abonnés) Il accompagnera l’équipe Social media dans les missions suivantes : Mission stratégique : le pass Culture sur TikTok Effectuer une veille stratégique : analyser les meilleures pratiques des acteurs culturels, des médias jeunes et des marques qui performent sur la plateforme. Proposer un plan d’action dédié à la croissance du compte TikTok du pass Culture et mener à bien, en autonomie, ce plan d’action sur 6 mois avec reporting régulier à l’équipe. Imaginer, scripter, tourner et monter des vidéos incarnées, rythmées et adaptées aux usages de TikTok (micro-trottoirs, coulisses d'événements culturels, décryptages, formats humoristiques ou pédagogiques) Identifier et contacter des créateurs de contenus (BookTok, créateur de contenus, artistes émergents…) pour imaginer des collaborations authentiques et des co-créations. Animation du compte Instagram @passcultureclub : - Création graphique des différentes publications à partir de templates existants (micro-trottoirs, interviews…). - Animation des communautés des Clubs du pass Culture : récupérer les chroniques des jeunes, les mettre en forme et les publier sur le compte @passcultureclub - Animer la communauté en proposant des sondages, des publications participatives et en répondant aux commentaires des abonnés. Analyse de Performance : Suivre les métriques de performance des publications, produire des rapports et apporter des ajustements en conséquence. 🚨Particularités du poste: Déplacements à prévoir Port de matériel 🚀Pourquoi nous rejoindre ? Un impact culturel concret : Donnez du sens à vos missions en contribuant à un projet d’intérêt général qui touche des millions de personnes. Des valeurs en action : Rejoignez une équipe unie par l’utilité, le pragmatisme et l’exigence, où chacun·e peut vraiment faire la différence. Une parentalité sereine : Maintien de salaire à 100% dès le premier jour pour vos congés parentaux, jours enfants malades, rentrée scolaire et prime de naissance. Culture, équité & RSE : Égalité salariale stricte, avantages CSE et inclusion active à travers notre programme Ensemble Égalité. Le profil idéal Bonne maîtrise de Photoshop et Premiere Pro Connaissance en motion design et compétences graphiques appréciées. Sensibilité artistique et créative et un grand intérêt pour la culture (domaines du cinéma, de l'art, de la littérature, du spectacle vivant…) Très bonne connaissance de l’univers du web et des codes des réseaux sociaux (Tiktok, Instagram) Autonomie, rigueur, et capacité à respecter les délais. Bonne communication et esprit d’équipe. Si tu es à l’aise à la caméra pour animer des interviews par exemple, c’est un plus (non obligatoire). Déroulement des entretiens 👐 Nous sommes ouverts à tous les talents, sans exception. 🔎Nous étudions chaque candidature avec la même attention Locaux accessibles PMR",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Marketing",
+      "match_score": 88,
+      "match_summary": "该岗位为 pass Culture 的 Social Media 实习，高度契合候选人在视频制作、内容创作、品牌推广与社群运营方面的过往经历（如 CGN 制作 18 条视频达 300-1000 播放量、Pyed 市场营销及受众细分），法语工作能力满足要求。",
+      "strengths": [
+        "拥有真实的视频内容创作与产出经验（CGN 制作 18 支视频推介 decks，单条播放量达 300-1000 次），契合 TikTok 视频策划与制作需求。",
+        "具备受众细分、文案策划与社群/平台推广经验（Pyed 平台推广与 Pyed/Oss 客户跟进及内容运营经验），契合 Instagram @passcultureclub 社区动画与互动需求。"
+      ],
+      "matched_keywords": [
+        "veille stratégique",
+        "créateurs de contenus",
+        "Instagram",
+        "TikTok",
+        "animation des communautés",
+        "création graphique",
+        "analyse de performance"
+      ],
+      "missing_keywords": [
+        "Premiere Pro",
+        "motion design",
+        "BookTok"
+      ],
+      "tailored_headline": "Stagiaire Social Media & Communication (6 mois) | EDHEC PGE · Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en marketing de contenu & développement commercial",
+          "bullets": [
+            "Conception et réalisation de 18 présentations vidéo dynamiques générant chacune entre 300 et 1 000 vues, démontrant une forte sensibilité aux formats visuels et narratifs.",
+            "Participation active à des salons et événements (comme EnerGaïa) pour identifier des partenaires clés et animer la présence de la marque sur le terrain.",
+            "Coordination des supports de communication transverses (marketing, technique) pour structurer des argumentaires percutants."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing & création de contenus",
+          "bullets": [
+            "Réalisation d'études de marché cibles et identification de 5 segments d'audience prioritaires pour optimiser la stratégie de communication et l'engagement sur les plateformes.",
+            "Conception de supports visuels, de présentations et de contenus promotionnels segmentés, générant 74 visites qualifiées et 11 demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & animation des communautés",
+          "bullets": [
+            "Animation de comptes institutionnels et création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et l'engagement de l'audience.",
+            "Mise en place d'un suivi rigoureux des interactions et des retours de la communauté pour optimiser continuellement la stratégie d'animation."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Analyse quantitative et qualitative de l'élasticité prix et construction d'un modèle de pricing B2B data-driven (Projet certifié \"Excellent\").",
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement de l'Audience & Négociation (NUS – Singapour)",
+          "bullets": [
+            "Analyse des moteurs décisionnels et des comportements des parties prenantes afin de concevoir des approches de communication persuasives et des messages adaptés à divers publics cibles."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-22T08:01:49.407Z"
+    },
+    {
+      "id": "2530169573",
+      "title": "Operations Intern, Performance & Safety",
+      "company": "pony",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/operations-intern-performance-safety-at-pony-4504093574",
+      "posted_at": "2026-12-22T00:26:23",
+      "employment_type": "INTERN",
+      "description": "The role As a Operation Intern, Performance & Safety, you will join our Business Operations Team in Paris and work closely with Théo, our Quality & Safety Manager. Within the pony Business Operations team, your mission will be to sustainably improve operations by ensuring reliable quality and uncompromising safety. One of our core values is Safety First , it is embedded in everything we do, from our products to our operations, ensuring both reliable fleet availability and a great user experience. Right now, some of the most exciting projects include managing our new connected battery fleet and improving ergonomics, safety, and health for our teams. Key Responsibilities Lead on-site audits: Weekly assess service quality, fleet and warehouse safety, and ensure operational standards are met across cities. Drive compliance after audits: Help design and roll out corrective actions, track implementation across sites, and serve as the bridge between HQ and local teams. Elevate documentation: Create and update process guidelines and safety standards to keep them clear, relevant, and actionable in the field. Contribute to special projects: Get involved in initiatives like warehouse optimisation, sourcing new service providers, and streamlining operations, always with a focus on continuous improvement in performance and safety. The ideal profile Education: Currently enrolled in a top engineering school, looking for a gap year or end-of-studies internship. Project management: You support and take ownership of specific topics, structure your approach, and move things forward proactively, with guidance and support from your team. Analytical mindset: You know how to extract key insights, write impactful reports, and guide action with clear, practical recommendations (e.g., summarise an audit in a few lines and help implement concrete solutions). People skills: You communicate clearly and work well with cross-functional teams, from field staff to management. Mobility & travel: You take part in regular visits to our warehouses in France and Belgium to follow up on your projects Recruitment process HR Screening with Laura: A 30-minute video call to ensure alignment of expectations. Culture Fit: A short written exercise (10 minutes) to confirm value alignment. Case Study & Manager Interview with Théo: A practical exercise to validate technical skills, followed by an interview to present your work and discuss the role in more detail.",
+      "language": "en",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management",
+      "match_score": 85,
+      "match_summary": "候选人在项目管理、跨部门沟通、供应商协调及运营流程优化方面经验丰富，与该运营绩效与安全实习岗位高度契合，但由于教育背景为商科（EDHEC）而非顶级工程学校，契合度略有折让。",
+      "strengths": [
+        "具备扎实的跨部门协作与供应商评估经验（曾统筹多家设备供应商及现场调研）",
+        "出色的数据分析与结构化汇报能力（精通 Excel 并具备看板设计与审核经验）"
+      ],
+      "matched_keywords": [
+        "Operations",
+        "Project management",
+        "Cross-functional teams",
+        "Sourcing",
+        "Continuous improvement",
+        "Analytical mindset",
+        "Audit"
+      ],
+      "missing_keywords": [
+        "Top engineering school background",
+        "Fleet management",
+        "Warehouse safety"
+      ],
+      "tailored_headline": "Seeking Operations / Business Project Management Internship (6 Months) | Available January 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Business Operations & Project Intern",
+          "bullets": [
+            "Coordinated cross-functional operational reviews (commercial, after-sales, technical, marketing) across 3 equipment suppliers to evaluate quality, pricing structures, and compliance standards; tracked partnership execution.",
+            "Conducted structured on-site B2B outreach and partner evaluations at EnerGaïa, segmenting leads and engaging key stakeholders to ensure operational and commercial alignment.",
+            "Built and analyzed operational screening databases for 186 target structures, producing structured review decks and actionable insights to guide project decisions."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Marketing & Operations Project Intern",
+          "bullets": [
+            "Designed data tracking dashboards and conversion monitoring mechanisms to assess project reach and operational performance across 5 target segments.",
+            "Conducted market research and competitor benchmarking to deliver practical recommendations and structured reports for program improvement."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Operations & Process Tracking Intern",
+          "bullets": [
+            "Built a structured Excel tracking and process management tool from scratch, logging detailed contact timelines and follow-up metrics to streamline pipeline visibility.",
+            "Segmented client needs and managed institutional accounts to ensure clear communication, standard compliance, and continuous operational workflow improvement."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Strategic Project: EasySales – Process Optimization & KPI Dashboard (EDHEC & EY)",
+          "bullets": [
+            "Designed an automated real-time decision-support dashboard in Excel to track operational and financial KPIs, streamlining management reporting and process workflows (Certified 'Excellent').",
+            "Conducted quantitative and qualitative analysis to build data-driven performance and pricing models, optimizing operational efficiency across customer segments."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Research Project: Organizational Behavior in Business Negotiation (National University of Singapore)",
+          "bullets": [
+            "Analyzed stakeholder decision-making drivers and operational collaboration structures to propose practical, win-win coordination frameworks."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-22T08:01:49.407Z"
+    },
+    {
+      "id": "2530168823",
+      "title": "Gestionnaire Administratif et Relation Client - Primes Énergie - Junior (H/F)",
+      "company": "Hello Watt",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/gestionnaire-administratif-et-relation-client-primes-%C3%A9nergie-junior-h-f-at-hello-watt-4504090438",
+      "posted_at": "2026-12-21T23:56:23",
+      "employment_type": "INTERN",
+      "description": "Le rôle Afin de soutenir la forte croissance de notre activité Rénovation, Hello Watt recherche son ou sa futur(e) stagiaire chargé(e) de la gestion administrative et client pour garantir la qualité de nos opérations durant ce passage à l'échelle. Rattaché(e) directement au Responsable des Opérations, votre rôle est crucial pour finaliser les projets de l’activité et assurer la satisfaction de nos clients. Vous intervenez à la fin des chantiers pour sécuriser le financement et clore le projet. Vos missions s'articulent autour de 3 axes majeurs : Saisie et dépose informatique (40%) : Vous assurez le montage technique et la saisie rigoureuse des dossiers de subventions sur les portails d'État et des délégataires (MaPrimeRénov' et CEE). Aucun détail ne vous échappe (factures, devis, audits, pièces d'identité). Pilotage de la trésorerie & Relances (30%) : Vous êtes garant d’un paiement rapide de nos clients ! Vous pilotez l'avancement des dossiers, traitez les rejets administratifs avec réactivité et relancez avec ténacité les organismes financeurs pour débloquer les fonds. Suivi de satisfaction client (30%) : vous êtes en lien avec nos clients à différents moments stratégiques, après la signature jusqu’après la fin du chantier. Le profil idéal Formation conseillée : Niveau Bac+2 / Bac+3 (type BTS GPME, SAM, NDRC ou BUT GEA). Stage conventionné de 5 mois minimum Rigueur exemplaire : Faisant preuve d'une grande minutie, vous assurez la stricte conformité administrative des dossiers ainsi que la saisie précise de données chiffrées. Votre niveau d'attention garantit une fiabilité absolue et l'absence d'erreurs. Ténacité et persévérance : Les lenteurs administratives ne vous font pas peur. Vous avez un profil orienté \"résultat\" et vous n'hésitez pas à relancer (mail/téléphone) jusqu'à ce que la situation soit débloquée. Excellent relationnel : Vous êtes orienté client, et à l’aise au téléphone. Organisation : Vous savez gérer un grand volume de dossiers en parallèle tout en priorisant les urgences. Déroulement des entretiens Entretien téléphonique avec Oscar, notre gestionnaire Chantier rénovation. Etude de cas. Entretien en présentiel avec deux membres de l'équipe rénovation.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management",
+      "match_score": 85,
+      "match_summary": "该岗位属于行政、财务合规与客户关系管理方向。候选人在中广核及留学机构拥有出色的 B2B 客户跟进、结构化表格追踪与跨部门协调经验，行政严谨度与商务沟通能力高度契合，但缺少直接的能源补贴（MaPrimeRénov'/CEE）实操经验。",
+      "strengths": [
+        "具备极强的行政合规与材料审核经验（186家企业司法重整尽调）",
+        "出色的客户跟进与催款/谈判韧性（搭建Excel谈判追踪表、多线程跟进零漏单）",
+        "优秀的跨部门协同与沟通技巧（协调3家新能源供应商与多方 EPC 客户）"
+      ],
+      "matched_keywords": [
+        "Gestion administrative",
+        "Relation client",
+        "Suivi des dossiers",
+        "Rigueur",
+        "Relances",
+        "Trésorerie",
+        "Organisation"
+      ],
+      "missing_keywords": [
+        "MaPrimeRénov'",
+        "CEE",
+        "Portails d'État",
+        "Subventions"
+      ],
+      "tailored_headline": "Stagiaire Gestion Administrative, Relation Client & Project Management (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & gestion administrative",
+          "bullets": [
+            "Prospection B2B et gestion rigoureuse de dossiers complexes au salon EnerGaïa pour CLOU Electronics : segmentation des leads, coordination administrative et suivi des contrats (1 signé, 2 en revue) avec de grands EPC.",
+            "Constitution, vérification financière et analyse minutieuse d'une base de 186 dossiers d'entreprises en redressement judiciaire pour garantir la conformité et la viabilité des données.",
+            "Coordination de réunions transverses avec 3 fournisseurs pour structurer les conditions commerciales, les grilles tarifaires et assurer le suivi rigoureux des livrables."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing & gestion des données",
+          "bullets": [
+            "Gestion rigoureuse et structurée de la base de données et des segments cibles (5 profils), assurant le suivi précis des performances via un tableau de bord dédié.",
+            "Conception de supports administratifs et marketing ciblés, générant 74 visites qualifiées et 11 demandes de consultation approfondie."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en suivi commercial & relation client",
+          "bullets": [
+            "Création d'un outil structuré de suivi des dossiers et négociations sur Excel (profils, comptes rendus d'entretiens, dates de contact et relances), assurant un suivi rigoureux et sans perte de leads.",
+            "Gestion des comptes institutionnels et relances ciblées pour optimiser la conversion et garantir la satisfaction des clients."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers pour fluidifier le reporting et le suivi des données.",
+            "Analyse quantitative et structuration rigoureuse de modèles de pricing B2B data-driven pour optimiser la rentabilité par segment."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des processus décisionnels et des méthodes de négociation pour structurer des accords gagnant-gagnant."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-22T08:01:49.407Z"
+    },
+    {
+      "id": "2530168737",
+      "title": "Stage Médiateur en ligne - Insertion pro des jeunes",
+      "company": "WeTechCare",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-m%C3%A9diateur-en-ligne-insertion-pro-des-jeunes-at-wetechcare-4504085537",
+      "posted_at": "2026-12-21T23:42:33",
+      "employment_type": "INTERN",
+      "description": "Le Déclic, c’est une équipe de médiateurs qui répond aux jeunes en ligne - via WhatsApp ou Messenger - pour les aider à avancer : orientation, recherche d’emploi, formation, accès au droit ou à des aides. Notre spécificité ? Aucun Bot, que de l’humain ! En fonction des besoins du jeune, celui-ci peut être accompagné vers une structure d’aide à l’insertion proche de chez lui, ou être mentoré par un de nos coachs qui l’aide sur la création de son CV, lettre de motivation, et le soutient dans sa recherche. Le rôle En tant que médiateur en ligne stagiaire, vous êtes en charge de : • Répondre aux jeunes qui nous écrivent, en créant une relation d’écoute bienveillante. Tout se fait 100% en ligne et sur une plateforme de chat dédiée. • Établir un diagnostic sur la situation du jeune et définir la meilleure orientation en fonction de ses besoins et de localisation : Pour les jeunes en décrochage : redirection vers une structure locale adaptée proche de chez lui. Pour les jeunes autonomes : un accompagnement en direct (CV, recherche d’offres, motivation et suivi). • Créer un contact avec les acteurs de terrain pour suivre les orientations des jeunes orientés, notamment avec les Missions Locales avec lesquelles nous collaborons étroitement. • Faire le reporting de vos accompagnements et les relances de vos jeunes pour suivre leur évolution. Vous intégrerez une équipe de 4 personnes et serez encadré par notre médiatrice Team Lead - Le stage est à pourvoir immédiatement (ou en Janvier 2027 si besoin) pour une durée de 6 mois idéalement (à discuter). Le profil idéal - Vous aimez accompagner des jeunes et avez idéalement une première expérience dans l’insertion jeunesse, ou l'envie d'y orienter votre carrière (Mission Locale, associations, autres structures qui peuvent accompagner des jeunes…) - Vous aimez écrire, avec de bonnes capacités rédactionnelles et une orthographe irréprochable - Vous êtes convaincu.e que le digital et les nouveaux modes de discussion peuvent contribuer pleinement à l’insertion des jeunes. - Vous savez travailler de manière agile et proactive et faire preuve de rigueur et d’organisation. - Vous avez une bonne aisance relationnelle et aimez travailler en collaboration avec d’autres acteurs pour faire avancer vos jeunes. - Vous êtes à l’aise avec le digital et des outils comme Salesforce, Slack, Pack Office. Déroulement des entretiens Un appel de qualification de 5 à 10 minutes pour échanger sur le poste Un entretien avec le Directeur du projet et un médiateur",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management / Social Impact & Support",
+      "match_score": 85,
+      "match_summary": "该岗位属于针对青年的在线调解与职业赋能项目，候选人具备丰富的青年求职/留学平台实习经验（Platform for Youth Employment Development、Oss Education）、出色的沟通与客户跟进能力以及结构化表格管理追踪经验，与岗位高度匹配。",
+      "strengths": [
+        "拥有青年求职及留学支持领域的直接实习经历，熟悉青年客群需求诊断与跟踪体系",
+        "具备优秀的人际沟通、社群/机构联络与结构化跟进能力（如搭建客户谈判与跟进追踪表）",
+        "精通数字工具与多渠道沟通，能够熟练进行在线交流、关系维护与进度汇报"
+      ],
+      "matched_keywords": [
+        "accompagnement des jeunes",
+        "insertion professionnelle",
+        "relation d'écoute",
+        "suivi des jeunes",
+        "digital",
+        "organisation",
+        "reporting",
+        "partenaires de terrain"
+      ],
+      "missing_keywords": [
+        "Salesforce",
+        "Slack",
+        "accès au droit"
+      ],
+      "tailored_headline": "Stage Médiation / Insertion des Jeunes & Gestion de Projet (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & conseil",
+          "bullets": [
+            "Coordination de réunions transverses et animation de relations partenariales avec des acteurs institutionnels et industriels, démontrant une forte aisance relationnelle et un sens aigu de l'écoute.",
+            "Gestion rigoureuse de projets et de flux d'informations complexes, assurant un suivi méthodique des dossiers et un reporting structuré auprès des parties prenantes."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing & accompagnement des jeunes",
+          "bullets": [
+            "Réalisation d'études de besoins et diagnostic de profils auprès de publics étudiants pour définir des parcours d'orientation adaptés et identifier les segments prioritaires.",
+            "Conception de supports d'aide à l'orientation, animation de canaux de communication et suivi des interactions via tableau de bord, générant 74 visites qualifiées et 11 demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & suivi de parcours",
+          "bullets": [
+            "Création d'un outil structuré de suivi des accompagnements sur Excel (profils, comptes rendus d'entretiens et calendrier de relances), garantissant un suivi régulier et sans perte de contact.",
+            "Segmentation des publics et gestion de comptes relationnels avec des contenus ciblés pour renforcer l'engagement et accompagner les bénéficiaires dans leurs démarches."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation (NUS – Singapour)",
+          "bullets": [
+            "Analyse des moteurs décisionnels et des besoins relationnels dans les interactions de conseil afin de structurer des approches d'écoute active et des solutions adaptées aux parties prenantes."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-22T08:01:49.407Z"
+    },
+    {
+      "id": "2530168889",
+      "title": "Social Media & Community Manager (H/F)",
+      "company": "Hello Watt",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/social-media-community-manager-h-f-at-hello-watt-4504084679",
+      "posted_at": "2026-12-21T23:40:27",
+      "employment_type": "INTERN",
+      "description": "Le rôle Attention : cette offre s’adresse exclusivement à des étudiant·es pouvant obtenir une convention de stage. Si vous exercez en tant que freelance ou cherchez un CDD/CDI, nous vous invitons à ne pas postuler. Tu as une belle plume, le sens de la formule qui fait mouche et une créativité débordante ? Tu es passionné·e par les réseaux sociaux et TikTok comme Instagram n'ont aucun secret pour toi ? Si les questions liées à l'écologie, à l'énergie et à la transition énergétique te tiennent à cœur, et que tu souhaites intégrer une équipe marketing & communication jeune, enthousiaste et en pleine croissance, rencontrons-nous ! Rattaché·e à notre équipe communication, tu travailleras en collaboration directe avec notre Content Marketing Manager. Ton objectif : donner vie à notre ton de voix, concevoir des contenus percutants et faire rayonner notre marque auprès de nos communautés. Tes principales missions : Animation des Réseaux Sociaux & Communautés Stratégie & Création Social Media : Tu animes le calendrier éditorial et crées des contenus innovants (en priorité LinkedIn et Instagram, mais aussi TikTok et Facebook). Animation de communauté : Tu fédères et animes nos communautés actives (+1 million d'utilisateurs sur l'application, +2M d'abonnés à la newsletter, +14 000 membres sur notre groupe Facebook). Veille & Performance : Tu mènes une veille créative pour repérer les tendances, les formats qui cartonnent, ainsi que les créateurs de contenu avec qui interagir. Tu suis et analyses les performances de tes publications (reporting), et est force de proposition pour améliorer nos actions. Brand Content : rédaction de contenus multi-supports Garant du ton de voix : tu participes à la réflexion globale sur notre identité éditoriale et veilles à la cohérence de notre ton de voix sur l'ensemble des supports. Rédaction de contenus pour les différents supports : Tu rédiges des contenus engageants pour promouvoir nos offres (panneaux solaires, pompe à chaleur, contrats d’énergie…) via les réseaux sociaux, mais également via mails, notre site, ainsi que des communiqués de presse. Le profil idéal Étudiant.e en communication, marketing digital, lettres, ou journalisme. Tu connais les codes des réseaux sociaux, aime créer des contenus, et connait les outils de création (Figma, CapCut (montage vidéo)...) Tu possèdes une excellente capacité rédactionnelle, une orthographe irréprochable et la capacité d'adapter ton style selon le support ( post RS, notification, article de blog). Maîtrise intelligente des outils d’IA. Autonomie, créativité, curiosité, sens de l'écoute et excellent relationnel. Un intérêt prononcé pour le secteur de l'environnement, des Greentechs et de la transition énergétique est en plus. La rédaction des contenus se fera exclusivement en français ; nous recherchons donc un profil de langue maternelle française ou parfaitement bilingue (C2). Déroulement des entretiens Un premier entretien en visio ou au téléphone avec Juliette, notre Content Marketing Manager. Une étude de cas à réaliser chez toi. Un entretien en présentiel dans nos locaux.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Marketing & Social Media",
+      "match_score": 85,
+      "match_summary": "候选人在新能源领域（CGN）具备出色的视频内容制作与社媒推广经验，同时拥有市场营销实习背景及对绿能转型的强烈热情；但法语非母语（B2），且缺乏专业社区运营经验是潜在短板。",
+      "strengths": [
+        "具备新能源与绿能行业的真实商业及推广认知（CGN 实习涉及绿能及视频推介）",
+        "拥有扎实的文案创作与多媒体内容制作经历（制作 18 篇视频推介及营销文案）",
+        "EDHEC 商科背景，具备优秀的项目管理与数据分析能力"
+      ],
+      "matched_keywords": [
+        "réseaux sociaux",
+        "transition énergétique",
+        "création de contenus",
+        "marketing",
+        "veille",
+        "communication"
+      ],
+      "missing_keywords": [
+        "langue maternelle française (C2)",
+        "Figma",
+        "CapCut",
+        "communauté"
+      ],
+      "tailored_headline": "Stage Social Media & Marketing (6 mois) | Passionné·e par les Greentechs | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en communication, marketing & développement commercial",
+          "bullets": [
+            "Création et production de 18 présentations vidéo engageantes (générant 300 à 1 000 vues chacune) pour promouvoir des projets de transition énergétique auprès de partenaires internationaux.",
+            "Réalisation d'une veille sectorielle et animation de la communication terrain au salon EnerGaïa pour renforcer la visibilité de la marque et engager des prospects clés.",
+            "Coordination des supports marketing et commerciaux en collaboration transverse avec les équipes techniques pour assurer la cohérence des messages de la marque."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing & création de contenus",
+          "bullets": [
+            "Conception de supports de communication visuels et rédaction de contenus ciblés par segment d'audience, générant 74 visites qualifiées et 11 demandes de consultation.",
+            "Mise en place d'un tableau de bord pour analyser les performances des publications et optimiser continuellement la stratégie de visibilité en ligne."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & création éditoriale",
+          "bullets": [
+            "Gestion des comptes institutionnels et création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et stimuler l'engagement de la communauté.",
+            "Suivi rigoureux des interactions et de la performance des campagnes de communication via un outil structuré sur Excel."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Stratégie de Communication & Négociation Commerciale (NUS)",
+          "bullets": [
+            "Analyse approfondie des moteurs de décision des parties prenantes pour concevoir des messages percutants et des propositions de valeur adaptées."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-22T08:01:49.407Z"
+    },
+    {
+      "id": "2530168463",
+      "title": "Consultant(e) SEO/GEO (stage de fin d'études)",
+      "company": "Spark | Paid Acquisition & SEO",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/consultant-e-seo-geo-stage-de-fin-d-%C3%A9tudes-at-spark-paid-acquisition-seo-4504085840",
+      "posted_at": "2026-12-22T00:31:03",
+      "employment_type": "INTERN",
+      "description": "Le rôle spark est une agence de growth marketing qui accompagne ses clients de la définition de leur stratégie jusqu’à sa mise en œuvre opérationnelle. L’équipe intervient sur plusieurs leviers complémentaires, avec une attention particulière portée au SEO, au GEO, à la donnée et au suivi de performance. Dans le cadre du développement de l’équipe SEO/GEO, nous recherchons un(e) consultant(e) en stage de fin d’études pour rejoindre l’équipe à Paris. Vous contribuerez à des missions variées pour des clients aux enjeux différents, avec un accompagnement au quotidien et un fort niveau d’autonomie dans votre montée en compétence. Ce stage est une belle opportunité pour développer une vision globale du conseil digital, renforcer vos bases en acquisition organique et apprendre à travailler dans un environnement exigeant, collaboratif et en croissance. Vous évoluerez dans une équipe qui valorise l’excellence, l’esprit d’équipe et l’amélioration continue, avec de vraies responsabilités et une exposition rapide aux sujets clients. Mener des missions SEO et GEO pour les clients de spark, en lien avec les consultants de l’équipe. Contribuer à la définition de stratégies SEO adaptées aux objectifs des clients : technique, éditorial et linking. Analyser les univers sémantiques et identifier les opportunités de positionnement. Réaliser des audits techniques et éditoriaux pour repérer les optimisations prioritaires. Participer à la gestion des campagnes de linking et à leur suivi dans le temps. Accompagner les clients au quotidien en coordination avec leurs équipes internes. Suivre les performances, produire des analyses claires et partager les résultats aux clients. Participer à des projets internes et à la veille SEO, data et technologique. Formation initiale sur les bases essentielles du SEO, du growth marketing et de l’analyse de données. Fort niveau d’autonomie, d’exposition et de responsabilités dès le stage. Encadrement direct par une équipe expérimentée sur des sujets variés. Tickets restaurants. Remboursement partiel du titre de transport. Café, thé et snacks à volonté. Petits déjeuners offerts. Possibilité d’embauche à l’issue du stage selon les opportunités et les résultats. Le profil idéal Vous recherchez un stage de fin d’études. Vous avez déjà évolué dans un environnement start-up, agence ou conseil, avec un intérêt marqué pour les problématiques d’acquisition organique. Vous disposez d’une bonne capacité d’analyse et aimez structurer des sujets complexes. Vous êtes à l’aise à l’oral et savez communiquer de façon claire et convaincante. Vous avez un très bon niveau de rédaction en français et en anglais. Vous êtes curieux(se), autonome et prêt(e) à apprendre rapidement dans un environnement exigeant. Vous avez idéalement une appétence pour le SEO, le growth marketing, les outils d’analyse et les CMS courants. Déroulement des entretiens Entretien téléphonique de prise de contact. Cas pratique ou échange de mise en situation. Entretien avec l’équipe. Prise de références puis proposition si la candidature est retenue.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Marketing / Growth / SEO Consulting",
+      "match_score": 78,
+      "match_summary": "候选人具备优秀的数据分析能力、市场营销背景及出色的结构化分析能力，非常契合增长咨询与SEO/GEO分析场景，但缺少直接的深度SEO技术实操经验。",
+      "strengths": [
+        "拥有扎实的数据分析能力与Excel仪表盘搭建经验，契合增长与数据追踪需求",
+        "具备营销实习及内容创作、受众细分（Segmentation）实战经验",
+        "EDHEC商科背景，具备极高抗压能力、英语/法语双语优势及出色的结构化沟通能力"
+      ],
+      "matched_keywords": [
+        "analyse de données",
+        "stratégie",
+        "acquisition",
+        "marketing",
+        "gestion de projets",
+        "autonomie",
+        "communication"
+      ],
+      "missing_keywords": [
+        "SEO technique",
+        "linking",
+        "univers sémantiques",
+        "CMS"
+      ],
+      "tailored_headline": "Stagiaire Consultant(e) en Acquisition & Stratégie Digitale (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & conseil digital",
+          "bullets": [
+            "Prospection B2B terrain au salon EnerGaïa pour un client, segmentant rapidement les cibles et assurant une communication structurée pour développer la visibilité de la marque.",
+            "Constitution et analyse de données d'une base de 186 entreprises, et réalisation de 18 présentations vidéo générant 300 à 1 000 vues chacune pour soutenir l'acquisition.",
+            "Coordination de projets transverses et suivi rigoureux des partenariats et des livrables de communication."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en marketing & analyse de données",
+          "bullets": [
+            "Réalisation d'études de marché cible, d'analyses concurrentielles et identification de 5 segments prioritaires pour optimiser l'acquisition organique.",
+            "Conception de contenus ciblés par profil et suivi des performances via tableau de bord, générant 74 visites qualifiées et 11 demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & gestion de pipelines",
+          "bullets": [
+            "Création d'un outil structuré de suivi et d'analyse sur Excel pour piloter l'engagement et optimiser les flux de conversion.",
+            "Segmentation des prospects, gestion des comptes et création de contenus éditoriaux pour renforcer la notoriété et l'engagement de la marque."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Analyse de données & Dashboard KPIs (EDHEC & EY)",
+          "bullets": [
+            "Analyse quantitative et qualitative et construction d'un modèle data-driven pour optimiser la performance par segment (Projet certifié 'Excellent').",
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs pour fluidifier le reporting et l'analyse de performance."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des comportements et des moteurs décisionnels afin de structurer des propositions à valeur partagée."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-22T08:01:49.407Z"
+    },
+    {
+      "id": "2530168480",
+      "title": "Stage - Analyste flexibilité",
+      "company": "Tilt Energy",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-analyste-flexibilit%C3%A9-at-tilt-energy-4504093278",
+      "posted_at": "2026-12-21T23:38:25",
+      "employment_type": "INTERN",
+      "description": "Le rôle Lieu : Paris, 17ᵉ arrondissement (Métro : Villiers) Durée : 6 mois, début en janvier à mars 2027 Missions principales Réaliser des analyses quantitatives et qualitatives des données issues des actifs flexibles de nos clients (sites industriels, bâtiments tertiaires, ressources distribuées) afin d’évaluer le potentiel de flexibilité disponible sur chaque site. Rechercher, développer et mettre en œuvre des stratégies d’optimisation des actifs flexibles sur les marchés de l'énergie (capacité, marchés de gros et marchés d'équilibrage). Contribuer à l’expansion de l’offre de flexibilité de Tilt sur de nouveaux marchés européens. Participer à l’intégration de nouveaux actifs (batteries, véhicules électriques, et autres ressources distribuées) sur la plateforme Tilt. Ce que Tilt Energy vous apportera Une immersion totale dans l’écosystème startup : intégrez l’équipe Flex et travaillez au quotidien sur des projets stratégiques à fort impact. Un rôle à impact : contribuez activement à la transition énergétique en développant des solutions innovantes. Un environnement stimulant : rejoignez une équipe sérieuse, expérimentée et pluridisciplinaire, composée d’entrepreneurs, de spécialistes du secteur de l’énergie, d’experts en vente, d’ingénieurs logiciels et de data scientists issus de nos meilleures écoles françaises et suisses. Des missions variées et enrichissantes : développez une vision 360° des enjeux d’une startup et développez vos compétences et connaissances sur le secteur. Le profil idéal Formation : Master dans une discipline scientifique (ingénierie, physique, économie, mathématiques appliquées ou autre domaine lié à l’énergie). Vous recherchez idéalement un stage de fin d'études ou de césure, et avez un vif intérêt pour l’énergie et l’entrepreneuriat. Compétences : solides capacités d’analyse et bonne maîtrise de Python. Rigueur, autonomie, créativité et sens du détail. Une première expérience dans le secteur de l’énergie est un plus. Soft Skills : capacité à travailler sur des sujets variés, aisance en communication, proactivité et sens de la résolution de problèmes. Déroulement des entretiens Screening CV/Linkedin Premier échange (15-20min) avec Cyprien Fit Interview (2-3h) Offre",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Strategy / Consulting & Energy Transition",
+      "match_score": 75,
+      "match_summary": "候选人在新能源领域（中广核欧洲能源）有扎实的商业与资产拓展经验，且EDHEC金融与定价项目背景匹配。短板在于JD明确要求的Python编程能力和纯理工科背景在简历中较弱。",
+      "strengths": [
+        "拥有中广核欧洲能源（CGN EE）的新能源行业实战经验，深度参与欧洲及法国可再生能源与灵活性资产相关合作",
+        "EDHEC高级数据与定价模型背景（EasySales项目获Excellent），具备优秀的量化分析与商业建模能力"
+      ],
+      "matched_keywords": [
+        "analyse",
+        "marchés de l'énergie",
+        "actifs",
+        "transition énergétique",
+        "stage de césure",
+        "Paris"
+      ],
+      "missing_keywords": [
+        "Python",
+        "disciplines scientifiques",
+        "ingénierie"
+      ],
+      "tailored_headline": "Stagiaire Analyse de Marché & Développement – Énergie & Stratégie (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & analyse d'actifs énergétiques",
+          "bullets": [
+            "Prospection B2B terrain au salon EnerGaïa pour un client en équipements énergétiques sans rendez-vous préalable : segmentation des grands EPC (SPIE, EDF) et analyse de positionnement, débouchant sur 3 entretiens stratégiques.",
+            "Constitution et analyse financière/opérationnelle d'une base de 186 entreprises françaises pour évaluer la viabilité d'investissements et d'actifs sur le marché.",
+            "Coordination de réunions transverses avec 3 fournisseurs d'équipements énergétiques pour évaluer les structures tarifaires, conditions commerciales et modèles d'optimisation d'actifs."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en analyse de données & marketing stratégique",
+          "bullets": [
+            "Réalisation d'études de marché et d'analyses quantitatives/qualitatives cibles, identifiant 5 segments prioritaires pour optimiser l'acquisition et l'expansion.",
+            "Conception de tableaux de bord de suivi des performances et des conversions, générant 74 visites qualifiées et 11 demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en gestion de projets & suivi de pipeline",
+          "bullets": [
+            "Création d'un outil structuré de suivi et d'analyse des données de négociation sur Excel, assurant un suivi rigoureux des portefeuilles et des indicateurs clés.",
+            "Segmentation des acteurs et gestion des comptes pour structurer les retours d'information et optimiser les processus opérationnels."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Modélisation & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Analyse quantitative et qualitative de l'élasticité et construction d'un modèle de tarification data-driven pour optimiser la performance et la rentabilité par segment (Projet certifié 'Excellent').",
+            "Conception d'un dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers pour fluidifier le reporting et la prise de décision stratégique."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Stratégique (NUS)",
+          "bullets": [
+            "Analyse rigoureuse des moteurs décisionnels et des paramètres d'optimisation dans les négociations complexes afin de structurer des accords à haute valeur ajoutée."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-22T08:01:49.407Z"
+    },
+    {
+      "id": "2530169011",
+      "title": "Chargé de support technique & SAV photovoltaïque (H/F)",
+      "company": "Hello Watt",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/charg%C3%A9-de-support-technique-sav-photovolta%C3%AFque-h-f-at-hello-watt-4504080814",
+      "posted_at": "2026-12-21T23:56:24",
+      "employment_type": "INTERN",
+      "description": "Le rôle Rattaché·e à Jean-Philippe, responsable technique de l’activité solaire, tu es le premier interlocuteur technique des équipes et des clients sur le service après-vente. Tu travailles aussi avec les équipes commerciales, les chargés de projets et notre réseau d’artisans partenaires. Tes missions principales seront : Avoir un rôle de support technique sur la vente et le suivi des dossiers solaires Être en appui sur les questions techniques auprès des équipes (faisabilité d’un projet, pertinence d’un dimensionnement, etc.) Centraliser et traiter les cas techniques particuliers remontés par les équipes Analyser les dossiers solaires Réaliser les études techniques le cas échéant (validation des dossiers, appel des clients, …) Construire la bibliothèque technique de l’activité solaire : fiches matériel, guides de diagnostic, FAQ internes et clients. Traitement des SAV et satisfaction des clients Enregistrement et qualification des SAV Diagnostic: appel du client, analyse des données de production Organiser la résolution : planifier les interventions avec les artisans partenaires et suivre les retours des fabricants Assurer le suivi client jusqu’à la clôture du dossier et sa facturation Mise à jour et tenus des dossiers de suivi Mettre en place un suivi des KPI SAV (délais de résolution, causes récurrentes, satisfaction client) et proposer des améliorations de process. Le profil idéal De formations techniques, niveau Bac +4 / Bac +5 (école d’ingénieurs, masters spécialisés en énergie, énergies renouvelables ou génie électrique). Bonnes connaissances techniques dans le secteur du photovoltaïque Maîtrise des outils informatiques Esprit d’initiative, enthousiasme et force de proposition Capable d’apprendre vite Engagé·e, autonome et dynamique, tu es aussi extrêmement rigoureux.se Aisance relationnelle et orienté·e client Curieux·se et orienté·e résultats, tu as un intérêt marqué pour l'IA et les outils d'automatisation Tu recherches un stage concret dans une entreprise engagée dans la transition énergétique. Déroulement des entretiens Entretien téléphonique Etude de cas Entretien avec le responsable technique et le directeur des opérations solaires",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management / Customer Support",
+      "match_score": 68,
+      "match_summary": "候选人在新能源领域（CGN）具备优秀的商务与项目跟进背景、跨部门协调能力及客户客诉/跟进经验，但该岗位明确要求工科/光伏技术背景（Bac +5 école d'ingénieurs），候选人商科及法语语言背景在技术深度上存在一定短板。",
+      "strengths": [
+        "拥有中广核欧洲能源（CGN Europe Energy）新能源行业的真实项目跟进与客户合作经验",
+        "具备出色的多任务处理、跨部门沟通及结构化 KPI 仪表盘与流程跟踪能力",
+        "具备法语工作能力（B2）以及积极严谨、以客户为导向的职业素养"
+      ],
+      "matched_keywords": [
+        "photovoltaïque",
+        "transition énergétique",
+        "suivi client",
+        "KPI",
+        "partenaires"
+      ],
+      "missing_keywords": [
+        "école d'ingénieurs",
+        "génie électrique",
+        "dimensionnement",
+        "SAV technique"
+      ],
+      "tailored_headline": "Stage Assistant Chef de Projet / Support Client & Transition Énergétique (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & support projet",
+          "bullets": [
+            "Coordination de réunions transverses (commercial, après-vente, technique) avec des fournisseurs d'équipements énergétiques pour structurer les grilles tarifaires et conditions de service.",
+            "Prospection et suivi des relations partenaires et clients sur le secteur des énergies renouvelables, assurant la fluidité des échanges et le suivi des dossiers.",
+            "Suivi et analyse des données de projets internationaux et de la documentation contractuelle (contrats, NDA) pour garantir la conformité des opérations."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire marketing & support opérationnel",
+          "bullets": [
+            "Réalisation d'analyses de données cibles et suivi des performances via des tableaux de bord pour optimiser les processus de service.",
+            "Conception de supports d'aide à la décision et gestion des demandes de consultation avec un fort orienté client."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en suivi de projets & relation client",
+          "bullets": [
+            "Création d'un outil structuré de suivi des dossiers clients sur Excel, assurant la traçabilité des échanges, le respect des délais et la satisfaction client.",
+            "Gestion rigoureuse des comptes institutionnels et des demandes entrantes pour garantir une résolution rapide des dossiers."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : Dashboard d'Aide à la Décision & KPI",
+          "bullets": [
+            "Conception d'un Dashboard automatisé sur Excel pour suivre les KPIs opérationnels et financiers afin de fluidifier le reporting et le suivi des processus.",
+            "Analyse quantitative et qualitative pour optimiser la performance des processus et structurer des outils de pilotage."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale",
+          "bullets": [
+            "Analyse des moteurs décisionnels dans les relations professionnelles afin de structurer des accords et de résoudre des cas complexes."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-22T08:01:49.407Z"
     }
   ]
 }
