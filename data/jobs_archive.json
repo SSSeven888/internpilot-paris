@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T08:04:30.903Z",
-  "total_jobs": 136,
+  "updated_at": "2026-12-25T08:05:17.173Z",
+  "total_jobs": 157,
   "jobs": [
     {
       "id": "2530170169",
@@ -4191,6 +4191,663 @@
       "fetched_at": "2026-12-24T08:02:17.040Z"
     },
     {
+      "id": "2535393511",
+      "title": "Account Manager - Stage",
+      "company": "Morning",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/account-manager-stage-at-morning-4505226062",
+      "posted_at": "2026-12-24T19:13:12",
+      "employment_type": "INTERN",
+      "description": "Le rôle Morning ne se contente pas de créer des espaces de travail. Nous explorons de nouvelles manières de travailler. Au sein du pôle intrapreneuriat, nous lançons et testons en permanence de nouveaux projets pour transformer nos actifs et nos services en véritables succès commerciaux ou opérationnels. Ta mission Tu rejoins l'équipe intrapreneuriat pour épauler le développement de l'offre Nomade, un abonnement mensuel donnant accès à l'ensemble de nos espaces de coworking, aux cours de sport et aux événements exclusifs réservés à nos membres. Tu n'es pas là pour observer, mais pour agir directement sur la croissance d'une offre qui a un an et un objectif clair : doubler le MRR. L'essentiel de ta mission sera commercial : développer la base clients de l'offre Nomade, de la génération de leads jusqu'à la signature. En complément, tu participeras aussi, de façon plus ponctuelle, à des actions de fidélisation visant à allonger la durée de vie des membres déjà signés. Développement commercial : le cœur de ta mission Ton quotidien sera partagé entre le terrain, la prospection et la structuration, avec une autonomie croissante sur les missions suivantes : Génération de leads : identifier et aller chercher de nouveaux profils susceptibles d'adopter l'offre Nomade (freelances, télétravailleurs, entrepreneur.e.s), via prospection directe, partenariats locaux, réseaux professionnels et réseaux sociaux. Traitement des leads entrants : qualifier, relancer et convertir les prospects avec une approche centrée sur l'écoute, le conseil et la confiance, pas le closing à tout prix. Structuration du pipeline commercial : organiser le suivi des prospects (CRM, tableaux de bord), identifier les points de friction dans le parcours de conversion et proposer des améliorations concrètes. Développement de l'engagement : pousser l'abonnement longue durée, financièrement plus avantageux pour le membre et sécurisant pour le MRR de Morning. Présence terrain : être dans les espaces, créer du lien, incarner l'offre au quotidien, animer des temps de découverte pour convertir les visiteurs en membres. Tests et itérations : proposer et tester de nouveaux canaux d'acquisition ou argumentaires de vente pour identifier ce qui fonctionne le mieux. Suivi de la performance : suivre les indicateurs clés (leads générés, taux de conversion, CA signé) pour piloter la progression avec rigueur et proposer des axes d'amélioration. Fidélisation : une partie plus ponctuelle de ta mission En complément de ton activité commerciale, tu contribueras aussi ponctuellement à des actions visant à faire durer les membres déjà signés : Suivi des membres : contribuer à détecter les signaux faibles de désengagement et relayer l'information à l'équipe. Suivi de la performance : contribuer au suivi du churn rate et de la durée de vie moyenne des contrats. Profil recherché Tu préfères l'action et les tests concrets aux longues études théoriques Tu as une âme d'entrepreneur et tu aimes la débrouille. Tu es à l'aise pour aller vers les gens, créer une relation de confiance et convaincre, que ce soit pour convertir un prospect ou fidéliser un membre. Tu es organisé, rigoureux et capable de gérer plusieurs sujets de front, qu'il s'agisse de suivre un pipe commercial ou de piloter des actions de rétention. Pourquoi nous rejoindre ? Pour piloter une offre réelle, avec un vrai MRR à faire bouger et des membres à convaincre et fidéliser. Pour voir l'impact immédiat de ton travail sur le terrain, chaque lead converti et chaque membre retenu, c'est toi. Pour évoluer dans un environnement qui valorise l'initiative et le droit à l'erreur, tant qu'on en tire un apprentissage.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Partnerships / BD",
+      "match_score": 92,
+      "match_summary": "该岗位高度契合候选人在商业拓展、B2B 获客和客户谈判上的核心优势。候选人在 CGN Europe Energy 的展会拓客与客户谈判、Oss 机构的 Excel 管道追踪及 NUS 的谈判研究完美对应了 Morning 对 Nomade 业务拓客与转化的需求。",
+      "strengths": [
+        "具备丰富的 B2B 拓客与现场破冰实战经验（EnerGaïa 展会零预约约见多个目标客户）。",
+        "精于结构化 CRM 管道搭建与 Excel 追踪管理（Oss 实习与 EasySales 项目经验）。",
+        "EDHEC 商科背景及优秀的跨文化沟通与销售转化能力。"
+      ],
+      "matched_keywords": [
+        "développement commercial",
+        "prospection",
+        "génération de leads",
+        "pipeline commercial",
+        "relation client",
+        "fidélisation",
+        "terrain"
+      ],
+      "missing_keywords": [
+        "coworking",
+        "churn rate"
+      ],
+      "tailored_headline": "Stage Business Development & Gestion de Projet (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & conseil",
+          "bullets": [
+            "Prospection B2B terrain au salon EnerGaïa sans rendez-vous préalable : segmentation rapide des leads et échanges ciblés débouchant sur des rendez-vous qualifiés avec des décideurs clés.",
+            "Coordination de réunions transverses pour structurer les grilles tarifaires et suivi rigoureux de 3 partenariats internationaux de la négociation jusqu'à la revue des accords.",
+            "Création de présentations et de supports visuels engageants pour renforcer la proposition de valeur auprès des partenaires."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au marketing",
+          "bullets": [
+            "Analyse du marché cible et identification de 5 segments prioritaires pour optimiser l'acquisition et la conversion des utilisateurs.",
+            "Conception de supports ciblés et suivi des performances via tableau de bord, générant des visites qualifiées et des demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & suivi commercial",
+          "bullets": [
+            "Création d'un outil structuré de suivi des négociations clients sur Excel (profils, comptes rendus, dates de contact et relances), assurant un pipeline sans perte de leads et améliorant la conversion.",
+            "Segmentation des prospects et gestion des comptes pour renforcer l'engagement et l'efficacité des actions commerciales."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
+          "bullets": [
+            "Construction d'un modèle de pricing B2B data-driven pour optimiser la rentabilité par segment et affiner l'argumentaire commercial (Projet certifié 'Excellent').",
+            "Conception d'un Dashboard automatisé sur Excel pour suivre les KPIs commerciaux et fluidifier le pilotage de la croissance."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Négociation Commerciale & Stratégie Gagnant-Gagnant (NUS)",
+          "bullets": [
+            "Analyse des moteurs décisionnels dans les négociations B2B pour structurer des propositions à valeur partagée et optimiser la conversion des clients."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
+    },
+    {
+      "id": "2535066634",
+      "title": "Key Account Manager Assistant - Stage Mai 2027",
+      "company": "Moët Hennessy",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/key-account-manager-assistant-stage-mai-2027-at-mo%C3%ABt-hennessy-4496991104",
+      "posted_at": "2026-12-24T18:19:22",
+      "employment_type": "INTERN",
+      "description": "Position Kick off your career at Moët Hennessy, the world leader in luxury wines, champagnes, and spirits within the prestigious LVMH group. Joining us as an intern or apprentice means stepping into a world of learning opportunities across our 26 iconic Maisons. Surrounded by passionate and diverse teams, you will have all the keys to unleash your creativity, learn from industry experts, and make a tangible impact from day one. Guided by our core values—sharing, elegance, epicureanism, integrity, and a pioneering spirit—and our global sustainability program, Living Soils Living Together, you will actively contribute to the next chapter of our history. Now, dive into the vibrant, fast-paced world of Moët Hennessy Travel Retail! From international airport boutiques to airlines and cruise lines, we bring the magic of our Maisons to life for travelers around the globe. Travel Retail offers an unmatched playground to learn and thrive at the heart of a resolutely international, multicultural, and dynamic environment. Shaped by global trends and a constantly evolving travel sector, every day is a new adventure. Ready to gain hands-on experience, develop your skills, and create unforgettable experiences for travelers worldwide? Job Responsibilities As part of the Travel Retail Europe team based in Paris, you will support the Key Account Manager and Sales Director in managing duty-free (airports, cruise lines, ferries) through different missions. BUSINESS INTELLIGENCE Support brand performance analysis across categories to prepare assortment reviews and assist in tracking new product listings. Compile and analyze performance data to help formulate actionable business recommendations for Regional Sales Managers and Sales Ambassadors. Prepare impactful business presentations for internal meetings, market visits, and client reviews. Help map and analyze distribution gaps, contributing ideas on how to address them. Assist in spotting new business opportunities to generate incremental value. FINANCE Extract and update detailed reports on sell-in / sell-out performance, market share, and ROI. Help track customer orders in alignment with supply capacity. Assist with day-to-day budget tracking and invoice follow-up to ensure accurate spending across assigned accounts. Consolidate and update key financial trackers, including volume forecasts. SALES Liaise with staffing agencies to gather and consolidate key field insights (e.g., competitor activity, market trends). Support Brand Ambassadors by preparing training materials on products, categories, and branded activations. Assist in setting up and tracking sales incentives and challenges. MARKETING Support the roll-out and follow-up of marketing activations to deliver a first-class consumer experience in airports. Co-organize key internal events Profile Education: Currently pursuing a Master’s degree in a Business School, Engineering School, or University equivalent. Key Skills: Strong analytical mindset combined with great interpersonal and organizational skills. Mindset: Agile, proactive, and eager to learn in a fast-paced, international environment. Tech Skills: Solid command of MS Office, especially Excel (for data analysis) and PowerPoint (for impactful presentations). Languages: Fluent in English and French. Affinity: A genuine interest in the Luxury, Wine & Spirits, or Travel Retail industries is highly appreciated. Timing: 6 months, starting in May 2027",
+      "language": "en",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Key Account Management / Business Development & Sales",
+      "match_score": 92,
+      "match_summary": "候选人的商业背景、数据分析能力与跨部门沟通经验高度契合 Moët Hennessy Travel Retail 的 Key Account Manager Assistant 岗位要求，EDHEC 商科背景与中英法三语能力为核心加分项。",
+      "strengths": [
+        "EDHEC 管理学硕士在读，拥有扎实的财务报表分析、数据建模与商业洞察能力",
+        "熟练掌握高级 Excel 与 PowerPoint，具备独立搭建 KPI 仪表盘和撰写商业演示文稿的实战经验",
+        "具备优秀的多语言沟通与跨部门协调能力（英语 C1、法语 B2、中文母语），高度契合国际化奢侈品零售环境"
+      ],
+      "matched_keywords": [
+        "Master's degree",
+        "Excel",
+        "PowerPoint",
+        "Data analysis",
+        "Business presentations",
+        "Financial trackers",
+        "Fluent in English and French",
+        "Cross-functional"
+      ],
+      "missing_keywords": [
+        "Luxury, Wine & Spirits",
+        "Travel Retail",
+        "Sell-in / sell-out performance"
+      ],
+      "tailored_headline": "Seeking Key Account Management / Business Development Internship (6 Months) | Available May 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Business Development & Sales Support Intern",
+          "bullets": [
+            "Conducted on-site B2B outreach and partner coordination at EnerGaïa trade show, segmenting target accounts and securing high-value meetings with key industry stakeholders.",
+            "Built and analyzed financial and operational screening datasets for 186 French companies to evaluate solvency and business viability, producing impactful video pitch decks.",
+            "Coordinated cross-functional commercial and technical reviews with international suppliers to structure pricing grids, terms, and partnership frameworks."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Marketing & Data Analytics Intern",
+          "bullets": [
+            "Conducted target market and competitor analysis, segmenting audiences to build a data tracking dashboard for campaign reach and conversion performance.",
+            "Designed targeted presentation decks and promotional copy by audience segment, driving 74 qualified platform visits and 11 in-depth consultation requests."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Brand Promotion & Client Pipeline Intern",
+          "bullets": [
+            "Built a structured Excel client negotiation and pipeline tracker from scratch, monitoring meeting summaries, contact timestamps, and follow-up cadences to optimize sales conversion.",
+            "Segmented prospects by service needs and managed institutional accounts to strengthen brand awareness and pipeline visibility."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Strategic Project: EasySales – B2B Pricing & Decision Support Dashboard (EDHEC & EY)",
+          "bullets": [
+            "Built a data-driven pricing and price-elasticity model for B2B accounts to analyze segment profitability, optimize revenue streams, and eliminate pricing inconsistencies (Certified 'Excellent').",
+            "Designed an automated real-time decision-support dashboard in Excel to track commercial and financial KPIs, streamlining management reporting and sales workflows."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Research Project: Organizational Behavior in Business Negotiation (National University of Singapore)",
+          "bullets": [
+            "Analyzed cognitive biases and stakeholder decision-making drivers in commercial negotiations to structure value-based proposals and win-win agreements."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
+    },
+    {
+      "id": "2535071862",
+      "title": "Stage - Business Developper (H/F)",
+      "company": "FAUME",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-business-developper-h-f-at-faume-4505210428",
+      "posted_at": "2026-12-24T17:23:14",
+      "employment_type": "INTERN",
+      "description": "Descriptif du poste Pour soutenir l’adoption rapide du modèle de la seconde main et participer activement à notre croissance, Faume recherche un.e stagiaire en Business Development pour une période de 6 mois, à compter du 1er septembre 2026. Le stage pourra convertir en CDI. En tant que membre de notre équipe Sales, tu auras l’opportunité de participer à la construction d’un marché et de façonner une partie de l’avenir du commerce dans les secteurs B2C et B2B. Tu travailleras aux côtés de notre directrice commerciale et de son équipe pour identifier et créer des opportunités business à fort potentiel. Tes missions consisteront principalement à : Identifier les marques à fort potentiel et comprendre leurs enjeux pour mieux engager la discussion avec elles Collecter et analyser des informations clés sur les prospects, afin d’alimenter la stratégie commerciale et « go-to-market » Participer à la construction de plans d’action ciblés : segmentation, messages, campagnes, idées d’approche… bref, tout ce qui permet de toucher les bons interlocuteurs, au bon moment Générer des leads et participer activement à la croissance du pipeline commercial en prospectant via une approche multicanale (email, LinkedIn, téléphone, ...) Animer notre CRM : mise à jour des données, création de workflows, mise en place et suivi des campagnes sales & marketing multicanales Contribuer à l’organisation de nos événements (webinaires, …) destinés à faire rayonner Faume dans l’écosystème mode & retail Pourquoi ce poste est unique ? Tu participes directement à la diffusion d’un modèle plus responsable dans la mode Tu touches à la fois au commercial, à la stratégie, au marketing et à l’événementiel Tes idées sont écoutées, testées, mesurées — et si ça marche, déployées immédiatement Tu fais partie d’une équipe dynamique, ouverte, bienveillante et complètement orientée impact. Ce que ce stage va t’apporter : C’est le moment parfait pour rejoindre un acteur clé de la seconde main en hyper-croissance. Tu participeras à une aventure humaine incroyable et à la transformation du marché de la mode. Évidemment tu seras formé(e) et accompagné(e) afin d’avoir tous les moyens dont tu as besoin pour progresser chaque jour et devenir une future star de la vente ! Faume t’offre ❣️ : Des locaux dans le 9e arrondissement de Paris Une gratification à hauteur de 1 200€ fixe + variable Notre carte de ticket-restaurant et avantages (Benefiz) de 14€ par jour 2 jours de télétravail par semaine Profil recherché Tu es le/la candidat.e idéal.e si: Tu cherches un stage à partir du début septembre 2026, pour 6 mois Tu es bilingue en Anglais, tu parles couramment Français Tu étudies dans une école de commerce ou équivalent (Bac+4-5) Tu as une appétence pour l’e-commerce et notre secteur d’activité Tu es à l’aise en équipe, curieux, autonome, capable d’apprendre rapidement et tu fais preuve d’initiative Tu as d’excellentes compétences en matière d’organisation et de gestion du temps, tout en faisant preuve de souplesse et d'adaptation Tu es doté(e) d’un très bon relationnel Tu as déjà une expérience significative en cold calling et cela ne te fait pas peur de prendre ton téléphone pour t’adresser à un public de haut niveau Tu es un compétiteur(trice) qui souhaite dépasser les objectifs 🥇 Tu as une forte volonté de développer des compétences dans la vente et le marketing à destination des équipes commerciales B2B Tu es enthousiaste et positif(ve) de manière générale, et c’est un point clé ! Si tu aimes les défis, et si tu veux faire partie de l’une des start-up B2B les plus prometteuses, alors Faume est l’entreprise qu’il te faut ! Déroulement des entretiens Appel avec un Sales Executive Entretien avec notre Head of Sales Entretien avec Lucas notre Co-fondateur",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Partnerships / BD",
+      "match_score": 92,
+      "match_summary": "候选人的商业拓展与B2B销售经历（如EnerGaïa展会现场破冰、客户管道搭建及CRM和多渠道跟进）与Faume的Sales/BD实习岗位高度契合，EDHEC商科背景与双语能力完美满足要求。",
+      "strengths": [
+        "拥有丰富的B2B拓客与展会实战经验（EnerGaïa零预约成功约见EDF等大客户）",
+        "熟练掌握CRM管理、Excel结构化追踪及多渠道销售漏斗构建",
+        "EDHEC商科背景，中英法三语流利，具备出色的跨文化沟通与人际交往能力"
+      ],
+      "matched_keywords": [
+        "Business Development",
+        "Sales",
+        "Prospection B2B",
+        "CRM",
+        "Pipeline commercial",
+        "Segmentation",
+        "Anglais",
+        "Français",
+        "École de commerce"
+      ],
+      "missing_keywords": [
+        "Cold calling",
+        "E-commerce",
+        "Mode / Seconde main"
+      ],
+      "tailored_headline": "Stagiaire Business Development & Vente B2B (6 mois) | EDHEC PGE | Disponible pour un stage",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & prospection B2B",
+          "bullets": [
+            "Prospection B2B terrain au salon EnerGaïa pour CLOU Electronics sans rendez-vous préalable : segmentation rapide des grands EPC (SPIE, EDF) en leads tièdes et froids, débouchant sur des entretiens directs avec des responsables marketing dont EDF.",
+            "Coordination de réunions commerciales et techniques avec 3 fournisseurs pour structurer les grilles tarifaires et conditions de vente ; suivi et négociation de 3 partenariats (1 contrat signé, 2 en cours de revue).",
+            "Contribution active à la stratégie go-to-market à travers la création de présentations commerciales ciblées et l'analyse des besoins clients pour maximiser la conversion."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en marketing & acquisition de leads",
+          "bullets": [
+            "Réalisation d'études de marché et d'analyses concurrentielles pour identifier 5 segments prioritaires et affiner la stratégie d'approche commerciale.",
+            "Conception de supports de communication ciblés et suivi des performances via un tableau de bord dédié, générant 74 visites qualifiées et 11 demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en gestion de la relation client & pipeline commercial",
+          "bullets": [
+            "Création d'un outil structuré de suivi des négociations sur Excel (profils clients, comptes rendus, dates de contact et relances), assurant un pipeline commercial optimisé et zéro perte de leads.",
+            "Segmentation des prospects par besoins et gestion des comptes institutionnels pour stimuler l'engagement et améliorer les taux de conversion des ventes."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Modèle de Pricing B2B & Dashboard Commercial (EDHEC & EY)",
+          "bullets": [
+            "Construction d'un modèle de pricing B2B data-driven pour optimiser la rentabilité par segment et affiner la proposition de valeur commerciale (Certifié 'Excellent').",
+            "Conception d'un Dashboard automatisé sur Excel pour suivre les KPIs commerciaux et dynamiser le pilotage de la performance."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "",
+          "bullets": []
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
+    },
+    {
+      "id": "2535069330",
+      "title": "Alternant(e) / Stagiaire Commercial Export",
+      "company": "BDK Parfums",
+      "location": "Fresnes, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/alternant-e-stagiaire-commercial-export-at-bdk-parfums-4506182748",
+      "posted_at": "2026-12-24T16:13:36",
+      "employment_type": "INTERN",
+      "description": "La Maison Fondée en 2016 par David Benedek, BDK Parfums est un Studio de Parfum indépendant parisien. La Maison imagine et développe des fragrances de caractère, en collaboration avec des parfumeurs reconnus. Attaché à la qualité des matières premières, à la précision des compositions et au savoir-faire de ses partenaires, BDK Parfums propose une vision contemporaine de la parfumerie de niche, à travers des créations singulières et exigeantes. Nous sommes en pleine accélération à l’international. Pour accompagner cette croissance, le département commercial cherche un(e) alternant(e) ou stagiaire pour épauler nos Area Managers export. Le poste Rattaché(e) au département commercial et trade marketing, vous travaillez aux côtés des Area Managers sur le développement de nos marchés export, en lien avec le marketing et l’ADV. Vos missions 1. Support aux Area Managers Préparer les rendez-vous et les market visits des Area Managers : présentations, chiffres du marché, suivi des actions Rédiger les comptes rendus de rendez-vous et suivre les plans d’action décidés avec les distributeurs Être un point de contact des distributeurs pour leurs demandes courantes : informations produits, visuels, argumentaires, formations Faire le lien avec l’ADV sur l’avancement des commandes et des expéditions 2. Développement des marchés Suivre le sell-out et les stocks des distributeurs pour anticiper les réassorts et les lancements Suivre les plans d’action trade marketing par marché : testeurs, échantillons, PLV, animations Participer à la veille concurrentielle et à la recherche de nouveaux comptes ou marchés 3. Reporting et analyse Mettre à jour les tableaux de bord sell-in et sell-out par distributeur Consolider les données de ventes et de stock envoyées par les distributeurs Produire des analyses ponctuelles pour l’équipe : performance par pays, par point de vente, par référence, activations trade marketing 4. Événements et projets Participer à la préparation des salons professionnels (TFWA Cannes, Esxence Milan) et des événements de la marque à l’international Contribuer aux projets de l’équipe : outils de reporting, formation des distributeurs, ouverture de nouveaux marchés Votre profil Vous préparez un Bac+5 en école de commerce ou en université, idéalement spécialisé en commerce international ou luxe Vous parlez anglais couramment, à l’écrit comme à l’oral. Une autre langue est un vrai plus Vous êtes à l’aise avec les chiffres, avec Excel et les outils IA Vous êtes organisé(e), réactif(ve) et capable de jongler entre plusieurs sujets Vous aimez le contact et savez travailler avec des partenaires du monde entier Une première expérience (stage, alternance) à l’export, dans le luxe ou la beauté est un atout, tout comme un intérêt sincère pour la parfumerie Ce que l’on vous propose Une vraie place dans une équipe internationale en forte croissance, avec des responsabilités réelles dès les premiers mois Une vision complète du métier, de la commande au sell-out, sur des marchés très variés Des bureaux au cœur de Paris, place Vendôme Rémunération selon la grille légale de l’apprentissage Pour postuler Envoyez votre CV et quelques lignes sur ce qui vous attire chez BDK Parfums à recrutement@bdkparfums.com, en précisant votre rythme d’alternance et votre date de démarrage possible.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Business Development / Export",
+      "match_score": 92,
+      "match_summary": "该岗位为 BDK Parfums 的商业出口实习生，高度契合候选人在国际商业拓展、B2B 渠道谈判、Excel 数据处理及跨部门/国际伙伴协作方面的核心优势。",
+      "strengths": [
+        "具备国际 B2B 拓展、展会破冰及海外分销商/合作伙伴对接经验（中广核欧洲能源）",
+        "精通 Excel 数据分析、KPI 仪表盘制作与商业追踪表搭建（EasySales 项目及过往经历）",
+        "EDHEC 商科背景，中英法三语流利，高度契合国际出口业务需求"
+      ],
+      "matched_keywords": [
+        "développement commercial",
+        "Excel",
+        "partenaires internationaux",
+        "tableaux de bord",
+        "salons professionnels",
+        "analyse"
+      ],
+      "missing_keywords": [
+        "parfumerie de niche",
+        "sell-out",
+        "trade marketing"
+      ],
+      "tailored_headline": "Stagiaire Business Development Export / Commercial (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial export & projets",
+          "bullets": [
+            "Prospection B2B terrain et coordination lors de salons professionnels internationaux sans rendez-vous préalable, débouchant sur des entretiens ciblés avec des responsables clés.",
+            "Coordination de réunions transverses avec des fournisseurs internationaux pour structurer les grilles tarifaires, conditions commerciales et le suivi des accords-cadres.",
+            "Réalisation d'analyses financières et opérationnelles approfondies et production de supports de présentation pour appuyer le développement de nouveaux marchés."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire marketing & analyse de marché",
+          "bullets": [
+            "Réalisation d'études de marché cible et d'analyses concurrentielles, incluant l'identification de segments prioritaires et le suivi des performances via des tableaux de bord.",
+            "Conception de supports de présentation et de contenus ciblés par profil d'audience pour optimiser l'engagement et générer des conversions qualifiées."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en suivi commercial & relation partenaires",
+          "bullets": [
+            "Création d'un outil structuré de suivi des négociations et des comptes clients sur Excel (comptes rendus, dates de contact et relances), assurant un suivi rigoureux des pipelines.",
+            "Segmentation des prospects et gestion des comptes institutionnels pour renforcer l'engagement et améliorer les taux de conversion commerciale."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
+          "bullets": [
+            "Construction d'un modèle de pricing data-driven pour analyser la rentabilité par segment et optimiser les structures de prix (Projet certifié 'Excellent').",
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers pour fluidifier le reporting et la prise de décision."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Négociation Commerciale & Relations Partenaires",
+          "bullets": [
+            "Analyse des dynamiques de négociation B2B et des moteurs décisionnels afin de structurer des propositions à valeur partagée et des accords gagnant-gagnant."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
+    },
+    {
+      "id": "2535065529",
+      "title": "Content & Social Media Assistant (H/F/X) - Internship - Paris",
+      "company": "Bramble Ski",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/content-social-media-assistant-h-f-x-internship-paris-at-bramble-ski-4504215461",
+      "posted_at": "2026-12-24T14:43:19",
+      "employment_type": "INTERN",
+      "description": "Bramble Ski by Le Collectionist est le spécialiste des séjours d'exception à la montagne. Nous imaginons des séjours inoubliables dans certaines des stations de ski les plus prestigieuses au monde. Des chalets emblématiques des Alpes françaises aux refuges confidentiels de Suisse et d'Autriche, Bramble Ski associe des propriétés à couper le souffle à des services hautement personnalisés, pour offrir aux familles et aux groupes des expériences sur mesure, fluides et sans contrainte. Chaque chalet de notre collection est rigoureusement sélectionné pour son caractère, son emplacement et sa qualité exceptionnelle. Il offre ainsi à nos hôtes le cadre idéal pour se retrouver, célébrer et créer des souvenirs inoubliables en montagne ✨ Nos équipes locales dédiées et nos concierges experts prennent en charge chaque détail du séjour, pour que nos hôtes puissent se consacrer pleinement au plaisir d'être ensemble. Chefs privés, moniteurs de ski, garde d'enfants, transferts en hélicoptère, soins bien-être ou expériences exclusives en montagne : chaque séjour est pensé avec soin selon les envies de chacun. Chez Bramble Ski, le luxe se définit par un service d'une grande fluidité, une hospitalité sincère et des moments inoubliables, sur les pistes comme en dehors. Description Du Poste 🎯 Rôle : Vous rejoignez l'équipe Brand de Le Collectionist, au sein d'une équipe marketing et sales unifiée, construite pour assurer la continuité entre marketing et ventes au service d'une croissance rentable et soutenable. Basé(e) à Paris et rattaché(e) au Head of Brand, vous portez l'ensemble des contenus de Bramble Ski, dans un stage hybride entre SEO content management et community management. Votre mission : développer la visibilité de Bramble, en créant des synergies avec toute la stratégie Le Collectionist. Vous travaillez au quotidien avec les équipes SEO, CRM, communication et supply Bramble. Votre réussite se mesure au volume et à la qualité des articles SEO publiés, à la visibilité de Bramble (trafic organique, portée et engagement sur Instagram) et à la livraison des contenus dans les temps pour les newsletters et les mises en avant de chalets. ✨ Missions : SEO content management Produire en volume des articles SEO pour le site Bramble Ski : guides de stations, activités, conseils de séjour, sélections de chalets. Rédiger à partir des briefs de l'équipe SEO : mots-clés, intentions de recherche, structure des articles. Optimiser chaque contenu : titres, balises meta, maillage interne, visuels et textes alternatifs. Mettre en ligne les articles et tenir le calendrier éditorial du site. Mettre à jour les contenus existants en fonction de leurs performances. Community management Construire et tenir le calendrier éditorial du compte Instagram Bramble. Créer les posts et stories organiques : sélection des visuels, rédaction des légendes, hashtags. Animer la communauté : réponses aux commentaires et aux messages, veille des tendances et des formats. Suivre les performances du compte et proposer des ajustements. Synergies avec Le Collectionist Reprendre et adapter des contenus Le Collectionist pour Bramble. Repartager les contenus entre les deux marques pour faire levier sur la visibilité de Bramble. Inscrire les contenus Bramble dans la stratégie globale de Le Collectionist. Fournir des contenus Bramble pour les newsletters B2C, gérées par l'équipe CRM Le Collectionist. Recueillir les demandes de push chalets des équipes supply Bramble et coordonner leur mise en avant avec l'équipe communication (réseaux sociaux) et l'équipe CRM (newsletters). Qualifications 🔍 Profil recherché : Vous êtes étudiant(e) de niveau Master Vous avez une vraie sensibilité créative et une belle plume. Vous avez une expérience en rédaction de contenus, idéalement pour le web. Vous avez des bases en SEO, ou une forte envie de vous y former. Vous avez une bonne connaissance d'Instagram et de ses formats. Vous êtes parfaitement bilingue français et anglais. Vous avez une sensibilité pour l'univers du luxe. Vous êtes organisé(e) et capable de produire en volume sans perdre en qualité. Vous avez un intérêt pour la montagne, c'est un plus. Vous pouvez nous partager si vous le souhaitez un portfolio ou des contenus que vous avez créés (blog, compte Instagram, Tiktok…). Tous nos postes sont ouverts, à compétences égales, aux collaborateurs ayant des besoins/aménagements spécifiques liés à un handicap. Informations supplémentaires 📅 Dates de stage : 6 mois - début souhaité ent",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Marketing",
+      "match_score": 92,
+      "match_summary": "候选人的市场营销与内容创作背景（如视频推介、社媒物料设计、平台矩阵运营）高度契合该奢侈品旅游的内容与社媒助理岗位；具备EDHEC精英商学院背景及出色的多语言与视觉审美能力。",
+      "strengths": [
+        "具备扎实的市场营销、内容创作与社媒运营经验（制作18个视频推介并拥有高播放量，具备Instagram等社媒及文案基础）",
+        "中法英三语流利（完全符合该岗位对法语与英语双语能力的要求）",
+        "对高端奢侈品及旅游山地领域有浓厚兴趣，组织与项目排期能力极强"
+      ],
+      "matched_keywords": [
+        "Marketing",
+        "Community management",
+        "SEO",
+        "Réseaux sociaux",
+        "Contenus",
+        "Instagram",
+        "Bilingue français et anglais",
+        "Luxe"
+      ],
+      "missing_keywords": [
+        "Gestion de calendrier éditorial CMS",
+        "Maillage interne SEO"
+      ],
+      "tailored_headline": "Stage Content & Social Media Assistant (6 mois) | Bilingue FR/EN | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement de contenu & communication",
+          "bullets": [
+            "Production de supports visuels et de 18 présentations vidéo (300 à 1 000 vues par contenu) pour valoriser des projets internationaux auprès d'audiences cibles.",
+            "Coordination de projets transverses avec les équipes marketing et communication pour optimiser la diffusion et l'impact des messages clés."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing & création de contenus",
+          "bullets": [
+            "Réalisation d'analyses de marchés cibles, d'études concurrentielles et identification de 5 segments de publics prioritaires pour adapter la stratégie de communication.",
+            "Conception de supports de présentation, de contenus rédactionnels ciblés et suivi des performances via un tableau de bord, générant 74 visites qualifiées et 11 consultations."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & animation des réseaux",
+          "bullets": [
+            "Création de contenus éditoriaux ciblés et gestion de comptes institutionnels pour renforcer l'engagement et la visibilité de la marque en ligne.",
+            "Mise en place d'un outil structuré de suivi et de segmentation des audiences pour optimiser l'efficacité des campagnes de communication."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard (EDHEC & EY)",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Communication & Stratégie d'Influence (NUS – Singapour)",
+          "bullets": [
+            "Analyse approfondie des leviers psychologiques et des comportements d'audience pour concevoir des messages persuasifs à forte valeur ajoutée."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
+    },
+    {
+      "id": "2534711169",
+      "title": "Network Performance Intern - France (FR/EN)(A247232)",
+      "company": "XPENG",
+      "location": "Fresnes, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/network-performance-intern-france-fr-en-a247232-at-xpeng-4506167874",
+      "posted_at": "2026-12-24T13:18:05",
+      "employment_type": "INTERN",
+      "description": "Intelligently Moving Your World XPENG is a leading technology company focused on designing, developing, manufacturing, and marketing intelligent mobility solutions, including electric vehicles (EVs), electric vertical take-off and landing (eVTOL) aircraft, and robotics. We aim to create a thoughtful and empathetic future for mobility that enhances driving experience. Headquartered in Guangzhou, China, XPENG has regional offices in Beijing, Shanghai, Shenzhen, Silicon Valley, and San Diego, and in 2021, we established our European headquarters in Amsterdam, along with offices in Copenhagen, Munich, Oslo, and Stockholm. Our passionate and diverse team, with expertise in technology, finance, and the automotive industry, spans hubs in China, the US, and Europe. Together, we are forging our international presence as pioneers in the future of mobility. Why should you be part of our success story? XPENG Inc.'s American Depositary Shares (ADSs) have been listed on the New York Stock Exchange (NYSE) under the symbol 'XPEV' since August 27, 2020, and on the Stock Exchange of Hong Kong Limited (SEHK) under the symbol '9868.HK' since July 7, 2021. In 2023, XPENG further strengthened its growth trajectory with a $724 million strategic investment from Volkswagen, solidifying its position in the global market. There has never been a more exciting time to join XPENG — a leader in smart electric vehicles and sustainable mobility solutions. Network Performance Intern - France (FR/EN) Responsibilities: Network Planning: Assist in the design and planning of the dealer implementation rollout for Xpeng France. Dealer Store Readiness Support: Monitor dealer store readiness, including dealer store construction and improvement. Project Management: assist in Dealer Conference Project preparation. Reporting: Prepare reports on the status and activities of the dealer network. Cross-Team Collaboration & Support: Work with cross-functional teams to support dealer network operations (After-Sales, Marketing, Sales). Technical skills: Analytical- good at data anylysis Organized- PM experience Adaptable - adapt and learn quick Creative - come up with creative ideas XPENG offers: - An interesting, unique and very varied job at XPENG - A job with an incredibly large contact surface both internally and externally - An attractive salary package incl. pension and with the possibility of a bonus - To be involved in the growth of an existing EV brand in Europe Next steps: To comply with GDPR, we can’t process your personal data without your given consent. Therefore, please apply directly via LinkedIn portal so that our team can proceed further. For more information on how we process your personal data, please see: https://www.xpeng.com/policy As part of our application process, certain positions at our company require a pre-employment screening to ensure the reliability and integrity of our employees. This screening is a standard procedure and may include components such as a Criminal Background Check from your current or previous country of residence over the past five years. Additionally, the process may involve an integrity questionnaire, verification of identification, diplomas, work experience, and consultation of the central insolvency register. We appreciate your understanding and cooperation in this important matter, as it helps us maintain the high standards expected by our team. Our Commitment to Diversity and Inclusion: At XPENG, we’re an equal-opportunity employer that values diversity and positively encourages applications from suitably qualified and eligible candidates regardless of race, religion, sex, national origin, gender, sexual orientation, age, marital status, disability status or other applicable legally protected characteristics.",
+      "language": "en",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management / Business Development",
+      "match_score": 92,
+      "match_summary": "候选人在新能源车企供应链与经销商网络拓展、跨部门协作（销售、售后、市场）以及项目管理/数据看板搭建方面具备高度契合的实战经验，完美匹配 XPENG Network Performance Intern 岗位。",
+      "strengths": [
+        "在 CGN Europe Energy 有直接代表新能源/充电设备客户（CLOU）对接欧洲 EPC 及经销商网络的实战经验",
+        "具备极强的跨部门沟通与协调能力（联动销售、售后、技术与市场团队）",
+        "精通数据分析与 Excel Dashboard 搭建，能高效处理网络规划与运营报告"
+      ],
+      "matched_keywords": [
+        "Network Planning",
+        "Dealer Network",
+        "Project Management",
+        "Cross-Team Collaboration",
+        "Reporting",
+        "Data Analysis",
+        "After-Sales",
+        "Marketing",
+        "Sales"
+      ],
+      "missing_keywords": [
+        "Automotive industry experience"
+      ],
+      "tailored_headline": "Seeking Network Performance / Business Development / Project Management Internship (6 Months) | Available January 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Business Development & Network Operations Intern",
+          "bullets": [
+            "Supported dealer and partner network development at trade shows like EnerGaïa for energy equipment, coordinating cross-functional reviews across commercial, after-sales, and technical teams.",
+            "Coordinated cross-functional commercial and technical reviews across 3 energy equipment suppliers to evaluate pricing structures and cooperation models; facilitated contract execution, framework agreements, and NDA reviews.",
+            "Conducted financial and operational screening of 186 companies to assess solvency and operational readiness, producing structured reports and analytics."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Marketing & Project Support Intern",
+          "bullets": [
+            "Designed targeted promotional copy, visual decks, and conversion tracking dashboards to monitor regional campaign reach and performance.",
+            "Conducted market research and competitor analysis, identifying priority customer segments to support network expansion and engagement strategies."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Brand Promotion & Client Pipeline Intern",
+          "bullets": [
+            "Built a structured Excel negotiation tracker from scratch to manage partner pipelines, tracking contact cadences, meeting summaries, and follow-up actions with zero missed leads.",
+            "Segmented prospects by service needs and managed institutional accounts with targeted content to improve brand awareness and sales conversion rates."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Strategic Project: EasySales – B2B Pricing & Decision Support Dashboard (EDHEC & EY)",
+          "bullets": [
+            "Designed an automated real-time decision-support dashboard in Excel to track commercial and financial KPIs, streamlining management reporting and operational workflows.",
+            "Built a data-driven pricing model to analyze segment profitability, optimize revenue streams, and support strategic decision-making (Certified \"Excellent\")."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Research Project: Organizational Behavior in Business Negotiation (National University of Singapore)",
+          "bullets": [
+            "Analyzed stakeholder decision-making drivers and operational collaboration models in commercial environments to structure value-based proposals and win-win agreements."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
+    },
+    {
+      "id": "2535152785",
+      "title": "Stage - Assistant(e) Contrôleur De Gestion Mode & Maroquinerie (F/H) – 6 Mois - Juillet2027",
+      "company": "LVMH",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-e-contr%C3%B4leur-de-gestion-mode-maroquinerie-f-h-%E2%80%93-6-mois-juillet2027-at-lvmh-4506166468",
+      "posted_at": "2026-12-24T12:23:45",
+      "employment_type": "INTERN",
+      "description": "Le Groupe LVMH, leader mondial du luxe, réunit plus de 75 Maisons d’exception qui créent des produits de haute qualité et est le seul acteur présent simultanément dans cinq secteurs majeurs du luxe : Vins & Spiritueux, Mode & Maroquinerie, Parfums & Cosmétiques, Montres & Joaillerie et Distribution sélective. Il compte aujourd’hui plus de 211 000 collaborateurs à travers le monde et a réalisé en 2025 un chiffre d’affaires de 80,8 milliards d’euros. Contexte du département : Au sein de la Direction du Contrôle de Gestion du Groupe, vous assisterez les Contrôleurs de la Branche Mode & Maroquinerie dans le suivi de la performance des Marques et dans les missions de contrôle de gestion. Job Responsibilities Reporting mensuel/ trimestriel/ annuel : participation à la rédaction des notes d'analyse sur le Chiffre d'Affaires, le Résultat Opérationnel et le Cash Opérationnel, suivi des indicateurs-clés de la Branche et maintenance/amélioration des outils de reporting internes Plan Stratégique, Budget & Révisés : participation à la préparation des notes de synthèse Suivi des investissements : participation à la rédaction des notes de synthèse sur les investissements opérationnels (CAPEX), suivi de la base de données CAPEX Analyses ponctuelles : participation aux études de rentabilité, aux analyses de marché, à l'étude des performances de la concurrence, comparaison des sociétés du Groupe sur des problématiques spécifiques, suivi de l’actualité du secteur d'activité Profile Étudiant(e) en École de Commerce, École d'Ingénieur ou Université ou équivalent, spécialisé(e) en contrôle de gestion/audit Une première expérience en finance, contrôle de gestion ou audit est un plus Rigueur, fort niveau d'implication et d'organisation, esprit de synthèse et d'analyse, autonomie, curiosité intellectuelle Aisance rédactionnelle (français et anglais) Maîtrise des outils de gestion et de bureautique Une sensibilité pour les marques de Mode & Maroquinerie est un plus A l’image de nos Maisons, vous serez attentif(ve) aux détails et saurez incarner les valeurs du Groupe LVMH : Créativité, Innovation, Excellence et Esprit d’entreprise. Additional Information Tickets restaurant, 75% du titre de transport remboursé, accès à la salle de sport à un tarif préférentiel, vélos électriques mis à disposition gratuitement. L'offre de stage est basée dans le 8ème arrondissement de Paris, et est à pourvoir à partir de Juillet 2027 pour une durée de 6 mois. LVMH reconnaît et recrute tous les talents.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Finance / Business Control",
+      "match_score": 92,
+      "match_summary": "候选人为EDHEC管理学硕士，主修财务与财务报表分析，具备极佳的财务尽调与数据建模背景（EasySales定价模型与186家企业财务筛选），高度契合LVMH时装与皮具部门商业控制实习岗位的需求。",
+      "strengths": [
+        "EDHEC商科背景，修读过财务报表分析、公司金融与成本会计",
+        "具备扎实的财务数据分析与尽调经验（曾对186家企业进行财务与运营 solvency 筛选）",
+        "精通高级 Excel 与自动化报表制作，契合财务控制中的 Dashboard 与 reporting 需求"
+      ],
+      "matched_keywords": [
+        "Contrôle de Gestion",
+        "Reporting",
+        "Analyse",
+        "Chiffre d'Affaires",
+        "Rentabilité",
+        "Excel",
+        "Rigueur",
+        "Esprit de synthèse"
+      ],
+      "missing_keywords": [
+        "Mode & Maroquinerie",
+        "SAP",
+        "Hyperion"
+      ],
+      "tailored_headline": "Stagiaire Assistant(e) Contrôle de Gestion & Finance (6 mois) | Disponible dès juillet 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en contrôle de gestion & analyse financière",
+          "bullets": [
+            "Réalisation de l'analyse financière et opérationnelle d'une base de 186 entreprises françaises en redressement judiciaire pour évaluer la solvabilité, la structure de coûts et la viabilité des investissements.",
+            "Coordination de revues transverses avec 3 fournisseurs pour analyser les structures tarifaires, les grilles de prix et les conditions commerciales des projets.",
+            "Suivi de la performance de projets internationaux (1 contrat signé, 2 en cours de revue) en lien avec la conformité financière et contractuelle."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en marketing & analyse de performance",
+          "bullets": [
+            "Réalisation d'études de marché et d'analyses concurrentielles ciblées, identifiant 5 segments prioritaires pour optimiser l'allocation des ressources.",
+            "Conception de tableaux de bord de suivi des indicateurs de performance (KPIs) et de conversion, générant 74 visites qualifiées et 11 consultations."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en suivi commercial & reporting",
+          "bullets": [
+            "Création d'un outil de suivi structuré sur Excel pour auditer les tunnels de conversion, les comptes rendus de réunions et les indicateurs d'activité.",
+            "Segmentation rigoureuse des prospects et gestion des comptes institutionnels pour améliorer l'efficacité des processus de suivi."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Modèle de Pricing & Dashboard de Pilotage Financier (EDHEC & EY)",
+          "bullets": [
+            "Construction d'un modèle de pricing data-driven et analyse de l'élasticité prix pour optimiser la rentabilité par segment (Projet certifié \"Excellent\").",
+            "Conception d'un Dashboard automatisé sur Excel pour le suivi des KPIs financiers et commerciaux, fluidifiant le reporting et le contrôle de gestion."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS)",
+          "bullets": [
+            "Analyse des moteurs décisionnels et structuration de propositions à valeur partagée."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
+    },
+    {
+      "id": "2534444777",
+      "title": "Chargé de partenariats énergies renouvelables (H/F)",
+      "company": "Hello Watt",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/charg%C3%A9-de-partenariats-%C3%A9nergies-renouvelables-h-f-at-hello-watt-4504979632",
+      "posted_at": "2026-12-24T09:11:25",
+      "employment_type": "INTERN",
+      "description": "Le rôle L’équipe Rénovation Energétique & Solaire a pour mission de permettre aux particuliers de réaliser sereinement la transition énergétique de leur logement, à leur échelle et selon leur situation. Hello Watt propose ainsi plusieurs offres pour faire cette transition : remplacement d’un équipement de chauffage, isolation thermique du logement et pose de panneaux solaires photovoltaïques. Ce stage te permettra de découvrir le marché des énergies renouvelables et de travailler sur l’optimisation continue de notre accompagnement. En tant que chargé·e de partenariats énergies renouvelables, tu auras plusieurs missions: Lancer notre nouvelle offre de partenariats Contribuer à la construction de l'offre et à son déploiement Aider à mettre en place le parcours utilisateur, sur le web et avec le service client Créer les outils et les process nécessaires Assurer le suivi interne de l'offre, côté commercial et facturation Développer et animer notre réseau Identifier, contacter et recruter des installateurs partenaires Échanger régulièrement avec eux et améliorer nos process Participer à la création des contenus et des supports destinés au réseau Tu as envie d’intégrer une structure dynamique et jeune ? Ne cherche plus, viens chez nous ! Le profil idéal Capable d’apprendre vite ; esprit d’initiative, enthousiasme et force de proposition, De la rigueur et de la force de conviction pour accompagner le prospect tout au long du parcours, Dynamique, persévérant·e, pédagogue, à l’écoute, A l’aise au téléphone, Une connaissance sur les sujets de la rénovation énergétique et les aides disponibles pour les particuliers serait un plus ! Déroulement des entretiens Un entretien en visioconférence Une étude de cas Un entretien final dans nos locaux",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Partnerships / BD",
+      "match_score": 92,
+      "match_summary": "候选人在中广核欧洲能源（CGN EE）的新能源及B2B合作伙伴拓展经历与Hello Watt的太阳能/新能源合作伙伴开发和网点运营高度契合；EDHEC商业背景、出色的沟通及商务拓展能力提供强力支撑。",
+      "strengths": [
+        "拥有扎实的新能源行业背景（中广核欧洲能源实习），熟悉欧洲/法国可再生能源市场及B2B外展开发",
+        "具备出色的合作伙伴招募、商务谈判、客群细分与全流程工具/流程搭建能力",
+        "EDHEC管理学硕士背景，逻辑严密、执行力强，完美匹配岗位要求的“快速学习、主动性与沟通说服力”"
+      ],
+      "matched_keywords": [
+        "énergies renouvelables",
+        "partenariats",
+        "développer et animer notre réseau",
+        "identifier, contacter et recruter",
+        "process"
+      ],
+      "missing_keywords": [
+        "rénovation énergétique",
+        "particuliers B2C"
+      ],
+      "tailored_headline": "Stagiaire Chargé(e) de partenariats & Business Development (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & partenariats énergies renouvelables",
+          "bullets": [
+            "Prospection B2B terrain au salon EnerGaïa pour identifier, contacter et recruter de nouveaux partenaires (EPC, installateurs), débouchant sur des rendez-vous ciblés avec des acteurs clés du secteur de l'énergie.",
+            "Coordination de réunions transverses avec des fournisseurs d'équipements énergétiques pour structurer les grilles tarifaires, les conditions commerciales et les processus de coopération.",
+            "Suivi opérationnel et commercial de partenariats internationaux (contrats, accords-cadres et NDA) garantissant la fluidité des relations réseau."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire marketing & animation de réseau",
+          "bullets": [
+            "Réalisation d'études de marché ciblées et segmentation des profils pour optimiser l'approche et l'acquisition de nouveaux contacts.",
+            "Conception de supports de communication et de présentation adaptés aux différents segments, mesurant la performance via un tableau de bord dédié."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en développement de la marque & suivi commercial",
+          "bullets": [
+            "Création d'un outil structuré de suivi des négociations et partenariats sur Excel (profils, comptes rendus, relances), assurant un suivi rigoureux des prospects.",
+            "Gestion des comptes et animation de contenus ciblés pour renforcer l'engagement et l'efficacité du pipeline commercial."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Conception d'un modèle de pricing B2B data-driven et d'outils d'optimisation de la rentabilité par segment (Projet certifié 'Excellent').",
+            "Création d'un dashboard automatisé sur Excel pour le suivi des KPIs commerciaux et l'aide à la prise de décision."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Négociation Commerciale & Relations Partenaires (NUS)",
+          "bullets": [
+            "Analyse des leviers décisionnels en négociation B2B pour structurer des propositions à valeur partagée et des accords gagnant-gagnant."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
+    },
+    {
       "id": "2524574488",
       "title": "Alternant(e) Social Media & Création de contenu (H/F)",
       "company": "Osly Solutions",
@@ -4766,6 +5423,173 @@
         }
       ],
       "fetched_at": "2026-12-24T08:02:17.040Z"
+    },
+    {
+      "id": "2534711049",
+      "title": "Stage - Assistant·e chargé·e de communication",
+      "company": "Publicis Conseil",
+      "location": "Fresnes, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-assistant%C2%B7e-charg%C3%A9%C2%B7e-de-communication-at-publicis-conseil-4504989729",
+      "posted_at": "2026-12-24T13:23:51",
+      "employment_type": "INTERN",
+      "description": "Bienvenue chez Publicis Groupe Leader français du marketing, de la communication et de la transformation digitale des entreprises, Publicis Groupe s’appuie sur un modèle unique qui allie créativité, technologie, médias avec au cœur la data. Présent sur toute la chaine de valeur, du conseil à la création et la production, il met au service de ses clients une organisation transversale, unifiée et fluide leur facilitant l’accès à l’ensemble de ses expertises. Présidé par Agathe Bousquet, Publicis Groupe en France est une Talent company riche de plus de 5 000 talents, répartis dans 30 agences, qui accompagne près de 600 clients. Publicis Groupe en France est organisé autour des activités de Création (Publicis Conseil, Marcel, Leo Burnett Paris, Saatchi & Saatchi, Publicis Consultants, PublicisLive, Carré noir, Publicis Luxe, Prodigious, Razorfish…), de Media (Publicis Media, Starcom, Zenith, Spark Foundry, Blue449, Performics) de technologie (Publicis Sapient), et de data avec EPSILON, leader mondial du datamarketing, du CRM et de la mass personnalisation. Engagé dans la transformation des métiers de la communication, Publicis France est le premier réseau en nombre d’agences à avoir obtenu le label RSE Agences Actives délivré par l’AACC avec 11 agences labellisées. Pour bien comprendre Publicis : Regardez le film des 100 ans A Lion Who Never Gives Up ! Et le documentaire « L’avenir est l’affaire de Publicis » Publicis Conseil Agence créative dirigée par Agathe Bousquet et Marco Venturelli, Publicis Conseil fait partie de la Constellation Leo. Nommée en 2025 « Agency of the year » aux Cannes Lions pour la deuxième année consécutive avec un Grand Prix Titanium, l’agence est également Agency of the Year aux Eurobest, aux LIA, aux WARC Creative 100 et aux Clio Awards, ainsi que Creative Agency of the Year par Stratégies. Forte de 800 talents, elle accompagne ses clients depuis la France sur leurs différents marchés internationaux : Accor, AXA, BNP Paribas, Carrefour, ENGIE, Fnac Darty, L'Oréal, Nestlé, Orange, Renault, Sanofi, SNCF… Labellisée Agences Actives RSE par l’AACC et l’AFNOR, l’agence est également n°1 au Good Report d’Act Responsible 2025 pour la quatrième année. www.publicisconseil.fr Votre mission Au sein de l’équipe Communication de Publicis Conseil, vous contribuerez à la préparation et à la diffusion des contenus et projets de l’agence. • Réaliser une veille média et analyser les retombées. • Animer LinkedIn et Instagram. • Créer les visuels et contenus. • Coordonner plannings, équipes et prestataires. Profil Bac+4/5 : cursus en journalisme, lettres, marketing digital, ou équivalent de niveau Master. Qualités recherchées • Qualités rédactionnelles • Gestion de projet • Autonomie • Curiosité • Créativité • Réactivité • Esprit d’équipe Outils et langues Vous maîtrisez LinkedIn, Instagram, le Pack Office, InDesign et Canva. Un français et un anglais courants sont requis. Ce que vous allez apprendre • Construire une ligne éditoriale et adapter les contenus aux différents canaux. • Développer vos réflexes de rédaction, de coordination et de gestion de projet. • Comprendre comment une agence construit sa visibilité interne et externe. • Gagner en autonomie dans la production et la diffusion de contenus. En pratique • Contrat : stage conventionné à temps plein. • Durée : 6 mois. • Début : à partir de février 2027. • Des bureaux au cœur de Paris. • Télétravail : jusqu’à 2 jours par semaine. • Transport : remboursement à 100 % des frais de transport. • 1 journée d’absence autorisée par mois. • Restaurant d’entreprise. • CSE : réductions, billetterie, chèques cadeaux… L’environnement Publicis • Un collectif de plus de 5 000 collaborateurs. • Plus de 150 métiers et expertises à explorer. • 30 agences aux cultures complémentaires, réunies autour d’une même ambition. • Un environnement international et multiculturel. • Une entreprise apprenante, avec l’accès aux formations et aux expertises du Groupe. Viva La Difference ! Viva La Difference ! exprime notre conviction que la diversité des parcours, des expériences et des points de vue fait grandir nos équipes et nos idées. Nous étudions chaque candidature avec la même attention et nous nous engageons à proposer un environnement de travail inclusif, respectueux et accessible.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Marketing",
+      "match_score": 90,
+      "match_summary": "候选人在市场营销、社媒运营、B2B内容创作及项目管理方面具备扎实经验（如青年就业平台与中广核实习中的视频制作与社交媒体宣发），高度契合Publicis Conseil的助理传播实习生岗位。核心加分项包括EDHEC商科背景与跨文化沟通能力，潜在短板为缺少InDesign实操经验（但精通Canva及排版）。",
+      "strengths": [
+        "拥有丰富的市场营销与数字传播实习背景，擅长内容创作、视频推介与社媒账号运营",
+        "具备优秀的项目管理与跨部门协调能力，能高效跟进多线程传播与商务项目",
+        "EDHEC商科背景，中、英、法三语流利，完美适配国际化广告与传播集团"
+      ],
+      "matched_keywords": [
+        "communication",
+        "marketing",
+        "gestion de projet",
+        "rédaction",
+        "réseaux sociaux",
+        "LinkedIn",
+        "Instagram",
+        "Canva",
+        "créativité",
+        "autonomie"
+      ],
+      "missing_keywords": [
+        "InDesign",
+        "veille média"
+      ],
+      "tailored_headline": "Stage Assistant·e Communication & Marketing (6 mois) | EDHEC PGE | Disponible dès février 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial, communication & gestion de projet",
+          "bullets": [
+            "Animation de la communication visuelle et des présentations de projets : réalisation de 18 supports vidéo de promotion (générant 300 à 1 000 vues chacun) pour valoriser des dossiers stratégiques auprès d'investisseurs.",
+            "Coordination de projets transverses et de réunions multi-acteurs (marketing, commercial, technique) avec 3 fournisseurs internationaux pour aligner les supports de communication et les livrables.",
+            "Prospection terrain et communication B2B au salon EnerGaïa : segmentation des cibles, pitch de marque et prise de contact active avec de grands comptes (EDF, SPIE)."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing & création de contenus",
+          "bullets": [
+            "Conception de supports de présentation créatifs, de contenus visuels et de textes promotionnels segmentés par public cible (SHS, commerce, sciences) pour dynamiser l'acquisition.",
+            "Suivi des performances et de l'engagement via un tableau de bord de conversion, générant 74 visites qualifiées et 11 demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & animation des réseaux",
+          "bullets": [
+            "Gestion des comptes institutionnels et création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et l'engagement de l'audience.",
+            "Mise en place d'un outil structuré de suivi et de relation client sur Excel pour optimiser le suivi des prospects et la coordination des actions de communication."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Analyse quantitative et qualitative de l'élasticité prix et construction d'un modèle de pricing B2B data-driven pour optimiser la rentabilité par segment.",
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers afin de fluidifier le reporting."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des biais cognitifs et des moteurs décisionnels dans les relations B2B afin de structurer des argumentaires et des propositions de communication à forte valeur ajoutée."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
+    },
+    {
+      "id": "2534711257",
+      "title": "Stage – Conseiller Commercial Immobilier – F/H",
+      "company": "Altarea | Commerce",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-conseiller-commercial-immobilier-%E2%80%93-f-h-at-altarea-commerce-4506177097",
+      "posted_at": "2026-12-24T11:38:16",
+      "employment_type": "INTERN",
+      "description": "Description de l'entreprise Altarea est le leader Français de la transformation urbaine bas carbone, avec l’offre immobilière la plus complète au service de la ville et de ses acteurs. Face aux défis sociaux, environnementaux et économiques, nous partons des vrais besoins pour apporter des solutions innovantes, aux impacts positifs tangible. www.altarea.com Description du poste Aujourd'hui, nous recrutons un Conseiller Commercial - F/H en stage à compter du mois de janvier 2027 pour Cogedim. Au sein de la Direction Commerciale Paris Métropole, vous participerez sous le tutorat d’un conseiller commercial expérimenté à l’ensemble des activités commerciales depuis l’accueil et l’information du client jusqu’à la signature du contrat de réservation une fois votre autonomie acquise. Vous serez notamment en charge des missions suivantes : Avant-vente Vous développez votre portefeuille clients, et menez toute action vous permettant de réaliser des ventes (prospections, rendez-vous, visites et vente). Vous travaillerez sur les bases de contacts générés par les équipes marketing. Vous accueillez les clients en bureau de vente, dans les locaux de l’entreprise ou tout lieu permettant d’accueillir vos prospects dans de bonnes conditions, les informer, faire des simulations et remettre la documentation de vente. Vous animez ou participez à des actions commerciales locales contribuant ainsi à développer une bonne image de la société et de la marque. Vous alimentez en outre la base de données prospects et contrôlez l’état des stocks sur les programmes. Vente Pour accompagner la vente, vous apprendrez à calculer la capacité d’achat du client, réalisez des simulations financières, présenter les plans des logements, et préparez les contrats de réservation digitaux. Vous assurez également un reporting sur les ventes effectuées. Qualifications Vous êtes à minima titulaire d’un bac +2 techniques de vente, vous poursuivez vos études en M1 ou M2 et vous êtes en recherche d’un stage. Au-delà de l’aspect technique, votre rigueur, votre organisation, votre autonomie dans l’exécution du travail, et vos compétences relationnelles seront un plus pour réussir dans cette mission. Informations supplémentaires Pourquoi nos alternants stagiaires nous recommandent ? ✓ Des missions responsabilisantes ✓ Des projets qui façonnent la ville de demain ✓ Des équipes engagées et expertes ✓ La découverte d'une grande diversité de métiers ✓ Un tremplin pour démarrer sa carrière ✓ Des opportunités d'évolution au sein du Groupe",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Partnerships / BD",
+      "match_score": 90,
+      "match_summary": "候选人具备优秀的 B2B 商业拓展、客户谈判、CRM 数据追踪及营销活动经验（CGN、Oss、Platform），完美契合 Altarea 房产销售顾问岗位中对于客户开拓、商务洽谈、销售跟进及数字化管理的核心要求。",
+      "strengths": [
+        "拥有丰富的 B2B/B2C 商业拓展与客户关系管理经验，具备出色的现场破冰与商务谈判能力（如 EnerGaïa 展会零预约约见 EDF 等核心客户）。",
+        "熟练掌握客户跟进、CRM 数据库搭建、销售漏斗追踪及财务 simulations 能力（如 Oss 实习与 EasySales 项目）。",
+        "EDHEC 商科背景与出色的沟通协调能力（英语 C1、法语 B2 流利工作语言）完全符合岗位期望。"
+      ],
+      "matched_keywords": [
+        "prospection",
+        "rendez-vous",
+        "client",
+        "portefeuille clients",
+        "base de données",
+        "négociation",
+        "reporting",
+        "commercial"
+      ],
+      "missing_keywords": [
+        "immobilier",
+        "contrat de réservation"
+      ],
+      "tailored_headline": "Stage Commercial & Développement (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & conseil",
+          "bullets": [
+            "Prospection B2B terrain au salon EnerGaïa sans rendez-vous préalable : segmentation rapide des leads et échanges ciblés, débouchant sur des entretiens fructueux avec des décideurs clés (dont EDF).",
+            "Coordination de réunions commerciales et techniques transverses pour structurer les offres, et suivi rigoureux de 3 partenariats internationaux de l'accord initial à la revue de contrats."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au marketing & développement",
+          "bullets": [
+            "Réalisation d'études de marché ciblées et identification de 5 segments prioritaires pour optimiser l'acquisition et la conversion de nouveaux clients.",
+            "Conception de supports de communication et suivi des performances via tableau de bord, générant 74 visites qualifiées et 11 demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & suivi commercial",
+          "bullets": [
+            "Création d'un outil structuré de suivi des négociations et de la base prospects sur Excel (profils, comptes rendus, dates de contact et relances), assurant un suivi client rigoureux et sans perte de leads.",
+            "Segmentation des prospects, gestion des comptes et animation de campagnes ciblées pour renforcer l'engagement et stimuler la conversion commerciale."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Construction d'un modèle de pricing et d'analyse de rentabilité par segment pour optimiser les offres commerciales (Projet certifié 'Excellent').",
+            "Conception d'un Dashboard automatisé sur Excel pour le suivi des KPIs commerciaux et financiers, facilitant le reporting et le pilotage des ventes."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des moteurs décisionnels et des techniques de négociation B2B afin de structurer des propositions axées sur la valeur et la satisfaction client."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
     },
     {
       "id": "2523746657",
@@ -7151,6 +7975,411 @@
       "fetched_at": "2026-12-24T08:02:17.040Z"
     },
     {
+      "id": "2535393393",
+      "title": "Sales Team Support VIRGIN MUSIC - Stage",
+      "company": "[PIAS]",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/sales-team-support-virgin-music-stage-at-pias-4505219301",
+      "posted_at": "2026-12-24T21:04:52",
+      "employment_type": "INTERN",
+      "description": "Le rôle Vous faites partie intégrante de l’équipe de distribution physique de VIRGIN MUSIC GROUP B.V (vinyles, CD, merch…). Vous travaillez en collaboration avec les représentants commerciaux et les labels managers. Vos missions sont les suivantes : Gestion de la relation client à travers les différents canaux de communication liés à notre plateforme B2B (téléphone, mail, newsletter…) Enregistrement et validation des commandes Vérification de la disponibilité des produits sur notre site B2B Planification et suivi des livraisons avec le service logistique de VIRGIN MUSIC GROUP B.V Organisation des retours en fonction des demandes des clients Analyse des indicateurs de performance du site et participation à leur amélioration Réalisation d’analyses statistiques, tableaux de bord, rapports des ventes Coordination la réalisation du référencement de nos produits et nos autres outils de ventes Création des comptes des nouveaux clients Gratification : minimum conventionnel + remboursement 50% titres transports + titres restaurant (carte Swile) + congés payés Le profil idéal Formation supérieure universitaire ou ESC ; Première expérience en stage appréciée ; Fort intérêt pour le secteur musical ; Bonne maîtrise de l’anglais à l’oral et à l’écrit ; Maîtrise du pack office (Word, Excel, Power Point), une maîtrise avancée d’Excel est un plus ; Rigueur, respect des délais, sens de l’organisation ; Aisance relationnelle et rédactionnelle ; Autonomie et proactivité..",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Sales Support / Business Development",
+      "match_score": 88,
+      "match_summary": "该岗位为音乐分销与销售团队支持（Sales Team Support），候选人在B2B客户关系管理、Excel数据分析与看板制作、商务沟通以及多线程跟进上高度契合，EDHEC商科背景与实习经验为加分项。",
+      "strengths": [
+        "具备扎实的B2B客户沟通、订单/商务跟进与关系管理经验（如Oss与CGN项目）",
+        "精通Excel数据分析、KPI仪表盘设计及销售数据报表制作（EasySales与市场实习背景）",
+        "优秀的跨部门协同与多任务处理能力，高度契合销售团队支持岗位需求"
+      ],
+      "matched_keywords": [
+        "relation client",
+        "commandes",
+        "analyse des indicateurs",
+        "tableaux de bord",
+        "rapports des ventes",
+        "Excel",
+        "anglais",
+        "rigueur",
+        "organisation",
+        "proactivité"
+      ],
+      "missing_keywords": [
+        "secteur musical",
+        "logistique de distribution",
+        "vinyles",
+        "CD"
+      ],
+      "tailored_headline": "Stage Assistant Sales Support & Business Development (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & support ventes",
+          "bullets": [
+            "Coordination des échanges commerciaux et techniques avec 3 fournisseurs pour structurer les grilles tarifaires et les conditions de vente ; suivi rigoureux de l'exécution des contrats et des accords-cadres.",
+            "Prospection B2B terrain et gestion de la relation client au salon EnerGaïa, identifiant et qualifiant de nouveaux partenaires pour dynamiser le portefeuille d'affaires.",
+            "Constitution et analyse de bases de données ciblées (186 entreprises) pour évaluer la solvabilité et soutenir la prise de décision stratégique."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire marketing & analyse de performance",
+          "bullets": [
+            "Réalisation d'analyses statistiques et de segmentation de marché pour identifier les cibles prioritaires et optimiser l'efficacité des campagnes promotionnelles.",
+            "Conception de supports de communication et suivi des indicateurs de performance via des tableaux de bord dédiés, générant 74 visites qualifiées et 11 demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en suivi commercial & relation client",
+          "bullets": [
+            "Création et gestion d'un outil structuré de suivi des négociations et des commandes sur Excel (profils clients, comptes rendus, dates de contact), assurant un suivi rigoureux sans perte de leads.",
+            "Segmentation des prospects et gestion des comptes institutionnels, garantissant une communication fluide et réactive à travers les différents canaux."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Dashboard d'Aide à la Décision & Reporting (EDHEC & EY)",
+          "bullets": [
+            "Conception d'un Dashboard automatisé sur Excel pour suivre les KPIs commerciaux et financiers, fluidifiant ainsi le reporting des ventes et l'analyse de rentabilité (Certifié \"Excellent\").",
+            "Analyse quantitative des données de vente et élaboration de modèles de pricing B2B pour optimiser les processus commerciaux."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des moteurs décisionnels dans les négociations commerciales pour structurer des propositions adaptées aux besoins des clients."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
+    },
+    {
+      "id": "2535065620",
+      "title": "Stage Responsable des réseaux sociaux // Deeplens",
+      "company": "Deeplens Agency",
+      "location": "Fresnes, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-responsable-des-r%C3%A9seaux-sociaux-deeplens-at-deeplens-agency-4506171855",
+      "posted_at": "2026-12-24T13:51:22",
+      "employment_type": "INTERN",
+      "description": "📍 Paris 9e | Stage de 6 mois à temps plein | Démarrage dès que possible Tu ne regardes pas les réseaux sociaux comme tout le monde ? Lorsque tu découvres une vidéo, une campagne publicitaire ou un nouveau format, tu te demandes pourquoi il fonctionne, comment il a été pensé et comment tu pourrais faire encore mieux ? Tu aimes imaginer des concepts, écrire, filmer, créer et transformer une idée en contenu qui capte l'attention ? On devrait se rencontrer. DEEPLENS, C'EST QUOI ? Deeplens Agency est une agence créative indépendante spécialisée en Brand Content & Marketing Digital, avec une approche social-first. Nous imaginons, réalisons et amplifions des campagnes créatives pour les marques, entreprises et dirigeants : campagnes publicitaires, activations, podcasts, interviews, documentaires et contenus pour les réseaux sociaux. Notre ambition : créer des campagnes qui marquent les esprits, en associant créativité, production audiovisuelle et nouvelles technologies. Dans le cadre de notre développement, nous recherchons un profil créatif, curieux et passionné par la culture internet, souhaitant développer ses compétences en création de contenus, stratégie éditoriale et social media. 🚀 TES MISSIONS Social Media & Community Management — 40 % •⁠ ⁠Participer au développement de la présence digitale de nos clients et de Deeplens sur Instagram, TikTok, LinkedIn, Facebook et YouTube. •⁠ ⁠Contribuer à l'élaboration des stratégies et calendriers éditoriaux. •⁠ ⁠Rédiger des publications, captions, accroches et scripts adaptés à chaque marque et plateforme. •⁠ ⁠Participer à la programmation, à la publication et à l'optimisation des contenus. •⁠ ⁠Animer les communautés et identifier les opportunités d'interaction. •⁠ ⁠Participer au développement du personal branding de dirigeants et d'entrepreneurs. •⁠ ⁠Proposer de nouvelles idées pour développer la visibilité, l'engagement et les audiences. Création de contenus & concepts créatifs — 40 % •⁠ ⁠Imaginer de nouveaux concepts et formats adaptés aux codes des réseaux sociaux. •⁠ ⁠Participer à la création de Reels, TikTok, Shorts, carrousels, stories et autres contenus social-first. •⁠ ⁠Écrire des scripts, travailler les accroches et développer des angles éditoriaux originaux. •⁠ ⁠Filmer et monter des contenus courts, notamment au smartphone. •⁠ ⁠Participer ponctuellement aux contenus face caméra, interviews, micro-trottoirs et formats incarnés. •⁠ ⁠Collaborer avec notre équipe audiovisuelle sur les tournages, podcasts et campagnes créatives. •⁠ ⁠Capturer les coulisses de l'agence et de nos productions. •⁠ ⁠Participer au développement des propres formats éditoriaux et médias de Deeplens. Veille, innovation & analyse des performances — 20 % •⁠ ⁠Assurer une veille quotidienne sur les tendances, les créateurs, les nouveaux formats et les campagnes de marques. •⁠ ⁠Identifier les mécaniques créatives qui génèrent de l'attention, de l'engagement et de la croissance. •⁠ ⁠Réaliser des benchmarks et proposer des opportunités créatives pour nos clients. •⁠ ⁠Participer à l'analyse des performances et à la préparation des reportings. •⁠ ⁠Expérimenter de nouveaux formats, outils et approches pour améliorer continuellement nos contenus. •⁠ ⁠Explorer les possibilités offertes par l'intelligence artificielle dans la création de contenus et le marketing digital. 🎯 TON PROFIL •⁠ ⁠Tu suis une formation en communication, marketing digital, création de contenus, médias ou dans un domaine équivalent, idéalement en fin d'études. •⁠ ⁠Tu as une excellente culture des réseaux sociaux, des médias et de la culture internet. •⁠ ⁠Tu comprends les différences entre les codes de TikTok, Instagram, LinkedIn et YouTube. •⁠ ⁠Tu possèdes d'excellentes qualités rédactionnelles et une orthographe irréprochable. •⁠ ⁠Tu as une véritable sensibilité créative, visuelle et éditoriale. •⁠ ⁠Tu es capable de transformer une idée en contenu concret. •⁠ ⁠Tu maîtrises Canva et un outil de montage vidéo comme CapCut, Premiere Pro ou DaVinci Resolve. •⁠ ⁠Tu es organisé, rigoureux et attentif aux détails. •⁠ ⁠Tu aimes prendre des initiatives, proposer des idées et expérimenter. •⁠ ⁠Tu t'intéresses aux marques, à la publicité, aux médias et aux nouvelles technologies. Les petits plus : •⁠ ⁠Tu crées déjà tes propres contenus sur les réseaux sociaux. •⁠ ⁠Tu es à l'aise à l'oral et devant une caméra. •⁠ ⁠Tu as une bonne maîtrise du montage vidéo. •⁠ ⁠Tu t'intéresses à l'influence, au personal branding et aux mécaniques de viralité. •⁠ ⁠Tu ",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Marketing",
+      "match_score": 88,
+      "match_summary": "该岗位为 Deeplens Agency 的社交媒体与内容创作实习，候选人在 CGN 期间制作过 18 条视频推介（播放量 300-1000）、在 PYED 负责过市场调研与推广文案，且熟悉 Canva 及视频剪辑工具，与岗位高度契合。",
+      "strengths": [
+        "拥有真实的视频内容创作与运营经验（CGN 期间制作 18 条视频推介，获 300-1000 播放量）",
+        "具备扎实的市场营销、受众细分与文案撰写能力（PYED 及 OSS 经历）",
+        "熟练掌握 Canva、视频剪辑及数据追踪工具，符合岗位技能要求"
+      ],
+      "matched_keywords": [
+        "Réseaux sociaux",
+        "Création de contenus",
+        "Stratégie éditoriale",
+        "Canva",
+        "Montage vidéo",
+        "Veille",
+        "Benchmarking",
+        "Engagement"
+      ],
+      "missing_keywords": [
+        "CapCut",
+        "Tournage smartphone",
+        "TikTok/Reels natif"
+      ],
+      "tailored_headline": "Stage Social Media & Création de Contenus (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en marketing digital & création de contenus",
+          "bullets": [
+            "Réalisation de 18 présentations vidéo et pitch decks (générant 300 à 1 000 vues chacune) pour valoriser des opportunités d'investissement et animer l'audience cible.",
+            "Participation active au salon EnerGaïa pour identifier les tendances du secteur, approcher des acteurs clés (EDF, SPIE) et documenter les ret retours de terrain.",
+            "Coordination de campagnes de communication et de supports marketing en lien direct avec les équipes commerciales et techniques."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing & social media",
+          "bullets": [
+            "Conception de supports visuels, de copies promotionnelles et de contenus ciblés par segment d'audience (humanités, commerce, sciences), générant 74 visites qualifiées et 11 consultations.",
+            "Réalisation d'analyses concurrentielles, de benchmarks et suivi des performances via des tableaux de bord pour optimiser l'engagement et la visibilité de la marque."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & création éditoriale",
+          "bullets": [
+            "Gestion des comptes institutionnels et création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et stimuler l'engagement de la communauté.",
+            "Mise en place d'outils de suivi structurés sur Excel pour analyser les interactions et affiner la stratégie de communication et de conversion."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Stratégie d'Influence (NUS – Singapour)",
+          "bullets": [
+            "Analyse des dynamiques d'audience, des biais cognitifs et des leviers de communication pour concevoir des messages d'influence percutants et adaptés aux différentes parties prenantes."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
+    },
+    {
+      "id": "2535065500",
+      "title": "Stage Content Creator & Social Media (F/H) | DEEPLENS Agence Paris 75009",
+      "company": "Deeplens Agency",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-content-creator-social-media-f-h-deeplens-agence-paris-75009-at-deeplens-agency-4506167902",
+      "posted_at": "2026-12-24T13:37:41",
+      "employment_type": "INTERN",
+      "description": "📍 Paris 9e | Stage de 6 mois à temps plein | Démarrage dès que possible Tu ne regardes pas les réseaux sociaux comme tout le monde ? Lorsque tu découvres une vidéo, une campagne publicitaire ou un nouveau format, tu te demandes pourquoi il fonctionne, comment il a été pensé et comment tu pourrais faire encore mieux ? Tu aimes imaginer des concepts, écrire, filmer, créer et transformer une idée en contenu qui capte l'attention ? On devrait se rencontrer. DEEPLENS, C'EST QUOI ? Deeplens Agency est une agence créative indépendante spécialisée en Brand Content & Marketing Digital, avec une approche social-first. Nous imaginons, réalisons et amplifions des campagnes créatives pour les marques, entreprises et dirigeants : campagnes publicitaires, activations, podcasts, interviews, documentaires et contenus pour les réseaux sociaux. Notre ambition : créer des campagnes qui marquent les esprits, en associant créativité, production audiovisuelle et nouvelles technologies. Dans le cadre de notre développement, nous recherchons un profil créatif, curieux et passionné par la culture internet, souhaitant développer ses compétences en création de contenus, stratégie éditoriale et social media. 🚀 TES MISSIONS Social Media & Community Management — 40 % Participer au développement de la présence digitale de nos clients et de Deeplens sur Instagram, TikTok, LinkedIn, Facebook et YouTube. Contribuer à l'élaboration des stratégies et calendriers éditoriaux. Rédiger des publications, captions, accroches et scripts adaptés à chaque marque et plateforme. Participer à la programmation, à la publication et à l'optimisation des contenus. Animer les communautés et identifier les opportunités d'interaction. Participer au développement du personal branding de dirigeants et d'entrepreneurs. Proposer de nouvelles idées pour développer la visibilité, l'engagement et les audiences. Création de contenus & concepts créatifs — 40 % Imaginer de nouveaux concepts et formats adaptés aux codes des réseaux sociaux. Participer à la création de Reels, TikTok, Shorts, carrousels, stories et autres contenus social-first. Écrire des scripts, travailler les accroches et développer des angles éditoriaux originaux. Filmer et monter des contenus courts, notamment au smartphone. Participer ponctuellement aux contenus face caméra, interviews, micro-trottoirs et formats incarnés. Collaborer avec notre équipe audiovisuelle sur les tournages, podcasts et campagnes créatives. Capturer les coulisses de l'agence et de nos productions. Participer au développement des propres formats éditoriaux et médias de Deeplens. Veille, innovation & analyse des performances — 20 % Assurer une veille quotidienne sur les tendances, les créateurs, les nouveaux formats et les campagnes de marques. Identifier les mécaniques créatives qui génèrent de l'attention, de l'engagement et de la croissance. Réaliser des benchmarks et proposer des opportunités créatives pour nos clients. Participer à l'analyse des performances et à la préparation des reportings. Expérimenter de nouveaux formats, outils et approches pour améliorer continuellement nos contenus. Explorer les possibilités offertes par l'intelligence artificielle dans la création de contenus et le marketing digital. 🎯 TON PROFIL Tu suis une formation en communication, marketing digital, création de contenus, médias ou dans un domaine équivalent, idéalement en fin d'études. Tu as une excellente culture des réseaux sociaux, des médias et de la culture internet. Tu comprends les différences entre les codes de TikTok, Instagram, LinkedIn et YouTube. Tu possèdes d'excellentes qualités rédactionnelles et une orthographe irréprochable. Tu as une véritable sensibilité créative, visuelle et éditoriale. Tu es capable de transformer une idée en contenu concret. Tu maîtrises Canva et un outil de montage vidéo comme CapCut, Premiere Pro ou DaVinci Resolve. Tu es organisé, rigoureux et attentif aux détails. Tu aimes prendre des initiatives, proposer des idées et expérimenter. Tu t'intéresses aux marques, à la publicité, aux médias et aux nouvelles technologies. Les petits plus : Tu crées déjà tes propres contenus sur les réseaux sociaux. Tu es à l'aise à l'oral et devant une caméra. Tu as une bonne maîtrise du montage vidéo. Tu t'intéresses à l'influence, au personal branding et aux mécaniques de viralité. Tu as une première expérience en agence, dans un média ou dans la création de contenus. ⚡ POURQUOI REJOINDRE DEEPLENS ? Travailler sur des projets ",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Marketing",
+      "match_score": 88,
+      "match_summary": "该岗位高度匹配候选人在中广核能源的视频制作与内容营销经验、青年就业平台的市场受众调研与创意文案能力，以及出色的AI生产力与排球特长带来的镜头表现力。短板在于非纯传播专业背景，但EDHEC商科背景与出色的数字营销实战完美弥补。",
+      "strengths": [
+        "在中广核欧洲能源独立制作 18 支视频推介材料，每条获得 300–1,000 次播放，具备极强的视频内容创作与视觉表达能力。",
+        "在青年就业平台与留学机构实习中深入开展目标受众细分、文案策划与社媒运营，深刻理解不同平台（LinkedIn、IG等）的内容语境。",
+        "熟练运用 AI 工作流与 Canva/视频剪辑工具进行内容创新，契合 Deeplens 对前沿技术与创意的追求。"
+      ],
+      "matched_keywords": [
+        "Création de contenus",
+        "Social Media",
+        "Veille & tendances",
+        "Canva",
+        "Stratégie éditoriale",
+        "Ciblage",
+        "Intelligence artificielle"
+      ],
+      "missing_keywords": [
+        "CapCut",
+        "TikTok natif",
+        "Tournage smartphone"
+      ],
+      "tailored_headline": "Stage Content Creator & Social Media (6 mois) | Année de césure EDHEC PGE | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en communication visuelle & brand content",
+          "bullets": [
+            "Conception et production de 18 présentations vidéo (300 à 1 000 vues chacune) pour valoriser des projets d'investissement auprès de partenaires internationaux, combinant storytelling et design visuel.",
+            "Participation active à la promotion de la marque lors du salon EnerGaïa (France), en capturant les temps forts et en assurant la communication terrain et l'approche de cibles B2B."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en marketing digital & création de contenus",
+          "bullets": [
+            "Élaboration de stratégies de ciblage et rédaction de contenus promotionnels adaptés à différents segments d'audience (SHS, commerce, sciences), générant 74 visites qualifiées et 11 demandes de consultation.",
+            "Suivi des performances et analyse des interactions via des tableaux de bord pour optimiser en continu l'impact des campagnes social media."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & animation des réseaux",
+          "bullets": [
+            "Gestion des comptes institutionnels et création de contenus éditoriaux ciblés pour renforcer l'engagement de la communauté et la notoriété de la marque.",
+            "Mise en place d'un outil de suivi structuré pour analyser l'efficacité des campagnes d'acquisition et affiner le positionnement éditorial."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard (EDHEC & EY)",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation (NUS – Singapour)",
+          "bullets": [
+            "Analyse approfondie des moteurs décisionnels et des leviers d'engagement des parties prenantes, renforçant la capacité à concevoir des messages percutants et des propositions à forte valeur ajoutée."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
+    },
+    {
+      "id": "2534711042",
+      "title": "Stage Social Media Manager -- agence de Marketing Digital",
+      "company": "Deeplens Agency",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-social-media-manager-agence-de-marketing-digital-at-deeplens-agency-4506170833",
+      "posted_at": "2026-12-24T13:35:32",
+      "employment_type": "INTERN",
+      "description": "📍 Paris 9e | Stage de 6 mois à temps plein | Démarrage dès que possible Tu ne regardes pas les réseaux sociaux comme tout le monde ? Lorsque tu découvres une vidéo, une campagne publicitaire ou un nouveau format, tu te demandes pourquoi il fonctionne, comment il a été pensé et comment tu pourrais faire encore mieux ? Tu aimes imaginer des concepts, écrire, filmer, créer et transformer une idée en contenu qui capte l'attention ? On devrait se rencontrer. DEEPLENS, C'EST QUOI ? Deeplens Agency est une agence créative indépendante spécialisée en Brand Content & Marketing Digital, avec une approche social-first. Nous imaginons, réalisons et amplifions des campagnes créatives pour les marques, entreprises et dirigeants : campagnes publicitaires, activations, podcasts, interviews, documentaires et contenus pour les réseaux sociaux. Notre ambition : créer des campagnes qui marquent les esprits, en associant créativité, production audiovisuelle et nouvelles technologies. Dans le cadre de notre développement, nous recherchons un profil créatif, curieux et passionné par la culture internet, souhaitant développer ses compétences en création de contenus, stratégie éditoriale et social media. 🚀 TES MISSIONS Social Media & Community Management — 40 % •⁠ ⁠Participer au développement de la présence digitale de nos clients et de Deeplens sur Instagram, TikTok, LinkedIn, Facebook et YouTube. •⁠ ⁠Contribuer à l'élaboration des stratégies et calendriers éditoriaux. •⁠ ⁠Rédiger des publications, captions, accroches et scripts adaptés à chaque marque et plateforme. •⁠ ⁠Participer à la programmation, à la publication et à l'optimisation des contenus. •⁠ ⁠Animer les communautés et identifier les opportunités d'interaction. •⁠ ⁠Participer au développement du personal branding de dirigeants et d'entrepreneurs. •⁠ ⁠Proposer de nouvelles idées pour développer la visibilité, l'engagement et les audiences. Création de contenus & concepts créatifs — 40 % •⁠ ⁠Imaginer de nouveaux concepts et formats adaptés aux codes des réseaux sociaux. •⁠ ⁠Participer à la création de Reels, TikTok, Shorts, carrousels, stories et autres contenus social-first. •⁠ ⁠Écrire des scripts, travailler les accroches et développer des angles éditoriaux originaux. •⁠ ⁠Filmer et monter des contenus courts, notamment au smartphone. •⁠ ⁠Participer ponctuellement aux contenus face caméra, interviews, micro-trottoirs et formats incarnés. •⁠ ⁠Collaborer avec notre équipe audiovisuelle sur les tournages, podcasts et campagnes créatives. •⁠ ⁠Capturer les coulisses de l'agence et de nos productions. •⁠ ⁠Participer au développement des propres formats éditoriaux et médias de Deeplens. Veille, innovation & analyse des performances — 20 % •⁠ ⁠Assurer une veille quotidienne sur les tendances, les créateurs, les nouveaux formats et les campagnes de marques. •⁠ ⁠Identifier les mécaniques créatives qui génèrent de l'attention, de l'engagement et de la croissance. •⁠ ⁠Réaliser des benchmarks et proposer des opportunités créatives pour nos clients. •⁠ ⁠Participer à l'analyse des performances et à la préparation des reportings. •⁠ ⁠Expérimenter de nouveaux formats, outils et approches pour améliorer continuellement nos contenus. •⁠ ⁠Explorer les possibilités offertes par l'intelligence artificielle dans la création de contenus et le marketing digital. 🎯 TON PROFIL •⁠ ⁠Tu suis une formation en communication, marketing digital, création de contenus, médias ou dans un domaine équivalent, idéalement en fin d'études. •⁠ ⁠Tu as une excellente culture des réseaux sociaux, des médias et de la culture internet. •⁠ ⁠Tu comprends les différences entre les codes de TikTok, Instagram, LinkedIn et YouTube. •⁠ ⁠Tu possèdes d'excellentes qualités rédactionnelles et une orthographe irréprochable. •⁠ ⁠Tu as une véritable sensibilité créative, visuelle et éditoriale. •⁠ ⁠Tu es capable de transformer une idée en contenu concret. •⁠ ⁠Tu maîtrises Canva et un outil de montage vidéo comme CapCut, Premiere Pro ou DaVinci Resolve. •⁠ ⁠Tu es organisé, rigoureux et attentif aux détails. •⁠ ⁠Tu aimes prendre des initiatives, proposer des idées et expérimenter. •⁠ ⁠Tu t'intéresses aux marques, à la publicité, aux médias et aux nouvelles technologies. Les petits plus : •⁠ ⁠Tu crées déjà tes propres contenus sur les réseaux sociaux. •⁠ ⁠Tu es à l'aise à l'oral et devant une caméra. •⁠ ⁠Tu as une bonne maîtrise du montage vidéo. •⁠ ⁠Tu t'intéresses à l'influence, au personal branding et aux mécaniques de viralité. •⁠ ⁠Tu ",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Marketing",
+      "match_score": 88,
+      "match_summary": "候选人具备优秀的内容创作与社媒运营经验（曾制作18个视频获取300-1000次播放、PYED与OSS市场营销实习），完美契合Deeplens Agency的Social Media与内容创作需求，且精通Canva与视频剪辑工具。",
+      "strengths": [
+        "拥有扎实的视频创作与内容营销经验（制作18个推介视频，单条播放量达300-1000次）",
+        "具备出色的社媒运营、受众细分、文案撰写及数据追踪能力",
+        "精通Canva、视频剪辑及AI辅助内容创作工具，高度契合Agency需求"
+      ],
+      "matched_keywords": [
+        "Social Media",
+        "Création de contenus",
+        "Stratégie éditoriale",
+        "Canva",
+        "Montage vidéo",
+        "Veille",
+        "Reporting"
+      ],
+      "missing_keywords": [
+        "TikTok",
+        "CapCut",
+        "Community Management"
+      ],
+      "tailored_headline": "Stage Social Media Manager & Création de Contenus (6 mois) | EDHEC PGE · Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en marketing digital & création de contenus",
+          "bullets": [
+            "Réalisation de 18 présentations vidéo et pitch decks (générant 300 à 1 000 vues chacun) pour valoriser des opportunités de projets auprès d'audiences professionnelles et sur les réseaux.",
+            "Participation active au salon EnerGaïa pour identifier les tendances du marché, engager des prospects clés et coordonner la communication digitale et commerciale."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing & social media",
+          "bullets": [
+            "Conception de contenus ciblés, de supports visuels et de copywriting adaptés à 5 segments d'audience pour dynamiser la présence digitale de la plateforme.",
+            "Suivi des performances et des conversions via tableau de bord, générant 74 visites qualifiées et 11 demandes de consultation approfondie."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & création de contenus",
+          "bullets": [
+            "Gestion des comptes institutionnels et création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et l'engagement de l'audience.",
+            "Mise en place d'outils de suivi structurés sur Excel pour optimiser la conversion des leads générés par les campagnes d'acquisition."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale",
+          "bullets": []
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
+    },
+    {
+      "id": "2534711122",
+      "title": "Stage Chargé(e) de Communication Digitale & Formation F/H.",
+      "company": "ALTAREA",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-charg%C3%A9-e-de-communication-digitale-formation-f-h-at-altarea-4506159248",
+      "posted_at": "2026-12-24T09:05:49",
+      "employment_type": "INTERN",
+      "description": "Altarea est le leader Français de la transformation urbaine bas carbone, avec l’offre immobilière la plus complète au service de la ville et de ses acteurs. Face aux défis sociaux, environnementaux et économiques, nous partons des vrais besoins pour apporter des solutions innovantes, aux impacts positifs tangible. www.altarea.com Description du poste Au sein de la Direction Capital Humain et rattaché(e) à la Directrice Formation, vous contribuez au développement de notre Académie Digitale et à la valorisation de notre marque employeur. Vous êtes créatif(ve), à l'aise avec les outils digitaux et aimez concevoir des contenus engageants ? Rejoignez-nous pour participer à des projets mêlant communication, digital et formation ! Vos missions 1. Animation de notre Académie Digitale Concevoir et actualiser des contenus pédagogiques digitaux (modules e-learning, supports, parcours de formation). Animer l'Académie Digitale à travers des actions de communication, la promotion des nouveautés et l'animation des communautés. Analyser les indicateurs d'engagement et les retours utilisateurs pour proposer des améliorations. Assurer une veille sur les innovations pédagogiques et les outils digitaux. 2. Communication digitale & création de contenus Concevoir des supports de communication attractifs pour valoriser les projets de la Direction Capital Humain (intranet, LinkedIn, réseaux sociaux, emailing, vidéos). Participer au rayonnement de notre marque employeur en garantissant la cohérence graphique et éditoriale des communications. 3. Déploiement et reporting formation Contribuer à l'organisation et au suivi administratif des formations (planification, inscriptions, conventions). Participer à la réalisation des bilans, reportings internes et réglementaires. Ces missions pourront évoluer en fonction des projets et de vos appétences. Qualifications Vous préparez un Master en communication, marketing digital, ressources humaines ou ingénierie pédagogique et recherchez un stage de 6 mois. Vous avez une forte appétence pour la communication, la création de contenus et les outils digitaux (Canva, Microsoft Office, montage vidéo, Microsoft 365 Copilot…). Vous êtes créatif(ve), organisé(e), force de proposition et disposez de bonnes qualités rédactionnelles. Vous portez un intérêt aux ressources humaines et au développement des compétences. Une appétence pour la conception de parcours pédagogiques et les nouvelles méthodes d'apprentissage serait un véritable plus. Date de début : janvier 2027 pour 6 mois Informations supplémentaires Pourquoi nos alternants stagiaires nous recommandent ? ✓ Des missions responsabilisantes ✓ Des projets qui façonnent la ville de demain ✓ Des équipes engagées et expertes ✓ La découverte d'une grande diversité de métiers ✓ Un tremplin pour démarrer sa carrière ✓ Des opportunités d'évolution au sein du Groupe",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Marketing & Communication Digitale",
+      "match_score": 88,
+      "match_summary": "该岗位为数字传播与培训实习生，候选人在市场营销、内容创作（视频制作、推介材料）、数字化工具及项目管理方面有扎实的实习经历，非常契合该岗位的核心需求。",
+      "strengths": [
+        "拥有丰富的视频制作、多媒体内容创作与数字渠道传播经验（曾在CGN制作18个视频材料，每条获300-1000次浏览）",
+        "具备优秀的数据看板分析能力、跨部门项目协调及出色的组织沟通能力",
+        "EDHEC商科背景，精通数字化工具及内容分发管理"
+      ],
+      "matched_keywords": [
+        "Communication digitale",
+        "Création de contenus",
+        "Outils digitaux",
+        "Supports pédagogiques",
+        "Animation",
+        "Réseaux sociaux",
+        "Reporting"
+      ],
+      "missing_keywords": [
+        "E-learning",
+        "Ressources humaines",
+        "Académie Digitale"
+      ],
+      "tailored_headline": "Stage Communication Digitale & Marketing (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en communication digitale & développement commercial",
+          "bullets": [
+            "Conception de 18 supports vidéo de présentation (300 à 1 000 vues chacun) et valorisation de projets stratégiques pour des investisseurs internationaux.",
+            "Animation de campagnes de prospection B2B et coordination de réunions transverses avec des parties prenantes internationales.",
+            "Suivi des indicateurs d'engagement et contribution au reporting de projets de communication et de partenariat."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing & communication",
+          "bullets": [
+            "Création de supports de présentation attractifs, de contenus ciblés par profil d'audience et de visuels de communication.",
+            "Suivi des performances et des conversions via tableau de bord, générant 74 visites qualifiées et 11 demandes de consultation approfondie."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & communication",
+          "bullets": [
+            "Création de contenus éditoriaux ciblés et gestion de comptes institutionnels pour renforcer l'engagement et la notoriété de la marque.",
+            "Mise en place d'outils de suivi structurés sur Excel pour optimiser la gestion des interactions et le pipeline de communication."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Dashboard de Pilotage & KPIs (EDHEC & EY)",
+          "bullets": [
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers pour fluidifier le reporting et la prise de décision (Certifié 'Excellent').",
+            "Analyse quantitative et élaboration de modèles data-driven pour optimiser la présentation des offres et la rentabilité par segment."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "",
+          "bullets": []
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
+    },
+    {
       "id": "2533772772",
       "title": "STAGE STANDARDISTE/ASSISTANT ANTENNE H/F/NB",
       "company": "NRJ GROUP",
@@ -8354,6 +9583,168 @@
         }
       ],
       "fetched_at": "2026-12-24T08:02:17.040Z"
+    },
+    {
+      "id": "2535397104",
+      "title": "Stage Assistant Projet RSE",
+      "company": "Keen",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-projet-rse-at-keen-4505218569",
+      "posted_at": "2026-12-24T23:36:50",
+      "employment_type": "INTERN",
+      "description": "Barrière is hiring through Hosco in Paris. Idéalement situé entre l’avenue George V et les Champs-Elysées, Hotel Fouquet’s Paris, distingué Palace, est bien plus qu’une adresse prestigieuse : il est l’un des témoins privilégiés de l’histoire et de l’Art de vivre parisien. Adresse mythique où se rencontrent élégance intemporelle, excellence du service et esprit parisien, l’hôtel propose 101 Chambres et Suites, des restaurants, bars et un rooftop d’exception, des Salons historiques ainsi qu’un Spa de 750 m², ouvert sur l’une des plus grandes piscines d’hôtel de Paris.Artisans de la Haute Hospitalité, nous avons à cœur de créer des expériences uniques, de susciter des émotions et de faire naître des souvenirs mémorables, aussi bien pour nos clients que pour nos collaborateurs.Rejoindre Hôtel Fouquet’s Paris, c’est intégrer une Maison iconique, aujourd’hui reconnue parmi les Palaces parisiens, portée par des femmes et des hommes passionnés, où chacun contribue, par son savoir-faire, son attention et sa personnalité, à faire vivre une expérience d’excellence.Rejoignez-nous et inscrivez votre parcours au cœur d’une institution parisienne de légende. L'Hôtel Barrière Le Fouquet’s Paris cherche son/sa Stagiaire Assistant(e) Projet RSE (F/H) Plongé(e) au cœur de l'excellence hôtelière et sous la responsabilité directe du Directeur des Opérations, vous avez le rôle de coordinateur du déploiement et de l'animation de notre ambitieuse stratégie de Responsabilité Sociale des Entreprises (Planète Barrière). Au sein de ce Palace parisien de légende, votre mission consistera à incarner au quotidien nos valeurs fortes d'exigence, de bienveillance et d'engagement durable, tout en démontrant que l’hospitalité de haut de gamme et l'impact sociétal positif vont de pair.Véritable moteur du changement, vous agirez en synergie constante avec l'ensemble des départements de l'hôtel (Hébergement, Restauration, Services Techniques, Ressources Humaines) ainsi qu'avec la Direction ESG/RSE du Groupe. Ce rôle hautement transversal vous offrira une opportunité unique d'insuffler une dynamique responsable terrain, de sensibiliser les équipes et de mener des projets à fort impact au sein d'une Maison iconique.Vos missions principales seront :Déployer la stratégie RSE du Groupe (Planète Barrière) au sein de l'établissement et assurer le lien régulier avec la Direction ESG/RSE GroupePiloter et animer les plans d'actions RSE annuels ainsi que les sujets liés à la gestion des déchetsGérer le processus de labellisation Green Globe (structuration du Drive, historisation des preuves, audits internes et accompagnement des équipes)Assurer le suivi et l'animation des autres certifications, chartes et labels de l'hôtel (ISO 20121, Destination Innovante et Durable, Charte d'accueil bienveillant, label Tourisme & Handicap)Organiser tout au long de l'année les événements et temps forts internes et externes (Semaine Européenne du Développement Durable, SEEPH, défi veggie, animations caritatives, sportives et solidaires)Concevoir des outils et supports de communication attractifs (présentations, affiches, vidéos, articles en ligne) afin de sensibiliser, former les collaborateurs et valoriser les initiatives localesAssurer le suivi des partenariats associatifs de l'établissementApporter un soutien ponctuel aux équipes opérationnelles lors des périodes de forte activité (chambres, room service VIP, accueil) Experience in the hospitality industry is preferred. Please see the full vacancy for the benefits offered by Barrière.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management / RSE & ESG",
+      "match_score": 85,
+      "match_summary": "该岗位为酒店集团 CSR/RSE 助理项目经理实习，候选人在跨部门协同、项目管理、活动组织及多方沟通上具备极强经验，完美匹配跨部门运营与活动策划需求；短板在于缺少直接的酒店行业运营经验。",
+      "strengths": [
+        "具备出色的跨部门协同与项目管理经验（曾统筹商业、技术、售后等团队合作）",
+        "拥有丰富的活动组织与传播物料设计能力（如视频制作、展会活动及宣讲材料设计）",
+        "EDHEC 商科背景及扎实的数据与报告整理能力（符合 Green Globe 与合规文档结构化管理需求）"
+      ],
+      "matched_keywords": [
+        "Gestion de Projet",
+        "Coordination",
+        "Communication",
+        "Partenariats",
+        "Événements",
+        "Support opérationnel"
+      ],
+      "missing_keywords": [
+        "Hotellerie",
+        "Green Globe",
+        "ISO 20121",
+        "Gestion des déchets"
+      ],
+      "tailored_headline": "Stage Assistant(e) Projet RSE / Gestion de Projet (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en gestion de projet & coordination",
+          "bullets": [
+            "Coordination de réunions transverses (commercial, marketing, technique) pour structurer des projets internationaux et assurer le suivi des partenariats et de la documentation de conformité.",
+            "Représentation d'entreprise lors du salon EnerGaïa, animation d'événements professionnels et prospection terrain débouchant sur des rendez-vous ciblés avec des acteurs majeurs.",
+            "Réalisation de supports de communication visuelle et de 18 présentations vidéo (300 à 1 000 vues) pour sensibiliser les parties prenantes et valoriser les initiatives locales."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en marketing & animation de projets",
+          "bullets": [
+            "Conception de supports de présentation, rédaction de contenus ciblés et animation de campagnes de sensibilisation et de communication auprès de différents publics.",
+            "Suivi des indicateurs d'engagement via un tableau de bord pour mesurer l'impact des actions menées et optimiser les flux de communication."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en suivi de projets & relations partenaires",
+          "bullets": [
+            "Création d'un outil structuré de suivi des relations et des processus opérationnels sur Excel, assurant une coordination rigoureuse sans perte d'information.",
+            "Gestion des comptes institutionnels et création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et l'engagement de l'audience."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation (NUS – Singapour)",
+          "bullets": [
+            "Analyse des dynamiques relationnelles et des moteurs décisionnels des parties prenantes afin de structurer des approches de collaboration et des accords à forte valeur ajoutée."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
+    },
+    {
+      "id": "2534376685",
+      "title": "Assistant(e) commercial(e) – stage",
+      "company": "Building Partners",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/assistant-e-commercial-e-%E2%80%93-stage-at-building-partners-4506118040",
+      "posted_at": "2026-12-24T00:08:33",
+      "employment_type": "INTERN",
+      "description": "Découvrez la transaction immobilière aux côtés de nos équipes commerciales. Depuis 1993 : la transaction résidentielle dans l'Ouest parisien, cinq agences de 200 à 300 m² Deux métiers : les Brokers font entrer les biens, les Sellers accompagnent les acquéreurs jusqu'à la signature Chaque mois : environ 100 nouveaux biens, 600 nouveaux acquéreurs et 35 ventes dans nos agences Vos Missions Gérer et suivre le fichier clients Présenter les appartements aux clients Mettre à jour les annonces et les vitrines Réaliser les plans des biens à vendre Assurer une veille de la concurrence Votre Profil Vif d'esprit et motivé À l'aise à l'oral, à l'écrit et au téléphone À l'aise avec l'outil informatique Attiré par l'immobilier Stage gratifié, selon la réglementation en vigueur.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Partnerships / BD / Commercial",
+      "match_score": 85,
+      "match_summary": "候选人在商业拓展、客户关系管理（CRM）以及 Excel 数据追踪方面拥有扎实的实习经验（如 OSS 和 CGN），非常契合该房地产销售助理岗位中的客户档案管理与商务跟进需求。但由于候选人背景更偏向新能源及企业咨询，对房地产垂直领域的直接经验较少。",
+      "strengths": [
+        "拥有卓越的客户关系管理（CRM）与 Excel 结构化跟进表搭建经验，能够完美胜任文件与客户档案管理",
+        "具备优秀的口头与电话沟通及商务谈判能力，曾在线下展会中零预约成功约见多位高管",
+        "EDHEC 商科背景与出色的多语言能力保证了高效的学习能力与职业素养"
+      ],
+      "matched_keywords": [
+        "suivre le fichier clients",
+        "à l'aise à l'oral",
+        "à l'aise à l'écrit",
+        "à l'aise au téléphone",
+        "outil informatique",
+        "veille de la concurrence"
+      ],
+      "missing_keywords": [
+        "immobilier",
+        "transaction résidentielle",
+        "plans des biens"
+      ],
+      "tailored_headline": "Stage Assistant(e) Commercial(e) & Développement (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & conseil",
+          "bullets": [
+            "Prospection B2B terrain au salon EnerGaïa sans rendez-vous préalable : segmentation rapide des leads et communication ciblée, débouchant sur des entretiens fructueux avec des responsables.",
+            "Constitution et analyse rigoureuse d'une base de données de 186 entreprises françaises pour évaluer la solvabilité et la viabilité opérationnelle.",
+            "Coordination de réunions transverses et suivi rigoureux des dossiers de partenariat (contrats, accords-cadres et NDA) garantissant le respect des échéances."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing",
+          "bullets": [
+            "Réalisation d'études de marché et d'analyses concurrentielles approfondies pour identifier les segments prioritaires et optimiser l'approche client.",
+            "Conception de supports de communication ciblés et suivi rigoureux des performances via tableau de bord, générant des visites qualifiées et des demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & suivi commercial",
+          "bullets": [
+            "Création d'un outil structuré de suivi des négociations clients sur Excel (profils, comptes rendus d'entretiens et dates de relance), assurant un suivi irréprochable et sans perte de leads.",
+            "Segmentation des prospects, gestion des comptes et création de contenus ciblés pour renforcer l'engagement et fluidifier le parcours client."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Analyse quantitative et qualitative du marché et construction d'un modèle data-driven pour optimiser la rentabilité par segment.",
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers afin de fluidifier le reporting et la prise de décision."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des biais cognitifs et des moteurs décisionnels dans les négociations commerciales afin de structurer des propositions à valeur partagée."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
     },
     {
       "id": "2523747065",
@@ -10218,6 +11609,241 @@
       "fetched_at": "2026-12-24T08:02:17.040Z"
     },
     {
+      "id": "2535064284",
+      "title": "Alternant(e) / Stagiaire Customer Care (F/H)",
+      "company": "mym",
+      "location": "Fresnes, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/alternant-e-stagiaire-customer-care-f-h-at-mym-4506189112",
+      "posted_at": "2026-12-24T14:38:09",
+      "employment_type": "INTERN",
+      "description": "Alternance 12 mois ou stage 6 mois | Paris 10ème | Prise de poste dès que possible Tu rejoins l’équipe Customer Care de mym, qui accompagne chaque jour les utilisateurs de la plateforme. Ta mission : seconder notre Lead Customer Care sur la relation utilisateurs, traiter les demandes les plus complexes et contribuer à améliorer l’expérience à partir de leurs retours. mym mym est la plateforme européenne leader de la Creator Economy avec plus de 23 millions d’utilisateurs et 200 000 créateurs certifiés. Nous évoluons dans un secteur régulé et exigeant, et nous en faisons un avantage : protection des mineurs, KYC renforcé, conformité au référentiel ARCOM, politique anti-exploitation. 💡 mym est ouverte à tous les types de créateurs, y compris ceux qui produisent des contenus pour adultes. Ce poste demande d’être à l’aise avec cet univers et d’y interagir avec professionnalisme, discrétion et sans jugement. Le poste 💼 Rattaché(e) à Thomas, notre Chief Customer Officer, tu travailles au quotidien aux côtés de Jennifer, notre Lead Customer Care. Tes missions : Traiter les demandes utilisateurs : gérer les tickets sur Zendesk, apporter des réponses claires et rapides, et prendre en charge la modération de niveau 3. Remonter les problèmes et les idées : identifier les bugs et dysfonctionnements signalés par les utilisateurs, les documenter et les transmettre aux équipes concernées. Faire vivre notre base de connaissances : rédiger et mettre à jour la FAQ, les articles d’aide et les kits d’onboarding. Améliorer l’expérience utilisateur : analyser les retours récurrents et proposer des pistes d’amélioration concrètes aux équipes Product et Growth. Partager les bonnes pratiques en interne : être pédagogue auprès des autres équipes et assurer une communication régulière sur les sujets utilisateurs. Ton profil 🏗 Tu prépares un diplôme de niveau Bac+3 à Bac+5 (école de commerce, communication, relation client ou équivalent), en alternance ou avec une convention de stage Ton orthographe est irréprochable et tu es parfaitement à l’aise à l’écrit Tu as de l’énergie à revendre et le sourire, aussi bien par téléphone qu’en visio Tu communiques bien et tu sais garder ton calme face à un utilisateur mécontent Tu es force de proposition et les challenges te stimulent Tu es organisé(e), rigoureux(se) et discret(e) sur les sujets sensibles (données personnelles, modération, conformité) Anglais professionnel requis ; un niveau d’allemand avancé est un plus Si tu te retrouves dans cette annonce, alors rejoins la Team mym ! Ce qu’on te propose Un contrat d’alternance ou un stage, basé dans nos bureaux en plein cœur du Xème à Paris Une vraie montée en compétences sur la relation client et la modération, dans un secteur exigeant 1 jour de télétravail par semaine 👩🏻 💻👨🏾 💻 Le Pass Wellpass Egym pour du sport en illimité Tickets Restaurant Swile et Mutuelle AXA 🍻 Des moments partagés entre collègues, en visio et en présentiel Process de recrutement Échange avec Omar, notre DRH (30 minutes) Entretien avec Jennifer, notre Lead Customer Care (45 minutes) Entretien avec Thomas, notre Chief Customer Officer (45 minutes)",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Customer Care / Project Management",
+      "match_score": 75,
+      "match_summary": "候选人的EDHEC商科背景、出色的组织沟通能力及客户跟进经验与该Customer Care岗位较为契合，但由于岗位涉及敏感内容审核及客服运营，部分客服专项经验相对较少。",
+      "strengths": [
+        "EDHEC商科背景，具备严谨的逻辑与优秀的书面/口头表达能力",
+        "过往实习中具备出色的客户沟通、多线程项目跟进及表格结构化管理经验",
+        "具备良好的英语与法语沟通能力，能够应对多文化办公环境"
+      ],
+      "matched_keywords": [
+        "relation utilisateurs",
+        "communication",
+        "organisation",
+        "gestion de projets",
+        "Anglais professionnel",
+        "stage 6 mois"
+      ],
+      "missing_keywords": [
+        "Zendesk",
+        "modération",
+        "Customer Care"
+      ],
+      "tailored_headline": "Stagiaire Customer Care & Gestion de Projet (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & relation client",
+          "bullets": [
+            "Gestion de la relation partenaire et prospection B2B sur le terrain, assurant un contact fluide, une communication claire et un suivi rigoureux des dossiers.",
+            "Coordination de réunions transverses et centralisation des retours clients pour structurer les propositions et garantir la résolution des demandes.",
+            "Suivi de dossiers internationaux complexes, rédaction de documents contractuels et maintien d'un niveau élevé de discrétion et de conformité."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing & relation utilisateurs",
+          "bullets": [
+            "Analyse des retours et des besoins des utilisateurs pour concevoir des supports de communication ciblés et améliorer l'expérience globale.",
+            "Suivi des indicateurs d'engagement via tableau de bord, générant des interactions qualitatives et des demandes de consultation approfondie."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en suivi commercial & relation client",
+          "bullets": [
+            "Création d'un outil structuré de suivi des interactions sur Excel pour consigner les profils, les comptes rendus et les relances, garantissant un suivi irréprochable et sans perte de leads.",
+            "Segmentation des utilisateurs et gestion des comptes institutionnels avec un sens aigu de l'organisation, de la rigueur et de la confidentialité."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Dashboard d'Analyse & Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les données clés pour optimiser le reporting, le suivi et la prise de décision opérationnelle.",
+            "Analyse quantitative et qualitative rigoureuse des besoins et des segments clients afin de proposer des améliorations concrètes."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": []
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
+    },
+    {
+      "id": "2535530163",
+      "title": "Service Civique : Faire découvrir la culture à tous avec la Micro-Folie, le musée numérique du 15e arrondissement",
+      "company": "TrouveTaMission.gouv.fr",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/service-civique-faire-d%C3%A9couvrir-la-culture-%C3%A0-tous-avec-la-micro-folie-le-mus%C3%A9e-num%C3%A9rique-du-15e-arrondissement-at-trouvetamission-gouv-fr-4506187203",
+      "posted_at": "2026-12-24T14:09:41",
+      "employment_type": "INTERN",
+      "description": "Mission de service civique proposée par Institut de Formation, d'Animation et de Conseil (IFAC). EN QUELQUES MOTS Vous avez envie de rendre la culture accessible à tous ? Aidez à faire vivre la Micro-Folie du 15e : accueillez les habitants, faites-leur découvrir les œuvres de grands musées grâce au Musée numérique et participez à des ateliers ludiques, au plus près des publics éloignés de la culture. VOTRE MISSION DE SERVICE CIVIQUE Objectifs Renforcer l'accès de tous à la culture et la cohésion sociale dans le 15e, notamment dans les quartiers prioritaires et populaires. Le volontaire apporte une présence complémentaire pour aller vers les habitants, faire connaître la Micro-Folie, favoriser les échanges et créer du lien. Actions Nous recherchons un volontaire débutant le 11/01/27 et un autre volontaire qui débutera le 20/03/27 En complément de l’équipe de la Micro-Folie, vous accueillerez et informerez les habitants de tous âges et les accompagnerez dans la découverte ludique des œuvres du Musée numérique. Vous participerez à la préparation, la promotion et à l’animation d’ateliers destinés à tous. Vous valoriserez les artistes et les initiatives locales et recueillerez les envies et les retours des participants. Pour cela, Vous irez à la rencontre des habitants, encouragerez la venue des publics les plus éloignés de la culture, utiliserez les supports disponibles. Avec l'équipe, vous contribuerez aux liens avec les associations, les écoles, les centres sociaux et les clubs seniors. Une formation de La Villette au Musée numérique (à distance et/ou en présentiel) et repères sur la médiation et l'accueil des publics, vous sera proposée. Capacité d’initiative Proposer des ateliers, thèmes ou animations selon ses centres d'intérêt et les envies des habitants, puis aider à les mettre en place VOTRE ENVIRONNEMENT Tutorat et accompagnement Tuteur référent, accueil et présentation des partenaires, points réguliers, préparation aux ateliers et appui au projet d'avenir. Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management / Marketing & Mediation",
+      "match_score": 75,
+      "match_summary": "候选人具备优秀的项目统筹、社区/客户拓展及多文化沟通能力，在展会外展及文教营销中有丰富的活动推广与公众触达经验，高度契合文化普及与项目运营需求。",
+      "strengths": [
+        "具备出色的线下拓展与公众沟通能力（EnerGaïa 展会实地 B2B 破冰与约见经验）",
+        "拥有丰富的营销推广、活动准备及受众细分触达经验（青年就业发展平台及留学机构实习）"
+      ],
+      "matched_keywords": [
+        "animation",
+        "partenaires",
+        "communication",
+        "publics",
+        "projet"
+      ],
+      "missing_keywords": [
+        "médiation culturelle",
+        "musée numérique"
+      ],
+      "tailored_headline": "Stagiaire en Gestion de Projet, Marketing & Médiation culturelle (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement de projets & communication",
+          "bullets": [
+            "Prospection de terrain et sensibilisation de nouveaux publics lors du salon EnerGaïa, en allant directement à la rencontre des parties prenantes et en assurant une communication ciblée.",
+            "Coordination de projets transverses et préparation de supports de présentation visuels (18 présentations vidéo) pour valoriser des initiatives auprès de larges audiences.",
+            "Suivi des relations avec les partenaires et animation de réunions de coordination pour fluidifier la communication et la collaboration."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en marketing & animation de projets",
+          "bullets": [
+            "Réalisation d'études de public cible, identification de 5 segments prioritaires et conception de supports de communication adaptés à chaque communauté.",
+            "Participation à la préparation, la promotion et au suivi de projets, générant 74 visites qualifiées et 11 demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & relation publique",
+          "bullets": [
+            "Création d'outils de suivi des interactions et gestion des comptes institutionnels pour renforcer l'engagement et l'accueil des publics.",
+            "Segmentation des publics et diffusion de contenus ciblés pour encourager la participation et valoriser les services auprès de la communauté."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale",
+          "bullets": [
+            "Étude des dynamiques relationnelles et des moteurs décisionnels des parties prenantes pour structurer des approches de communication favorisant l'écoute et l'échange."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
+    },
+    {
+      "id": "2534711200",
+      "title": "Offre de stage - Stagiaire en affaires publiques pour le 1er semestre 2027",
+      "company": "UTPF - Union des Transports Publics et Ferroviaires",
+      "location": "Fresnes, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/offre-de-stage-stagiaire-en-affaires-publiques-pour-le-1er-semestre-2027-at-utpf-union-des-transports-publics-et-ferroviaires-4506175015",
+      "posted_at": "2026-12-24T11:04:43",
+      "employment_type": "INTERN",
+      "description": "Vous terminez un master en sciences politiques, en droit, en affaires publiques ou en affaires européennes et les enjeux de mobilité vous intéressent ? Rejoignez le département Affaires publiques de l'UTPF pour un stage de fin d'études de 6 mois maximum. L'UTPF représente les entreprises de transport public urbain (bus, tramway, métro) et les opérateurs et gestionnaire d’infrastructures ferroviaires en France. Financement des infrastructures, transition énergétique, sûreté, droits des passagers… : nos dossiers sont au coeur de discussions politiques, à Paris comme à Bruxelles. Vos missions Placé(e) sous l'autorité du Directeur général adjoint en charge du pôle Influence et Communication, vous travaillerez en appui de nos deux chargés de mission, l'un dédié aux affaires publiques nationales, l'autre aux affaires publiques européennes : ▪ veille et analyse des textes législatifs et réglementaires, français et européens ▪ contribution à la rédaction de notes de position, d'argumentaires et de propositions d'amendements ▪ préparation des rendez-vous institutionnels (fiches interlocuteurs, éléments de langage) ▪ suivi des débats parlementaires et des consultations publiques Votre profil ▪ Master 2 en sciences politiques, droit, en affaires publiques ou affaires européennes ▪ Une appétence pour les transports et les mobilités ▪ Qualités rédactionnelles, esprit de synthèse et rigueur ▪ Intérêt pour le fonctionnement des institutions françaises et européennes ▪ Bonne compréhension de l’anglais, à l’oral comme à l’écrit Infos pratiques ▪ Stage de fin d'études, 6 mois maximum, à partir de janvier/février 2027 ▪ Lieu : 17bis rue d’Anjou à Paris (8ème arrondissement) CV et lettre de motivation à envoyer au plus vite à ap@utpf-mobilites.fr",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Affaires Publiques / Institutional Relations",
+      "match_score": 75,
+      "match_summary": "该岗位为公共事务实习，候选人在CGN与OSS经历中具备出色的机构账号管理、利益相关方沟通及报告撰写能力，且法语达到B2工作水平。短板在于硕士专业为商科管理而非纯公法/政治学。",
+      "strengths": [
+        "具备机构账户管理、跨部门协调及利益相关方沟通的实战经验",
+        "出色的政策/法规信息筛选、分析能力（如186家企业重整案与合规审核）",
+        "优秀的法语书面与口头沟通能力（B2级，适应巴黎机构环境）"
+      ],
+      "matched_keywords": [
+        "veille et analyse",
+        "rédaction",
+        "rendez-vous institutionnels",
+        "suivi",
+        "Français"
+      ],
+      "missing_keywords": [
+        "sciences politiques",
+        "droit",
+        "affaires publiques",
+        "amendements"
+      ],
+      "tailored_headline": "Stagiaire en Affaires Publiques / Business Development & Gestion de Projet (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial, veille & analyse institutionnelle",
+          "bullets": [
+            "Réalisation de veilles stratégiques et analyses financières/réglementaires approfondies d'une base de 186 entreprises françaises pour évaluer la viabilité et la conformité des dossiers.",
+            "Coordination de réunions et de revues contractuelles transverses (NDA, accords-cadres) avec des partenaires institutionnels et industriels clés.",
+            "Participation active à des salons et prospections ciblées (EnerGaïa) pour préparer les rendez-vous institutionnels et structurer les argumentaires de communication."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en communication, analyse de marché & affaires publiques",
+          "bullets": [
+            "Réalisation d'études de marché ciblées et d'analyses concurrentielles pour cartographier les profils institutionnels et identifier les segments prioritaires.",
+            "Conception de supports de présentation, de notes de synthèse et de contenus institutionnels adaptés aux différents publics cibles."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en gestion des comptes institutionnels & suivi des relations",
+          "bullets": [
+            "Création d'un outil structuré de suivi des comptes et des relations institutionnelles sur Excel pour assurer un suivi rigoureux des dossiers et des échéances de contact.",
+            "Gestion des comptes institutionnels, rédaction de contenus ciblés et coordination des entretiens pour renforcer l'engagement et la clarté des messages de la marque."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel, Négociation & Analyse des Décisions (NUS)",
+          "bullets": [
+            "Analyse des moteurs décisionnels, des parties prenantes et des dynamiques de négociation pour structurer des argumentaires rigoureux et des notes de synthèse fondées sur des critères objectifs."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
+    },
+    {
       "id": "2526669089",
       "title": "Stage Janvier 2027 – Assistant de Production (F/H)",
       "company": "Atelier b Production",
@@ -11090,6 +12716,85 @@
         }
       ],
       "fetched_at": "2026-12-23T08:01:47.821Z"
+    },
+    {
+      "id": "2535394137",
+      "title": "Service Civique : Faciliter l’accès aux droits par la facilitation numérique.",
+      "company": "TrouveTaMission.gouv.fr",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/service-civique-faciliter-l%E2%80%99acc%C3%A8s-aux-droits-par-la-facilitation-num%C3%A9rique-at-trouvetamission-gouv-fr-4506179680",
+      "posted_at": "2026-12-24T14:09:01",
+      "employment_type": "INTERN",
+      "description": "Mission de service civique proposée par Caf de Paris. EN QUELQUES MOTS La Caf de Paris recherche 1 volontaire au sein du centre social de Chevaleret dans le 13ème. VOTRE MISSION DE SERVICE CIVIQUE Objectifs L'objectif de la mission proposée est de favoriser l'accès aux droits ainsi qu'une meilleure autonomie de nos allocataires. Actions Aider les allocataires à l’utilisation du site internet de la Caf (Caf.fr) et des télé-procédures pour réaliser leurs démarches et lutter contre la fracture numérique de certaines populations allocataires très éloignées des usages numériques (personnes âgées, personnes n'utilisant pas les nouvelles technologies, personnes maîtrisant peu la langue française …) Réaliser des actions de promotion de l’application mobile auprès des allocataires en organisant des démonstrations dans les espaces numériques dédiés et/ou en proposant une aide personnalisée aux allocataires. Participer à l’animation du Point Infos Vacances. Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management",
+      "match_score": 68,
+      "match_summary": "该岗位为 Caf de Paris 的志愿服务（Service Civique），主要涉及数字赋能与用户接待。候选人具备优秀的项目管理与客户沟通经验，但定位为商科硕士间隔年常规实习，薪资及性质存在一定差异。",
+      "strengths": [
+        "具备丰富的项目协调与客户沟通经验，擅长面向公众及特定群体的引导与咨询支持",
+        "具备良好的组织与活动协助能力，能适应多元化人群的接待与答疑工作"
+      ],
+      "matched_keywords": [
+        "Paris",
+        "accompagnement",
+        "public",
+        "communication",
+        "projet"
+      ],
+      "missing_keywords": [
+        "Service civique",
+        "Caf",
+        "fracture numérique"
+      ],
+      "tailored_headline": "Stagiaire Gestion de Projet / Business Development & Support (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & conseil",
+          "bullets": [
+            "Coordination de réunions transverses et animation d'échanges auprès de différents partenaires et interlocuteurs institutionnels.",
+            "Gestion de la communication client, écoute des besoins et présentation de solutions adaptées lors de rendez-vous ciblés.",
+            "Suivi rigoureux des dossiers et mise en place de processus de suivi structurés pour garantir la fluidité des projets."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing",
+          "bullets": [
+            "Accueil, orientation et conseil auprès d'un public cible varié en proposant un accompagnement personnalisé.",
+            "Conception de supports d'information clairs et adaptés pour faciliter l'accès aux services et aux ressources de la plateforme."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & suivi commercial",
+          "bullets": [
+            "Création d'outils de suivi structurés et gestion rigoureuse des demandes pour assurer un accompagnement sans rupture.",
+            "Animation des comptes et création de contenus informatifs pour renforcer l'engagement et la proximité avec le public."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Analyse quantitative et qualitative et conception d'un tableau de bord de pilotage pour optimiser le suivi des activités."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des dynamiques d'interaction et des besoins des parties prenantes pour structurer des approches d'accompagnement adaptées."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-25T08:03:24.589Z"
     }
   ]
 }
