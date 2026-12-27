@@ -1,230 +1,72 @@
 {
-  "updated_at": "2026-12-26T07:51:33.908Z",
+  "updated_at": "2026-12-27T07:50:23.803Z",
   "source": "apify-linkedin-paris-24h",
   "is_demo": false,
   "min_match_score": 65,
-  "total_fetched": 25,
-  "total_after_rules": 25,
-  "total_matched": 10,
+  "total_fetched": 10,
+  "total_after_rules": 9,
+  "total_matched": 8,
   "jobs": [
     {
-      "id": "2536661446",
-      "title": "Stagiaire Commerce International",
-      "company": "Keen",
+      "id": "2538100713",
+      "title": "STAGE - Assistant Chef de Marque Prestige (HF)",
+      "company": "Hennessy",
       "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stagiaire-commerce-international-at-keen-4505252973",
-      "posted_at": "2026-12-25T18:26:55",
+      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-chef-de-marque-prestige-hf-at-hennessy-4495302105",
+      "posted_at": "2026-12-18T17:07:17",
       "employment_type": "INTERN",
-      "description": "Barrière is hiring through Hosco in Paris. Barrière recherche un Talent : une ou un Stagiaire Commerce InternationalVous intégrerez l’équipe Ventes Internationales, au sein du siège du Groupe, situé en plein cœur de Paris.Vous avez envie d'intégrer une équipe fun et dynamique et vous aimez les challenges : c'est vous que nous recherchons.Vous serez rattaché(e) à la Directrice des Ventes Internationales et en lien avec l'ensemble de son équipe. VOS PRINCIPALES MISSIONS SERONT…Faciliter la circulation des informations commerciales ;Produire des rapports commerciaux, analyser les chiffres / résultats de la semaine ;Assister les commerciaux sur des missions ponctuelles : préparatifs de missions sur leurs marchés respectifs, FAM Trips, présentations, mailings, événements ;Gestion et alimentation de la database B2B ;Conception du plan stratégique Sales en support de la Direction Sales ;Assurer la bonne tenue des stocks de goodies et divers en fonction des besoins du service ;Support au suivi des dépenses du budget Sales / Suivi des facturations ;Participation aux modifications des supports Sales ;Tâche administrative en support de la Direction Sales. Experience in the hospitality industry is preferred. Please see the full vacancy for the benefits offered by Barrière.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Partnerships / BD & Sales Support",
-      "match_score": 92,
-      "match_summary": "该岗位属于国际销售与商务支持方向，候选人在中广核欧洲能源（CGN）的B2B商务拓展、客户数据库管理以及跨部门协调方面的经历高度契合；EDHEC背景和Excel/VBA数据分析能力为核心加分项。",
-      "strengths": [
-        "具备扎实的B2B商务拓展与客户数据库管理实战经验（CGN与Oss经历）",
-        "精通Excel数据分析与销售数据看板搭建，高度契合销售报告与结果分析需求",
-        "EDHEC商科背景，流利的法语工作能力（B2B跨国沟通与材料支持）"
-      ],
-      "matched_keywords": [
-        "Ventes Internationales",
-        "Database B2B",
-        "Rapports commerciaux",
-        "Support",
-        "Paris"
-      ],
-      "missing_keywords": [
-        "hospitality industry",
-        "FAM Trips"
-      ],
-      "tailored_headline": "Stage Assistant Ventes Internationales & Business Development (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & support ventes",
-          "bullets": [
-            "Prospection B2B terrain et gestion des relations partenaires au salon EnerGaïa (SPIE, EDF) ; structuration de bases de données et suivi des dossiers commerciaux internationaux.",
-            "Coordination de réunions transverses avec des fournisseurs pour évaluer les grilles tarifaires, les conditions commerciales et l'alignement des offres aux besoins clients.",
-            "Production de présentations et supports commerciaux pour fluidifier la communication et appuyer la stratégie de développement."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire marketing & analyse de données commerciales",
-          "bullets": [
-            "Conception de supports de présentation et de contenus ciblés par segment pour dynamiser l'acquisition et la conversion de prospects.",
-            "Suivi des performances et des indicateurs d'engagement via tableau de bord pour optimiser les actions de promotion."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en gestion de la relation client & support commercial",
-          "bullets": [
-            "Création d'un outil structuré de suivi des négociations et de la base de données clients sur Excel pour optimiser la circulation des informations commerciales et le suivi des leads.",
-            "Segmentation des prospects et gestion des comptes institutionnels pour renforcer l'efficacité des actions de relance et de vente."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": [
-            "Analyse quantitative et qualitative de l'élasticité prix et construction d'un modèle de pricing B2B data-driven pour optimiser la rentabilité (Projet certifié \"Excellent\").",
-            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers afin de fluidifier le reporting et la prise de décision."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": []
-        }
-      ],
-      "fetched_at": "2026-12-26T07:51:33.908Z"
-    },
-    {
-      "id": "2536624641",
-      "title": "Consultant en stratégie H/F - Stage de fin d’études",
-      "company": "Tenzing Conseil",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/consultant-en-strat%C3%A9gie-h-f-stage-de-fin-d%E2%80%99%C3%A9tudes-at-tenzing-conseil-4493637328",
-      "posted_at": "2026-12-25T18:21:05",
-      "employment_type": "INTERN",
-      "description": "Vos missions au quotidien Tenzing accompagne les clients de tous secteurs : banque, assurance, public, parapublic, immobilier et distribution notamment grâce à nos différents savoir-faire permettant d’accompagner de façon pragmatique les transformations clients face aux évolutions présentes et futures. Notre approche prend en compte les enjeux de nos clients et du marché, les attentes internes et celles des parties prenantes, ainsi que les enjeux d’impact et les sujets sociétaux. Dès votre arrivée, vous êtes accompagné par votre référent en charge de votre intégration, formation et acculturation chez Tenzing et vous participerez à des missions de conseil variées dites en stratégie opérationnelle et des missions de conseil interne liées au projet d’entreprise. Vous intervenez en binôme ou trinôme, majoritairement auprès des membres de comités de directions (Direction de l’organisation, Marketing, de l’Innovation, de Distribution, des Opérations, des Achats, de l’Immobilier, des Ressources Humaines, des SI, etc.) et partenaires. Depuis la phase de cadrage stratégique jusqu’à sa mise en œuvre opérationnelle, vous êtes formé pour accompagner nos clients et partenaires sur des problématiques de : Transformation et revue des organisations Refonte des parcours clients et collaborateurs Définition de la stratégie digitale, marketing et de distribution omnicanale Revue de la performance et d’optimisation des processus dans une logique de « bout en bout » Accompagnement des nouvelles pratiques managériales (postures, contexte, écosystème de collaborateurs, modes de travail…) Pilotage de grands projets Accompagnement sur des problématiques d’innovation sociétale Vous formaliserez des livrables dans le cadre de réponses aux appels d’offres notamment Vous prenez part à la vie du cabinet en contribuant aux réflexions menées au sein du cabinet en termes de positionnement, d’offres, de modes d’intervention chez nos clients… Ce que l’on cherche Rejoignez Tenzing, le premier cabinet de conseil qui s’affranchit des biais ! Notre raison d’être à finalité sociale se concrétise avec un recrutement valorisant tous les profils académiques. Nous recherchons des collaborateurs désireux de découvrir le métier de consultant tout en cherchant à prendre part à un projet global, repensant la responsabilité de l’entreprise et la place du travail. Pour postuler : Être curieux, aimer prendre des initiatives, et souhaiter mettre ses convictions, idées, ainsi que sa créativité et son énergie au service d’entreprises leaders de leur secteur Avoir envie de se former en permanence à de nouvelles approches et spécialités grâce à un management participatif, humain, bienveillant et basé sur la confiance Aimer travailler avec des chercheurs, designers et personnes présentant des parcours professionnels divers Rejoindre une entreprise qui n’est pas une somme des individualités mais un collectif Durée : 6 mois. Peu importe votre filière et votre niveau d’étude, ce stage de fin d’études vous permettra de découvrir le conseil et peut-être à l’issue de l’exercer. Stage avec possibilité de pré-embauche à la clé ! A compétences égales, tous nos postes sont ouverts aux personnes en situation de handicap. Notre environnement de travail se veut inclusif.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Strategy / Consulting",
-      "match_score": 92,
-      "match_summary": "该岗位为战略咨询实习（Tenzing Conseil）。候选人拥有 EDHEC 商科背景、扎实的商业拓展、项目管理及咨询相关实习经验，且具备优秀的分析与跨部门协调能力，与战略及运营咨询岗位高度契合。",
-      "strengths": [
-        "顶尖商科院校 (EDHEC) 背景，具备扎实的商业、财务与项目管理知识体系",
-        "丰富的 B2B 拓展与咨询项目实战经验，曾直接参与企业重组分析与多方商务谈判",
-        "出色的结构化分析与数据呈现能力，精通 Excel 数据建模与汇报材料制作"
-      ],
-      "matched_keywords": [
-        "stratégie",
-        "transformation",
-        "pilotage de grands projets",
-        "organisation",
-        "appels d'offres",
-        "analyse"
-      ],
-      "missing_keywords": [
-        "secteur public",
-        "banque et assurance",
-        "refonte des parcours"
-      ],
-      "tailored_headline": "Stagiaire en Conseil en Stratégie & Management (6 mois) | EDHEC PGE | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & conseil",
-          "bullets": [
-            "Pilotage d'actions de prospection terrain et de cadrage stratégique auprès de grands EPC au salon EnerGaïa, identifiant et qualifiant de nouveaux partenaires pour structurer des offres sur mesure.",
-            "Conduite d'analyses financières et opérationnelles sur un portefeuille de 186 entreprises en redressement judiciaire pour évaluer leur viabilité, et production de supports de présentation stratégiques.",
-            "Coordination de revues transverses (technique, marketing, commerciale) avec 3 fournisseurs pour aligner les grilles tarifaires, suivre les accords-cadres et sécuriser des partenariats stratégiques internationaux."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire en marketing & analyse de marché",
-          "bullets": [
-            "Réalisation d'études de marché ciblées et d'analyses concurrentielles approfondies, segmentant la base étudiante en 5 profils prioritaires pour orienter la stratégie d'acquisition.",
-            "Conception de tableaux de bord de suivi des performances et de supports de communication multicanaux, générant des conversions qualifiées et des demandes de consultation."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & pilotage de projets",
-          "bullets": [
-            "Création d'un outil structuré de suivi des relations et négociations sur Excel, optimisant les processus de relance et assurant une visibilité complète sur le pipeline de projets.",
-            "Segmentation des prospects et gestion des comptes institutionnels à travers la création de contenus ciblés pour renforcer l'engagement et l'efficacité opérationnelle."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": [
-            "Élaboration d'un modèle de pricing B2B data-driven et analyse de l'élasticité prix pour optimiser la rentabilité par segment, projet certifié 'Excellent'.",
-            "Conception d'un tableau de bord de pilotage automatisé sur Excel pour fluidifier le reporting et la prise de décision stratégique et financière."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": [
-            "Analyse des biais cognitifs et des moteurs décisionnels dans les négociations complexes afin de structurer des recommandations et des accords gagnant-gagnant."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-26T07:51:33.908Z"
-    },
-    {
-      "id": "2537291869",
-      "title": "Stage – Assistant(e) CRM & Marketing Digital – Moët & Chandon (F/H)",
-      "company": "Moët & Chandon",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-assistant-e-crm-marketing-digital-%E2%80%93-mo%C3%ABt-chandon-f-h-at-mo%C3%ABt-chandon-4497547444",
-      "posted_at": "2026-12-25T18:07:03",
-      "employment_type": "INTERN",
-      "description": "Position Fondée en 1743, Moët & Chandon est la Maison qui a partagé l’esprit singulier du champagne avec le monde. Basée à Epernay, la Maison rassemble les marques Moët & Chandon, Dom Pérignon et Mercier, et fait partie de Moët Hennessy, entité de LVMH – Moët Hennessy Louis Vuitton. Intégré(e) au département Marketing & Communication international, le/la stagiaire reporte à la Responsable CRM et participera à l’accélération du CRM pour les Maisons Dom Pérignon et Moët & Chandon, en étroite collaboration avec les marchés clés (US, UK, France, Japon, Italie, …). Job Responsibilities Animation E-CRM: Participer à la définition du calendrier de communication CRM annuel Produire le contenu des newsletters (visuels & textes), en étroite collaboration avec les équipes internes, et assurer la livraison aux marchés Assurer la gestion des campagnes de newsletter de A à Z, en utilisant l’outil Salesforce Marketing Cloud : construction des newsletters, test, ciblage et programmation des envois Participer à la définition et l’implémentation de nouvelles consumer journeys (welcome, birthday, retention) Participer aux lancements clefs des Maisons et à l’élaboration des plans CRM liés Coordination des marchés : Consolider les plans de communication CRM des marchés (calls mensuels avec les marchés clés) et valider les newsletters développées par les marchés Collaborer avec les équipes locales pour les aider à implémenter leur plan d’action CRM, à la fois en termes d’animation mais aussi d’acquisition Répondre aux demandes ad hoc des marchés type création de formulaire de data collect. Performance et benchmark : Monitorer les performances des campagnes CRM : consolidation des performances de tous les marchés, analyse des KPIs et proposition d’optimisations Conduire des AB-tests pour améliorer les KPIs des futures campagnes Réaliser un benchmark ponctuel sur les best practices CRM et les innovations CRM Profile Actuellement en Master (école de commerce ou équivalent), vous cherchez un stage de césure ou de fin d’études Vous faites preuve d’un excellent relationnel et de bonnes capacités organisationnelles. Autonome et proactif, vous savez coordonner différents interlocuteurs dans un environnement multiculturel Vous parlez couramment Anglais Idéalement, vous avez une 1ère expérience de 6 mois en digital et plus particulièrement en CRM Le plus : une première expérience avec Salesforce Marketing Cloud Additional Information Localisation : Paris 7ème Offre à pourvoir à compter de janvier 2027 pour 6 mois",
+      "description": "Position Sous la responsabilité d’un Chef de Produits Senior et dans une équipe composée de 7 personnes, vous travaillerez sur le segment Prestige du portefeuille Hennessy et en priorité sur l’iconique Hennessy X.O. CONTRIBUER A LA ROADMAP PRODUIT : Aide au développement des éditions limitées Être l’interlocuteur principal auprès des agences de création et de l’équipe packaging, en respectant les aspects financiers et le budget/en répondant aux attentes en matière de qualité et aux délais de lancement Soutenir les réflexions créatives : moodboard, concept/storytelling, iconographie Aider les équipes dédiées à déployer la visibilité de la franchise : Gestion des produits/maquettes Préparation des réunions avec la direction générale CONTRIBUER A l'ELABORATION DU PLAN MARKETING 360° : Aide au développement des campagnes des franchises : Soutenir l’activation (préparation de shootings, orchestration digitale, rédaction de différents supports, événementiel et relations publiques) Mener l’analyse des performances digitale post-campagne Aide au développement d’assets tout au long de l’année, afin de promouvoir l’offre institutionnelle lors des moments commerciaux clés en fonction des besoins Participer à l'animation et à la construction de programmes d'animation de nos points de vente : programme de personnalisation, outils d’aides à la vente, de mise en avant, rituels de service ANALYSER LA PERFORMANCE ET RÉALISER DES REVUES CONCURRENCE : Analyser la concurrence, la performance de la franchise, les comportements consommateurs et les tendances Partager régulièrement les actualités et les tendances du luxe (mode, joaillerie, horlogerie, automobile, voyages, etc.) Vous aurez ainsi les moyens de développer vos compétences opérationnelles, analytiques et d'exprimer votre créativité. Poste basé à Paris 7ème. Déplacements possibles à Cognac 1 fois par mois. Profile Etudiant(e) Bac +4/+5 en école de commerce ou équivalent universitaire en fin d’études Vous disposez d'une première expérience en entreprise, idéalement de 6 mois en Marketing – idéalement dans le secteur du luxe. Vous êtes passionné(e) par l’univers du luxe, avec une sensibilité pour l’univers des spiritueux. Doté(e) d'un bon relationnel, vous êtes capable de travailler en équipe avec différents métiers et des interlocuteurs variés. Vous êtes dynamique, curieus(e), créatif(ve), organisé(e), rigoureux(se), faites preuve de réactivité, d'autonomie et êtes doté d'un bon esprit de synthèse. Vous maîtrisez Excel et Powerpoint Langues : En contact avec des interlocuteurs étrangers, vous avez impérativement un niveau d’anglais courant (écrit, lu, parlé) et français courant (écrit, lu, parlé) Additional Information Depuis plus de 260 ans, Hennessy écrit l'histoire du cognac. Née de l’esprit visionnaire de son fondateur Richard Hennessy, la Maison rayonne à travers le monde grâce à ses cognacs d’exception. La marque, présente dans plus de 160 pays, est appréciée pour la qualité de ses cognacs issus de la transmission de ses savoir-faire. Depuis deux siècles, la Maison Hennessy confie l'assemblage et la dégustation de ses eaux-de-vie à la famille Fillioux, dont Renaud Fillioux de Gironde, actuel Maître-Assembleur, représente la 8ème génération. Ancrée au cœur de la Charente, elle est un acteur économique régional engagé. Première Maison de spiritueux à être certifiée ISO 14001 en 1998, elle innove et collabore avec ses partenaires pour préserver, enrichir et transmettre son terroir d'exception. Pourquoi nous rejoindre ? En rejoignant la Maison Hennessy vous évoluerez dans un environnement à la fois dynamique & bienveillant. Vous découvrirez l’héritage, les codes et la culture de notre Maison, leader de son marché. Au cours de votre expérience vous pourrez bénéficier du savoir-faire & de l’expérience de nos équipes et ainsi développer vos compétences. Vous travaillez sur un rythme de 4.5 jours par semaine (vendredis après-midi non travaillés) et vous intégrez la belle communauté des stagiaires et alternants de la Maison (+ de 100 par an) Encourageant la diversité sous toutes ses formes, Hennessy s'engage chaque jour en faveur de l’inclusion et de l'emploi des personnes en situation de handicap. LVMH reconnait et recrute tous les talents",
       "language": "fr",
       "is_excluded_category": false,
       "exclude_reason": "",
       "category": "Marketing",
       "match_score": 92,
-      "match_summary": "候选人在Oss Education与Platform for Youth Employment中拥有扎实的CRM客户跟进、市场受众细分与内容制作经验，完美契合Moët & Chandon的E-CRM、市场协调及多利益相关者管理需求。",
+      "match_summary": "该岗位为轩尼诗（Hennessy）奢侈品营销实习生，候选人在市场调研、目标客群细分、文案视觉设计及项目统筹方面有高度契合的实习经验，同时具备EDHEC高商背景及流畅中英法三语。唯一的短板是缺少直接的奢侈品行业实习。",
       "strengths": [
-        "具备扎实的 CRM 客户跟进、数据标签筛选与多渠道数字化营销推广实操经验",
-        "拥有跨文化沟通能力及EDHEC商科背景，高度契合奢侈品大牌国际化团队协作需求"
+        "拥有 EDHEC 管理学硕士（PGE）背景，符合奢侈品大厂招募标准，具备出色的商业与数据分析能力。",
+        "在市场部实习中具备明确的客群细分、文案策划、视觉物料设计及转化追踪（Dashboard）实操经验。",
+        "精通中、英、法三语，完全满足跨国团队与国际化沟通的需求。"
       ],
       "matched_keywords": [
-        "CRM",
         "Marketing",
-        "Digital",
-        "Consumer Journeys",
-        "Coordination",
-        "Segmentation",
-        "KPIs",
-        "Anglais"
+        "Chef de Marque",
+        "Étudiant(e) en école de commerce",
+        "Excel et Powerpoint",
+        "Anglais et français courants",
+        "Esprit de synthèse",
+        "Créativité",
+        "Analyse de la performance"
       ],
       "missing_keywords": [
-        "Salesforce Marketing Cloud",
-        "E-commerce",
-        "Luxury"
+        "Secteur du luxe",
+        "Spiritueux",
+        "Plan marketing 360°"
       ],
-      "tailored_headline": "Stagiaire Assistant(e) CRM & Marketing Digital (6 mois) | Disponible dès janvier 2027",
+      "tailored_headline": "Stagiaire Assistant(e) Chef de Marque / Marketing (6 mois) | EDHEC PGE · Disponible dès janvier 2027",
       "tailored_experiences": [
         {
           "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & marketing digital",
+          "role": "Stagiaire en marketing & développement commercial",
           "bullets": [
-            "Coordination de projets transverses et gestion de campagnes de communication et de présentation vidéo (générant 300 à 1 000 vues chacune) dans un environnement international.",
-            "Animation de partenariats et gestion des relations avec de multiples parties prenantes (commercial, marketing, technique) pour assurer l'alignement des offres et du contenu."
+            "Coordination de réunions transverses et de projets de communication visuelle (production de 18 présentations vidéo de promotion générant 300 à 1 000 vues chacune).",
+            "Prospection terrain et segmentation d'acteurs clés (EPC et grands comptes) lors du salon EnerGaïa, développant une forte réactivité et un sens relationnel aigu.",
+            "Analyse de données de marché et suivi rigoureux des partenariats et des supports contractuels."
           ]
         },
         {
           "id": "exp-pyed",
           "role": "Stagiaire au département marketing",
           "bullets": [
-            "Réalisation d'études de marché et segmentation fine par profil d'audience pour optimiser le ciblage et la personnalisation des campagnes marketing.",
-            "Conception de supports visuels et textuels ciblés, avec suivi des KPIs de conversion via tableau de bord (générant 74 visites qualifiées et 11 consultations)."
+            "Réalisation d'études de marché cible et d'analyses concurrentielles ; identification de 5 segments prioritaires et cartographie des profils d'audience.",
+            "Conception de supports de communication visuelle et de présentations ciblées par profil, suivies via tableau de bord pour optimiser l'engagement (74 visites qualifiées et 11 consultations)."
           ]
         },
         {
           "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & suivi CRM",
+          "role": "Stagiaire en promotion de la marque & suivi commercial",
           "bullets": [
-            "Création et gestion d'un outil structuré de suivi CRM et de prospection sur Excel (profils, historique d'échanges, planification des relances) garantissant une animation fluide des contacts.",
-            "Segmentation des prospects par besoins et création de contenus éditoriaux ciblés pour renforcer l'engagement de la marque et optimiser le taux de conversion."
+            "Création de contenus éditoriaux ciblés et gestion de comptes institutionnels pour renforcer la notoriété et l'engagement de la marque.",
+            "Mise en place d'un suivi rigoureux des interactions et segmentation des prospects pour optimiser la conversion et l'efficacité des campagnes."
           ]
         }
       ],
@@ -232,10 +74,560 @@
         {
           "id": "proj-easysales",
           "included": true,
-          "title": "Projet Stratégique : EasySales – Segmentation, Pricing & Dashboard de KPIs",
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
           "bullets": [
-            "Analyse quantitative et qualitative de la segmentation client et modélisation data-driven pour optimiser la performance commerciale par segment (Projet certifié 'Excellent').",
-            "Conception d'un Dashboard automatisé sur Excel pour le suivi en temps réel des KPIs commerciaux et marketing, facilitant la prise de décision."
+            "Analyse quantitative et qualitative de la performance et construction d'un modèle data-driven pour optimiser la rentabilité par segment (Projet certifié \"Excellent\").",
+            "Conception d'un Dashboard automatisé sur Excel et PowerPoint pour synthétiser les KPIs et fluidifier le reporting et la prise de décision."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des moteurs décisionnels dans les négociations et de l'expérience client afin de structurer des propositions à valeur partagée."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-27T07:50:23.803Z"
+    },
+    {
+      "id": "2538228352",
+      "title": "Service Civique : Participer à la mise en place et à l’animation d'un Kiosque Convivialité Seniors Paris 12e",
+      "company": "TrouveTaMission.gouv.fr",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/service-civique-participer-%C3%A0-la-mise-en-place-et-%C3%A0-l%E2%80%99animation-d-un-kiosque-convivialit%C3%A9-seniors-paris-12e-at-trouvetamission-gouv-fr-4506172903",
+      "posted_at": "2026-12-24T15:11:30",
+      "employment_type": "INTERN",
+      "description": "Mission de service civique proposée par 11- Petits Frères des Pauvres - Paris. EN QUELQUES MOTS Le Kiosque Convivialité est un dispositif d'\"aller vers\" : l'objectif est de proposer aux Seniors isolés des temps d’accueil et d'échanges conviviaux autour d’une boisson offerte en milieu ouvert, sur une grande place parisienne. VOTRE MISSION DE SERVICE CIVIQUE Objectifs Le Kiosque Convivialité Seniors propose aux Parisien·ne.s âgé.e.s des temps d’échanges conviviaux autour d’une boisson offerte. Avec chaises, tables et parasols disposés en extérieur, l’objectif est d’aller à la rencontre des seniors pour lutter contre leur isolement, leur proposer une écoute attentive, favoriser la création de lien social par des discussions, jeux et animations, leur faire connaître les différents services qui pourraient leur être utiles, ainsi que sensibiliser le grand public à la solidarité intergénérationnelle. Actions La mise en place du projet est prévu d'avril à juin 2027, un jour par semaine. La mission proposée couvre le projet de A à Z : préparation du projet (logistique, matériel, recrutement de bénévoles pour constituer l'équipe, outils et plan de communication, contact et rencontre des partenaires institutionnels et associatifs, ...), animation (installation des tables, chaises et parasols chaque jour, aller vers les passants pour les informer du dispositif, inviter les plus âgés(e)s à échanger autour d'un café, discuter, prendre le temps d'écouter, favoriser leur participation aux jeux ou animations proposées, donner des informations, ...), suivi et bilan (gestion du planning, nombre de personnes accueillies, recensement des besoins, ...). Capacité d’initiative Propositions bienvenues tout au long du projet dans le cadre de ses objectifs, des valeurs et du projet associatif. VOTRE ENVIRONNEMENT Formations obligatoires proposées Différentes formations (à l'écoute, au vieillissement, ...) sont proposées par l'association, en présentiel et en distanciel. Tutorat et accompagnement Une salariée référente en continu, et une 2e présente en alternance sur le kiosque pendant la durée de sa mise en place. Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management",
+      "match_score": 85,
+      "match_summary": "候选人在项目管理、B2B外展沟通与机构账号运营方面经验丰富，极度契合该服务的落地、沟通与活动策划需求；唯一短板在于此岗位为法国志愿服务（Service Civique），而候选人为EDHEC在读商科硕士。",
+      "strengths": [
+        "具备扎实的现场活动与B2B外展沟通能力（如EnerGaïa展会零预约破冰与约见）",
+        "拥有极强的项目从头到尾筹备、机构伙伴对接与数据追踪记录能力"
+      ],
+      "matched_keywords": [
+        "projet",
+        "partenaires",
+        "communication",
+        "logistique",
+        "animation",
+        "suivi",
+        "écoute"
+      ],
+      "missing_keywords": [
+        "bénévoles",
+        "solidarité intergénérationnelle"
+      ],
+      "tailored_headline": "Stage Assistant Chef de Projet & Développement (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & gestion de projet",
+          "bullets": [
+            "Coordination de projets et d'événements de terrain sur le salon EnerGaïa, allant de l'approche directe des partenaires à l'animation des échanges et la prise de contact ciblée.",
+            "Pilotage de projets transverses, organisation de réunions de coordination et suivi rigoureux des dossiers de partenariat de la phase de préparation jusqu'au bilan."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en marketing & animation de projets",
+          "bullets": [
+            "Conception de supports de communication ciblés, animation de campagnes et suivi de projets via des tableaux de bord pour mesurer l'impact et recenser les besoins des publics.",
+            "Mise en place d'actions d'écoute active et de consultations approfondies auprès des publics cibles pour favoriser l'engagement et la participation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & suivi relationnel",
+          "bullets": [
+            "Création d'outils de suivi logistique et relationnel sur Excel (planning, comptes rendus d'entretiens et relances) garantissant un accompagnement sans faille des publics.",
+            "Gestion des comptes institutionnels, animation de la relation partenariale et mise en œuvre d'actions de communication de proximité."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale",
+          "bullets": [
+            "Analyse approfondie des leviers d'écoute active et des dynamiques relationnelles pour structurer des approches centrées sur l'humain et la satisfaction des parties prenantes."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-27T07:50:23.803Z"
+    },
+    {
+      "id": "2538096808",
+      "title": "Stage _ Chargée d’Analyse des conditions d’habitat des ménages à faibles ressources locataires du parc privé et des voies possibles de leur amélioration",
+      "company": "SOLIHA AISNE",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-charg%C3%A9e-d%E2%80%99analyse-des-conditions-d%E2%80%99habitat-des-m%C3%A9nages-%C3%A0-faibles-ressources-locataires-du-parc-priv%C3%A9-et-des-voies-possibles-de-leur-am%C3%A9lioration-at-soliha-aisne-4503213232",
+      "posted_at": "2026-12-16T15:00:45",
+      "employment_type": "INTERN",
+      "description": "À propos de Fédération SOLIHA La Fédération SOLIHA anime et coordonne le Mouvement SOLIHA, réseau associatif national œuvrant pour l’accès et le maintien dans l’habitat des personnes défavorisées, fragiles et vulnérables. Sa mission : fédérer, agir et porter la voix des 120 associations adhérentes pour répondre aux enjeux sociaux et écologiques liés à l’habitat. Acteur majeur de l’Économie Sociale et Solidaire (ESS), SOLIHA s’appuie sur 1833 administrateurs bénévoles et 3 366 salariés engagés pour un habitat logement abordable, économe en énergie et adapté pour tous. Chaque année, les associations du Mouvement accompagnent près de 273 000 ménages dans leurs projets. Le poste La Fédération SOLIHA propose un stage d’Analyse des conditions d’habitat des ménages à faibles ressources locataires du parc privé, et des voies possibles de leur amélioration afin d’éclairer le Collectif des Associations pour le Logement (CAL) dans leur connaissance de ces conditions. Mise en place sous l’égide du groupe du travail du Collectif des Associations pour le Logement, et porté administrativement par la Fédération SOLIHA, ce stage sera sous l’autorité pédagogique de Pierre Madec, chercheur à l’OfCE. Les logements locatifs privés (LLP) abritent en France plus de deux millions de ménages à faibles ressources (1er quartile de niveau de vie), soit presque autant que les logements locatifs sociaux (LLS). Détenus en quasi-totalité par des personnes physiques, avec ou sans l’appui de professionnels de la gestion locative, les LLP se distinguent des LLS par des montants de loyers déterminés par la loi du marché, par l’absence de plafonds de ressources pour y accéder, et par une totale liberté de choix des locataires par les bailleurs (sous réserve de non-discrimination). De ce fait, à niveau de service équivalent, les loyers des LLP s’écartent d’autant plus de ceux des LLS que le marché immobilier local est tendu. Ce qui conduit les ménages à faibles ressources qui n’ont pas la chance d’accéder au parc social à faire des arbitrages défavorables sur le marché privé entre taux d’effort, distance domicile-travail, surface habitable, qualités du logement et de son environnement, etc. Un contexte qui peut déboucher pour les plus pauvres sur des situations intolérables : recours aux « marchands de sommeil », habitat insalubre, expulsions, etc. Divers dispositifs tendent de réduire le fossé entre parc social et parc privé : réglementation des baux et des modes de révision des loyers, aide personnelle au logement, subventions et aides fiscales aux bailleurs en contrepartie d’un conventionnement, intermédiation locative, etc. Mais l’évolution des dernières années s’est traduite par une hausse constante des taux d’effort des locataires à faibles ressources du parc privé et plus récemment par une raréfaction de l’offre de LLP due au blocage de la mobilité vers l’accession à la propriété résultant de la hausse des taux d’intérêt Pilotage : Directeur de stage : Pierre MADEC, chercheur à l’OFCE ; Responsable hiérarchique : Kamel SENNI (SOLIHA) Référent fonctionnel du Groupe de travail du CAL : Edgar AUBISSE (Fondation pour le logement des défavorisés). Missions : Réaliser un état des lieux aussi précis et complet que possible des conditions d’habitat des ménages à faibles ressources locataires du parc privé : à partir des études déjà réalisées et des données statistiques disponibles ; par la consultation de chercheurs, sociologues et économistes spécialistes du logement ; par des contacts avec des représentants des acteurs de la location privée (État, fédérations professionnelles, syndicats de locataires, associations, etc.) ; en s’appuyant sur les exemples identifiés par les associations, et éventuellement sur une enquête auprès d’un échantillon de locataires. Sur Ces Bases, Il S’agira De Décrire, En Distinguant Autant Que Possible La Situation Des Marchés Tendus De Celle Des Marchés Moins Tendus (zonage ABC) : l’état actuel et l’évolution récente des conditions d’habitat des ménages à faibles ressources dans le parc locatif privé (taux d’effort, distance domicile-travail, surface habitable, qualités du logement et de son environnement, etc.) ; les raisons du choix par ces ménages du parc privé plutôt que social, et les arbitrages qualités/coût qu’ils effectuent lors du choix de leur logement ; les difficultés pour ces ménages d’accéder au parc locatif privé et s’y maintenir ; les avantages concrets des solutions déjà proposées pour améliorer la situation ",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management / Social Impact & Research",
+      "match_score": 85,
+      "match_summary": "该岗位属于房地产社会经济研究与住房条件分析项目，候选人具备扎实的财务数据分析、利益相关方调研、访谈联络及结构化报告撰写能力，且法语流利，完美契合研究与项目统筹需求。",
+      "strengths": [
+        "具备出色的大规模数据筛选与财务/运营尽调能力（如 186 家企业重组分析）",
+        "丰富的利益相关方访谈、调研及跨部门统筹经验（如 EnerGaïa 与 EDF 破冰、问卷与访谈实践）",
+        "EDHEC 背景与法国工作签证/Convention de stage 完全合规，法语达到专业工作水准（B2）"
+      ],
+      "matched_keywords": [
+        "analyse des conditions d'habitat",
+        "données statistiques",
+        "enquêtes",
+        "acteurs",
+        "marché locatif privé",
+        "analyse financière et opérationnelle"
+      ],
+      "missing_keywords": [
+        "droit au logement",
+        "parc locatif social (LLS)",
+        "taux d'effort"
+      ],
+      "tailored_headline": "Stagiaire Analyse de Données & Gestion de Projet / Recherche (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & conseil",
+          "bullets": [
+            "Réalisation d'analyses quantitatives et qualitatives approfondies sur des bases de données complexes (186 entreprises), évaluant la solvabilité et la situation opérationnelle pour documenter des rapports d'études.",
+            "Coordination de consultations auprès de multiples acteurs et parties prenantes (fournisseurs, partenaires, experts), facilitant le recueil d'informations stratégiques et la structuration de dossiers de suivi.",
+            "Prospection et entretiens de terrain ciblés (auprès de décideurs et responsables d'organisations majeures), démontrant une forte capacité d'enquête et de mise en relation."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing & études",
+          "bullets": [
+            "Conduite d'études de marché cibles et d'analyses documentaires, cartographiant les segments prioritaires et synthétisant des indicateurs clés pour orienter la stratégie d'accompagnement.",
+            "Conception de tableaux de bord de suivi et de supports d'enquête, générant des consultations qualifiées et structurant le retour d'information des publics cibles."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en suivi de projets & gestion de données",
+          "bullets": [
+            "Création d'un outil structuré de suivi et d'analyse des données de contacts et d'entretiens sur Excel, garantissant la fiabilité du pipeline et l'exactitude des suivis qualitatifs.",
+            "Segmentation des publics et gestion des comptes institutionnels, assurant une collecte d'informations rigoureuse et un reporting régulier."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : Analyse de Données & Dashboard d'Aide à la Décision",
+          "bullets": [
+            "Analyse quantitative et qualitative de données complexes et construction d'un modèle data-driven pour évaluer la rentabilité par segment (Projet certifié \"Excellent\").",
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les indicateurs clés afin de fluidifier l'analyse, le reporting et la prise de décision."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Analyse des Parties Prenantes (NUS)",
+          "bullets": [
+            "Analyse des comportements décisionnels et des dynamiques d'acteurs afin de structurer des notes de recherche fondées sur des critères objectifs et des solutions mutuellement bénéfiques."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-27T07:50:23.803Z"
+    },
+    {
+      "id": "2538268136",
+      "title": "Service Civique : Valorisation des engagements et des parcours au sein d’ESPEREM",
+      "company": "TrouveTaMission.gouv.fr",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/service-civique-valorisation-des-engagements-et-des-parcours-au-sein-d%E2%80%99esperem-at-trouvetamission-gouv-fr-4499729840",
+      "posted_at": "2026-12-10T18:47:36",
+      "employment_type": "INTERN",
+      "description": "Mission de service civique proposée par ESPEREM. EN QUELQUES MOTS ESPEREM, une association reconnue d’utilité publique qui, depuis plus de 100 ans, protège et accompagne les plus vulnérables en Île-de-France pour une amélioration globale et durable de leur situation. VOTRE MISSION DE SERVICE CIVIQUE Objectifs La mission vise à renforcer la communication interne et à valoriser la vie associative de l’association ESPEREM, en mettant en lumière les parcours des personnes accompagnées, les engagements des bénévoles et salariés, ainsi que les actions menées. Actions Aller à la rencontre des bénéficiaires pour recueillir leurs témoignages (histoires de vie, parcours, relation avec l’association…) Interroger les salariés et bénévoles pour valoriser leur engagement et leur travail avec l’aide d’outils préparés avec le tuteur Participer à la création de supports de communication : articles, vidéos, podcasts, affiches, newsletters, etc. Contribuer à l’organisation d’événements internes ou associatifs (matinée d’accueil, rencontres, événements internes…) Aider à la réflexion sur les actions menées et les outils de communication interne (intranet, affichage, groupes de discussion…) Participer à l’animation des outils de communication (newsletter, site internet, réseaux sociaux) Le/la volontaire pourra apporter sa touche personnelle selon ses compétences, envies et motivations. La mission s’inscrit dans une démarche d’intérêt général et évoluera en lien avec les équipes de l’association. Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Marketing / Communication & Project Management",
+      "match_score": 85,
+      "match_summary": "候选人在市场营销、内容创作（视频制作、访谈故事收集）以及活动组织方面拥有丰富经验，高度契合该协会的沟通与公关需求，但因该岗位为法国 Service Civique，名义上属于志愿服务类项目，商科实习对口度略有不同。",
+      "strengths": [
+        "具备扎实的视频内容制作与故事讲述经验（曾制作 18 份视频推介材料，单条播放量达 300–1,000 次）",
+        "拥有优秀的访谈沟通与活动组织经验（EnerGaïa 展会现场破冰及目标人群访谈）"
+      ],
+      "matched_keywords": [
+        "communication interne",
+        "témoignages",
+        "supports de communication",
+        "événements",
+        "réseaux sociaux"
+      ],
+      "missing_keywords": [
+        "Service Civique",
+        "bénévolat"
+      ],
+      "tailored_headline": "Stage Communication & Marketing / Gestion de Projet (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & communication de projet",
+          "bullets": [
+            "Réalisation de 18 présentations vidéo de présentation (300 à 1 000 vues chacune) et production de supports de communication ciblés.",
+            "Conduite d'entretiens et d'échanges sur le terrain (salon EnerGaïa) pour recueillir des témoignages et nouer des partenariats stratégiques."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing & communication",
+          "bullets": [
+            "Conception de supports de communication, rédaction de contenus ciblés par profil et animation des outils de diffusion pour accroître la notoriété.",
+            "Réalisation d'études de marché, identification de segments prioritaires et suivi des performances d'engagement via tableau de bord."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & animation des réseaux",
+          "bullets": [
+            "Gestion des comptes institutionnels, création de contenus éditoriaux ciblés et animation des outils de communication pour renforcer l'engagement.",
+            "Mise en place d'un outil structuré de suivi des contacts et des retours d'expériences pour optimiser la relation avec les publics cibles."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse qualitative des dynamiques relationnelles et des leviers d'engagement pour structurer des argumentaires et des récits à forte valeur ajoutée."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-27T07:50:23.803Z"
+    },
+    {
+      "id": "2538228550",
+      "title": "Service Civique : Accueillir et orienter les familles en service de consultation médecine à l'hôpital Robert Debré",
+      "company": "TrouveTaMission.gouv.fr",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/service-civique-accueillir-et-orienter-les-familles-en-service-de-consultation-m%C3%A9decine-%C3%A0-l-h%C3%B4pital-robert-debr%C3%A9-at-trouvetamission-gouv-fr-4505951442",
+      "posted_at": "2026-12-23T14:09:03",
+      "employment_type": "INTERN",
+      "description": "Mission de service civique proposée par HOPITAL ROBERT DEBRE. EN QUELQUES MOTS Tu as entre 18 et 25 ans et tu souhaites t'investir au sein d'un hôpital pédiatrique pour apporter ton aide et participer à l'amélioration des conditions d'accueil des enfants et de leur famille lors de leurs passages à l'hôpital, rejoins nous! VOTRE MISSION DE SERVICE CIVIQUE Objectifs Le service civique, c'est avant tout de l'humain! Nous recherchons des volontaires pour accueillir avec bienveillance et hospitalité les enfants et leur famille à leur arrivée en consultations médecine, les orienter et leur offrir une présence rassurante et chaleureuse pendant les temps d'attente. Actions Ta Mission Se Déroulera Au Sein Du Service De Consultations De Médecine De L'hôpital Robert Debré. Tu Seras En Contact Direct Avec Les Enfants Et Leur Famille Ainsi Qu'avec L'équipe Du Service. Un Aperçu De Tes Missions Au Quotidien Accueillir et orienter les patients à leur arrivée dans le service Expliquer le fonctionnement du service, rassurer, informer, être disponible et à l'écoute des besoins des personnes Faire le lien avec l'équipe pour transmettre ou vérifier des informations Réorienter si besoin vers d'autres services de l'hôpital Porter une attention particulière aux personnes les plus vulnérables (en situation de handicap par exemple) Veiller au confort des enfants et des familles dans les salles d'attente Aller vers les enfants, proposer et mettre à disposition des jeux, coloriages, dessins, livres Contrat d'engagement de 6 mois, 25h par semaine, disponibilité nécessaire du lundi au vendredi sur une amplitude horaire de 9h à 17h. Capacité d’initiative Tu as le sens de la communication, tu sais te montrer disponible et à l'écoute, tu souhaites évoluer au sein d'un hôpital, nous t'attendons! VOTRE ENVIRONNEMENT Tutorat et accompagnement Les volontaires bénéficient de points réguliers avec leur tutrice et peuvent réaliser des journées d'observation au sein d'autres services. Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management / Social / Client Relations",
+      "match_score": 68,
+      "match_summary": "该岗位为医院儿童及家庭接待服务的志愿/服务契约性质（Service Civique），候选人具备出色的跨文化沟通、客户导向与项目协调能力，但作为商科硕士在读生，该非商业性质岗位可能超出常规求职重点。",
+      "strengths": [
+        "具备优异的沟通能力、同理心以及多方协调经验",
+        "拥有丰富的跨文化服务、客户接待与活动对接经验"
+      ],
+      "matched_keywords": [
+        "accueil",
+        "orienter",
+        "familles",
+        "communication",
+        "écoute",
+        "projet"
+      ],
+      "missing_keywords": [
+        "milieu hospitalier",
+        "pédiatrie",
+        "bénévolat"
+      ],
+      "tailored_headline": "Stage Business Development / Gestion de Projet / Communication (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & conseil",
+          "bullets": [
+            "Accueil, écoute et communication de terrain auprès de partenaires et de clients lors d'événements professionnels, assurant un contact chaleureux et structuré.",
+            "Coordination de réunions transverses avec différents départements pour faciliter la transmission d'informations et le suivi des dossiers.",
+            "Gestion rigoureuse des besoins des clients et des interlocuteurs pour proposer des solutions adaptées et un accompagnement de qualité."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing",
+          "bullets": [
+            "Accueil, orientation et information des publics cibles à travers des supports adaptés et une écoute active des besoins des utilisateurs.",
+            "Conception de contenus ciblés et organisation de la communication pour informer, rassurer et orienter les différents publics."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & suivi commercial",
+          "bullets": [
+            "Mise en place d'outils de suivi personnalisés garantissant l'écoute, l'attention et un accompagnement régulier des clients et partenaires.",
+            "Gestion des relations institutionnelles et communication bienveillante pour renforcer la confiance et la clarté des informations transmises."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse approfondie des moteurs décisionnels, de l'écoute active et de la communication interpersonnelle pour structurer des relations de confiance et des solutions adaptées."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-27T07:50:23.803Z"
+    },
+    {
+      "id": "2538228563",
+      "title": "Service Civique : Participer au développement des activités autonomie et de lien social.",
+      "company": "TrouveTaMission.gouv.fr",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/service-civique-participer-au-d%C3%A9veloppement-des-activit%C3%A9s-autonomie-et-de-lien-social-at-trouvetamission-gouv-fr-4501025613",
+      "posted_at": "2026-12-10T19:38:28",
+      "employment_type": "INTERN",
+      "description": "Mission de service civique proposée par LA PENICHE DU COEUR. EN QUELQUES MOTS Au sein de notre équipe, le service civique participera activement à l'accueil du public, au soutien des activités administratives et à la distribution des repas. Une mission variée pour développer vos compétences. VOTRE MISSION DE SERVICE CIVIQUE Objectifs Développer les qualités relationnelles et d'écoute, découvrir le fonctionnement d'un milieu médico- social Actions Accueil physique, accueil téléphonique, écouter et échanger avec les personnes accueillies. Apporter un appui administratif Faire la distribution des repas alimentaire Conditions d'éligibilité Pour Postuler à Un Service Civique, Vous Devez Obligatoirement Avoir 16 à 25 ans (jusqu'à 30 ans, pour les personnes en situation de handicap) Être ressortissant français, UE (ou hors UE avec titre de séjour valide) L'indemnité mensuelle s'élève à 619,83 € nets (non imposable), avec une majoration possible selon votre situation. Le Service Civique permet de réaliser des missions dans différents domaines d'actions, pour se sentir utile, acquérir des compétences ou se découvrir.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management / Social & Community Support",
+      "match_score": 68,
+      "match_summary": "该岗位为非营利性质的 Service Civique志愿/民事服务（支持行政、接待与助餐），与候选人 EDHEC 高商商科及商业拓展/项目管理背景方向存在一定差异，且补贴标准远低于候选人常规实习预期，但其涉及的行政支持与沟通协调能力与候选人部分经历相通。",
+      "strengths": [
+        "具备跨文化沟通、客户接待与行政支持经验",
+        "拥有良好的项目协调与组织能力"
+      ],
+      "matched_keywords": [
+        "accueil",
+        "appui administratif",
+        "communication"
+      ],
+      "missing_keywords": [
+        "milieu médico-social",
+        "bénévolat"
+      ],
+      "tailored_headline": "Stage Business Development / Gestion de Projet / Communication (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & coordination",
+          "bullets": [
+            "Coordination de réunions transverses et accueil de partenaires institutionnels, structurant l'organisation et le suivi des dossiers.",
+            "Gestion de la communication et des supports de présentation, assurant un relais d'information fluide auprès des parties prenantes."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en marketing & communication",
+          "bullets": [
+            "Accueil et écoute des besoins des utilisateurs, apportant un appui opérationnel et relationnel ciblé.",
+            "Conception de supports de communication et suivi des interactions pour améliorer l'engagement des publics."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & suivi relationnel",
+          "bullets": [
+            "Création d'outils de suivi structurés pour assurer une gestion rigoureuse et personnalisée des relations et des requêtes.",
+            "Gestion des comptes et des échanges quotidiens, garantissant un suivi administratif et relationnel de qualité."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des mécanismes d'écoute et de communication interpersonnelle afin de structurer des accords adaptés aux besoins des parties prenantes."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-27T07:50:23.803Z"
+    },
+    {
+      "id": "2538093619",
+      "title": "2027 Intern, Human Resources",
+      "company": "targetjobs UK",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/2027-intern-human-resources-at-targetjobs-uk-4480741482",
+      "posted_at": "2026-10-21T00:57:52",
+      "employment_type": "INTERN",
+      "description": "Who are we? FTI Consulting is the world's leading consulting firm for organizations facing crises and transformations. We work with many of the world's leading companies, law firms, banks and private equity firms, who entrust us with their most important issues. Whether it's resolving disputes, navigating crises, managing risk, or optimizing performance, our teams respond quickly to complex situations to make a concrete and lasting impact. At FTI Consulting, you will work alongside leading experts in their field on large-scale, high-impact projects. From day one, you will be an integral part of a tight team where you can add real value. You will evolve in an open and collaborative environment that values diversity, recognition, professional development and, most importantly, your background. Are you ready to make an impact? About The Position In a context of strong growth combined with an acceleration of our transformation challenges in France, we want tosupportour HR team. Reporting to the HR Department, you will play a key role in supporting our teams and developing our initiatives in France by beinga real player in HR transformation. You will develop your skills in human resources and project management in a dynamic and caring international context within motivated and customer-service-oriented teams. Your Responsibilities As such, your responsibilities will be varied and will include, but are not limited to, the following missions: Performance Management As partof the annual performance review, youwill participate inthepreparation and launch of the end-of-year evaluation campaign;To ensurethat the different stages of the process and deadlines are monitored;Preparematerials and communications for employees and managersand answerquestions from employees and managersin order to supportthem in the use of the HR process and toolswhile preparingregularreports Integrationof new Talentsandthe Intern community You will participate in the organization of onboardingsessions for our new Talents, in close collaboration with our teams, in order to guarantee a successful integration, while being a source of proposals to maintain this system at the highest level. You will animate the communityof ourinterns Diversity & Inclusion You will also contribute to the various projects aimed at strengthening our Diversity, Inclusion &Belongingpolicy by participating in thedeploymentand monitoring of our initiatives, particularly on the themes ofdisabilityand parenthood. Personnel Administration, Payroll andBenefits You will participate in the various stages related to the off-boardingof employees, accompanying the end of their employment contract and ensuring that their departure complies with internal procedures. Your profile Bac+5 training from a Business School, University or equivalent with a specialization in human resources. You have a first relevantexperience in HR, ideally in the professionalservices sector, where you have developed a sense of customer service. You have excellent written and oral expression in Frenchand a good levelofEnglish. Efficient, organized and rigorous, you demonstrate a great capacity for work by carrying out several projects simultaneously in compliance with the deadlines set. You have excellent interpersonal skills, you are able to interact with high-level interlocutors, you know how to adapt to a demanding environment. You have a taste for teamwork. You are autonomous, curious, and proactive. You have a good knowledge of office presentation tools (Power Point, Word, Excel). About FTI Consulting FTI Consulting, Inc. is a leading global firm focused on supporting organizations facing crises and transformations, with more than 8,100 employees in 32 countries and territories as of March 31, 2026. In some jurisdictions, FTI Consulting's services are provided by separate, equity-owned, independently managed legal entities. The company generated revenue of $3.8 billion in fiscal year 2025. FTI Consulting is an ethical employer and does not discriminate on the basis of race, colour, national origin, religion, physical or mental disability, sex, sexual orientation or age.",
+      "language": "en",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Human Resources / Project Management",
+      "match_score": 68,
+      "match_summary": "候选人具备 EDHEC 商科背景、优秀的项目管理与跨部门沟通能力，但由于求职库中缺乏直接的传统 HR（人力资源管理/薪酬行政）全职实习经历，匹配度受到一定限制，主要依靠项目管理与多任务处理能力契合。",
+      "strengths": [
+        "EDHEC 商科背景与出色的组织协调及多项目并行处理能力",
+        "丰富的跨部门沟通与活动组织经验（如 EnerGaïa 展会协调、社群动画及 onboarding 协作）",
+        "熟练的办公自动化与数据管理技能（Excel、PowerPoint 汇报物料制作）"
+      ],
+      "matched_keywords": [
+        "Project Management",
+        "Communication",
+        "Cross-functional",
+        "Excel",
+        "PowerPoint",
+        "Onboarding",
+        "Organization"
+      ],
+      "missing_keywords": [
+        "Human Resources",
+        "Performance Management",
+        "Payroll & Benefits",
+        "Personnel Administration"
+      ],
+      "tailored_headline": "Seeking Human Resources / Project Management Internship (6 Months) | Available January 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Project Coordination & Business Support Intern",
+          "bullets": [
+            "Coordinated cross-functional meetings and communication across commercial, technical, and marketing teams, supporting project deployment and administrative follow-ups for 3 international initiatives.",
+            "Managed client engagement pipelines and organized collaborative reviews, ensuring accurate documentation and adherence to internal procedures."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Marketing & Community Project Intern",
+          "bullets": [
+            "Participated in onboarding support and audience engagement initiatives, designing presentation decks and promotional communication materials for diverse student groups.",
+            "Monitored campaign reach and engagement metrics using structured tracking dashboards to support program communication."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Client Pipeline & Administrative Follow-up Intern",
+          "bullets": [
+            "Built and maintained a structured tracking system in Excel to manage parallel client pipelines, meeting schedules, and follow-up milestones with high rigor and organization.",
+            "Managed institutional account communications and coordinated information flows to ensure seamless stakeholder engagement."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Strategic Project: EasySales – Decision Support Dashboard & Reporting",
+          "bullets": [
+            "Designed an automated decision-support dashboard in Excel to track key operational KPIs, streamlining management reporting and workflow tracking.",
+            "Conducted quantitative and qualitative analysis to synthesize performance data into clear management presentations (Certified \"Excellent\")."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Research Project: Organizational Behavior in Business Negotiation",
+          "bullets": []
+        }
+      ],
+      "fetched_at": "2026-12-27T07:50:23.803Z"
+    },
+    {
+      "id": "2537849000",
+      "title": "Assistant(e) d’études Evaluation environnementale & Planification – Lyon– Stage",
+      "company": "SCET | Groupe SCET HTC",
+      "location": "Fresnes, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/assistant-e-d%E2%80%99%C3%A9tudes-evaluation-environnementale-planification-%E2%80%93-lyon%E2%80%93-stage-at-scet-groupe-scet-htc-4480566070",
+      "posted_at": "2026-10-16T21:51:48",
+      "employment_type": "INTERN",
+      "description": "Société Le Groupe SCET HTC est un acteur d’intérêt général, filiale de la Caisse des Dépôts et de l’Union sociale pour l’habitat, dédié à l’accompagnement des transformations des territoires et de l’habitat. Issu du rapprochement du Groupe SCET, spécialiste de la transformation territoriale, et du Groupe HTC, acteur de référence de l’habitat social, il propose une offre intégrée, de la prospective à la mise en œuvre opérationnelle. Fort de près de 600 collaborateurs et d’un ancrage territorial national, le nouvel ensemble, Groupe SCET HTC, accompagne les acteurs publics et privés avec une approche fondée sur la proximité, la co-construction et l’efficacité opérationnelle, au service de l’intérêt général. NOTRE EXPERTISE PLANIFICATION & RESILIENCE (CITADIA) Parmi les activités de conseil, l’expertise Planification & Résilience intervient sur des enjeux de stratégie territoriale, planification urbaine et transition écologique et énergétique auprès du secteur public. Rassemblant des équipes pluridisciplinaires, nous accompagnons collectivités et opérateurs publics sur l'ensemble de leurs enjeux de planification (aménagement, foncier, adaptation, eau, air énergie climat, paysage et biodiversité, etc.). Nous intervenons sur des missions de : Stratégie territoriale, planification urbaine réglementaire, expertise foncière, Evaluations environnementales, stratégie de résilience, paysage et biodiversité, Air Climat Energie, eau. Nous renforçons notre équipe pour mieux accompagner les territoires face aux enjeux environnementaux, en intégrant des thématiques essentielles telles que la gestion de l'eau, la transition énergétique, la préservation de la biodiversité et l'aménagement paysager. Mission En tant qu’assistant(e) d’études, vous renforcez une équipe à taille humaine, spécialisée dans le conseil aux décideurs publics, pour les accompagner dans les démarches de Planification et Résilience. Plus spécifiquement, vous avez pour mission : – Principalement, la réalisation en autonomie d’états initiaux de l’environnement (EIE) de documents de planification (SCoT, PLU, PAPI, SDAGE…) et d’évaluations environnementales ou dossiers d’examen au cas par cas, dans une démarche pro-active de conseil pour assurer la séquence Eviter-Réduire-Compenser ; – La contribution à l’élaboration ou à la révision des documents d’urbanisme (SCoT et PLU) par la production des composantes environnementales, en veillant à la cohérence d’ensemble : définition de la Trame Verte et Bleue, réalisation d’OAP thématiques (eau, énergie…), propositions règlementaires ; – La participation à des études et démarches spécifiques : études Amendement Dupont, étude Discontinuité Loi Montagne, Règlement Local de Publicité, bilan de documents de planification… ; – La participation à l’activité commerciale de l’agence : réalisation de devis, contribution à des réponses à des appels d’offre, etc. – Participer aux réunions de travail avec les clients. Vous évoluerez au sein d’une équipe pluridisciplinaire où urbanistes et profils environnementaux collaborent étroitement sur des projets communs, permettant une complémentarité qui enrichit notre travail. Vous serez intégré(e) au sein d’une équipe soudée, rythmée par des évènements conviviaux tout au long de l’année. Nous cultivons en outre une solidarité forte, et une attention constante à garantir un équilibre de vie sain pour toutes et tous. Profil Vous préparez un Bac + 5 avec une spécialisation en développement durable, ingénierie en environnement, ou en paysage, et vous êtes à la recherche d'un stage de fin d'études Vous disposez de bonnes capacités rédactionnelles et relationnelles (aisance à l’oral), et faites preuve de dynamisme, d'esprit d’initiative et d'autonomie ; Vous êtes à l'aise avec le Pack Office. Une maitrise de QGis et de la Suite Adobe peut être un plus ; Vous êtes particulièrement sensible aux enjeux des territoires et vous avez envie de participer à des missions d’intérêt général afin de contribuer au succès des projets des acteurs territoriaux Vous avez un intérêt pour des opportunités de carrière dans le Groupe SCET, la Banque des Territoires ou le Groupe Caisse des Dépôts Pourquoi nous rejoindre ? Adhérer à des valeurs fortes alliant la confiance, l’engagement, l’audace et la passion que nous cultivons pour les territoires Bénéficier d’un environnement pluridisciplinaire composé d’urbanistes, d’environnementalistes, juristes, consultants généralistes, ingénieurs, paysagistes Prendre part, au quotid",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management",
+      "match_score": 68,
+      "match_summary": "候选人在新能源项目管理、B2B利益相关方沟通与商业拓展（如中广核欧洲能源）方面经验丰富，且具备扎实的数据分析能力；但该岗位要求环境工程或城市规划专业背景并侧重环境影响评估（EIE），候选人的商科背景在硬核环境法规及QGis专业工具上存在一定短板。",
+      "strengths": [
+        "拥有扎实的项目统筹、多部门协调及利益相关方沟通能力",
+        "在中广核欧洲能源具备出色的新能源与区域发展相关项目的商业发展和尽调经验",
+        "具备优秀的数据处理、表格汇报与结构化文案输出能力"
+      ],
+      "matched_keywords": [
+        "Stage",
+        "Planification",
+        "Gestion de Projet",
+        "Pack Office",
+        "Réunions de travail",
+        "Autonomie"
+      ],
+      "missing_keywords": [
+        "Évaluations environnementales",
+        "SCoT",
+        "PLU",
+        "QGis",
+        "Ingénierie en environnement"
+      ],
+      "tailored_headline": "Stagiaire en Gestion de Projet & Développement Territorial (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & gestion de projets",
+          "bullets": [
+            "Coordination de réunions transverses et de revues de projets avec des parties prenantes clés du secteur énergétique pour structurer les accords de coopération.",
+            "Constitution et analyse de bases de données et dossiers opérationnels complexes pour des projets d'investissement et de développement territorial.",
+            "Participation active aux réunions de travail, suivi des négociations et rédaction de comptes rendus et supports de présentation."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en gestion de projets et communication",
+          "bullets": [
+            "Réalisation d'analyses de marché ciblées et de cartographies par segments pour appuyer la planification stratégique de projets.",
+            "Conception de supports de communication et de tableaux de bord de suivi des performances et des retours d'utilisateurs."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en organisation et suivi de projets",
+          "bullets": [
+            "Création d'outils structurés de suivi de projets et de relations partenaires sur Excel pour optimiser la coordination et le suivi des échéances.",
+            "Gestion rigoureuse des dossiers et des comptes institutionnels pour assurer le bon déroulement des opérations de suivi."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Dashboard de Pilotage & Analyse de Données (EDHEC & EY)",
+          "bullets": [
+            "Analyse quantitative et qualitative pour optimiser la structure de données et l'efficacité opérationnelle (Projet certifié \"Excellent\").",
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs clés afin de fluidifier le reporting et la prise de décision."
           ]
         },
         {
@@ -245,577 +637,7 @@
           "bullets": []
         }
       ],
-      "fetched_at": "2026-12-26T07:51:33.908Z"
-    },
-    {
-      "id": "2536661455",
-      "title": "Stagiaire Commercial MICE",
-      "company": "Keen",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stagiaire-commercial-mice-at-keen-4505267337",
-      "posted_at": "2026-12-25T18:26:55",
-      "employment_type": "INTERN",
-      "description": "Barrière is hiring through Hosco in Paris. Barrière recherche un Talent : une ou un Stagiaire Commercial MICEVous intégrerez l’équipe Commerciale MICE, au sein du siège du Groupe, situé en plein cœur de Paris.Vous travaillerez sous la responsabilité de la Directrice MICE.Vous serez en relation quotidienne avec les clients et les services commerciaux des hôtels. VOS PRINCIPALES MISSIONS SERONT…Gestion commerciale des demandes clients :Prendre en main et qualifier les demandes émanant des agences et des entreprises ;Orienter et suivre les propositions commerciales – en lien direct avec les équipes dans les établissements du groupe ;Coordination Interne : Analyser et coordonner les besoins de nos clients et agences auprès de toutes les équipes des établissements pour que la prestation délivrée corresponde à leurs attentes et faciliter la prise en main des dossiers des commerciaux opérationnels et réceptifs.Administratif :Alimenter la base de données ;Alimenter et suivre les tableaux de bord internes ;Préparer des présentations pour l'équipe ;Suivre le CA MICE et les demandes.Commercial :Prise de rendez-vous pour l'équipe commerciale externe ;Participer aux événements internes, aux côtés des commerciaux ;Établir des benchmarks. Experience in the hospitality industry is preferred. Please see the full vacancy for the benefits offered by Barrière.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Partnerships / BD",
-      "match_score": 90,
-      "match_summary": "候选人在B2B销售、商务拓展、客户跟进及行政看板管理方面具备极高匹配度，在EnerGaïa展会及OSS实习中积累了丰富的客户邀约、商务谈判与内部协调经验，完美契合MICE商业管家及商务拓展需求。",
-      "strengths": [
-        "具备丰富的 B2B 客户邀约、商务破冰与跨部门协同经验（如 EnerGaïa 展会零预约约见 EDF 等目标客户）",
-        "精通 Excel 客户谈判追踪表、内部数据看板搭建与商务行政支持",
-        "EDHEC 管理学硕士背景，拥有出色的跨文化沟通及多语言能力（法语 B2、英语 C1）"
-      ],
-      "matched_keywords": [
-        "Gestion commerciale",
-        "Coordination Interne",
-        "Base de données",
-        "Tableaux de bord",
-        "Prise de rendez-vous",
-        "Événements"
-      ],
-      "missing_keywords": [
-        "Industrie hôtelière / MICE"
-      ],
-      "tailored_headline": "Stage Business Development / Support Commercial & MICE (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & coordination",
-          "bullets": [
-            "Prospection B2B terrain au salon EnerGaïa pour un client sans rendez-vous préalable : segmentation rapide en leads tièdes et froids, débouchant sur des entretiens ciblés avec des responsables marketing (dont EDF).",
-            "Coordination de réunions transverses avec des fournisseurs et partenaires pour structurer les grilles tarifaires et conditions commerciales ; suivi de 3 partenariats et des accords-cadres.",
-            "Participation active aux événements professionnels et contribution à la préparation de supports de présentation et de tableaux de bord pour l'équipe commerciale."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing & support commercial",
-          "bullets": [
-            "Réalisation d'études de marché cible et d'analyses concurrentielles ; identification de 5 segments prioritaires pour optimiser l'approche client.",
-            "Conception de supports de présentation, de contenus ciblés et suivi des conversions via un tableau de bord interne, générant 74 visites qualifiées et 11 demandes de consultation."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en support commercial & gestion de la relation client",
-          "bullets": [
-            "Création d'un outil structuré de suivi des négociations clients sur Excel (profils, comptes rendus d'entretiens, dates de contact et relances), assurant un suivi rigoureux des demandes sans perte de leads.",
-            "Segmentation des prospects, gestion des comptes institutionnels et mise à jour de la base de données pour renforcer l'efficacité de la prospection et de la conversion."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
-          "bullets": [
-            "Analyse quantitative et qualitative pour optimiser la rentabilité par segment et structurer des propositions commerciales data-driven (Projet certifié \"Excellent\").",
-            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers afin de fluidifier le reporting et la prise de décision."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale",
-          "bullets": []
-        }
-      ],
-      "fetched_at": "2026-12-26T07:51:33.908Z"
-    },
-    {
-      "id": "2536978831",
-      "title": "Stagiaire en relations presse",
-      "company": "Volga Relations Publiques",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stagiaire-en-relations-presse-at-volga-relations-publiques-4504268725",
-      "posted_at": "2026-12-25T20:30:31",
-      "employment_type": "INTERN",
-      "description": "🚀 Volga RP recrute son prochain stagiaire en relations presse ! Vous aimez l’actualité, les médias et l’univers des startups ? Vous souhaitez découvrir les coulisses des relations presse et accompagner des entreprises qui façonnent le monde de demain ? Chez Volga RP, nous accompagnons au quotidien les startups et scale-ups françaises dans leur stratégie de visibilité auprès des médias, des podcasts et des influenceurs. Intelligence artificielle, santé, fintech, climat, robotique, mobilité, RH… Nos clients innovent, bousculent les codes et transforment leur secteur. Notre métier ? Faire émerger leurs histoires dans les médias. 🎯 Vos missions Au sein de notre équipe, vous serez pleinement impliqué(e) dans les campagnes de relations presse de nos clients : Rédaction de communiqués de presse, de tribunes et de contenus éditoriaux ; Identification et prise de contact avec les journalistes et influenceurs ; Veille médiatique et identification d'opportunités de prise de parole ; Organisation d'interviews, de tournages et d'événements presse ; Suivi des retombées médiatiques et réalisation des reportings clients ; Participation à la réflexion stratégique et à la coordination des campagnes RP. 🔎 Le profil que nous recherchons Une personne curieuse, dynamique, rigoureuse, dotée d'une belle plume et d'une réelle appétence pour l'actualité et l'innovation. Nous recherchons avant tout une personnalité qui aime apprendre, prendre des initiatives et travailler en équipe. Une première expérience en communication, relations presse ou journalisme est un plus, mais votre motivation fera la différence. 💙 Pourquoi rejoindre Volga ? Parce que nous sommes une agence indépendante en pleine croissance, à taille humaine, où chacun a la possibilité de s'exprimer, de proposer ses idées et de prendre rapidement des responsabilités. Nous cultivons un environnement de travail stimulant, bienveillant et convivial, dans lequel l'exigence professionnelle va de pair avec la bonne humeur. Chez nous, pas de stage d'observation : vous serez un membre à part entière de l'équipe. 📍 Paris 2ᵉ arrondissement",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Marketing / Communications / PR",
-      "match_score": 85,
-      "match_summary": "候选人在中广核（CGN）期间制作了 18 份视频推介并负责展会媒体/客户接触，在市场与品牌推广方面有丰富实操经验；其EDHEC商科背景与出色的沟通能力高度契合公关传播机构对复合型人才的需求。",
-      "strengths": [
-        "具备跨部门沟通、媒体/渠道拓展与内容创作（如视频推介 decks、品牌推介）实操经验",
-        "EDHEC商科背景，兼具敏锐的市场洞察力与极佳的结构化表达能力",
-        "具备独立推进商务与媒体沟通、跟进项目进展的抗压与执行能力"
-      ],
-      "matched_keywords": [
-        "relations presse",
-        "communication",
-        "stratégie de visibilité",
-        "contenus éditoriaux",
-        "prise de contact",
-        "organisation d'événements",
-        "travail en équipe"
-      ],
-      "missing_keywords": [
-        "communiqués de presse",
-        "journalistes et influenceurs",
-        "veille médiatique",
-        "retombées médiatiques"
-      ],
-      "tailored_headline": "Stage Communication & Relations Presse (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en communication, développement commercial & relations partenaires",
-          "bullets": [
-            "Représentation de la marque CLOU Electronics au salon EnerGaïa pour engager des partenariats et susciter l'intérêt des acteurs de l'écosystème énergétique (SPIE, EDF), générant des entretiens ciblés avec des responsables marketing.",
-            "Production de 18 présentations vidéo et supports de communication visuelle (générant 300 à 1 000 vues chacun) pour valoriser des projets d'investissement auprès de partenaires internationaux.",
-            "Coordination de réunions transverses avec les équipes techniques et marketing pour structurer les messages commerciaux et assurer le suivi de partenariats stratégiques."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing & communication",
-          "bullets": [
-            "Réalisation d'études de marché ciblées et cartographie des profils étudiants pour identifier les segments prioritaires de communication.",
-            "Conception de supports de présentation, rédaction de contenus éditoriaux par profil et suivi des indicateurs de visibilité, générant 74 visites qualifiées et 11 demandes de consultation."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & relation client",
-          "bullets": [
-            "Création d'un outil structuré de suivi des interactions et des campagnes de communication pour optimiser la relance et l'engagement des prospects.",
-            "Gestion des comptes institutionnels et création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et l'interaction avec le public."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": false,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
-          "bullets": [
-            "Analyse quantitative et qualitative de l'élasticité prix pour optimiser la rentabilité par segment.",
-            "Conception d'un Dashboard automatisé pour synthétiser les KPIs commerciaux et financiers."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Communication stratégique et Négociation (NUS – Singapour)",
-          "bullets": [
-            "Étude des leviers d'influence et des mécanismes de communication interpersonnelle pour structurer des argumentaires persuasifs et des accords gagnant-gagnant."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-26T07:51:33.908Z"
-    },
-    {
-      "id": "2536661254",
-      "title": "Concierge - Stagiaire (H/F/X)",
-      "company": "Keen",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/concierge-stagiaire-h-f-x-at-keen-4505266400",
-      "posted_at": "2026-12-25T18:31:07",
-      "employment_type": "INTERN",
-      "description": "Maison Delano Paris is hiring through Hosco in Paris. Maison Delano Paris marque une nouvelle étape dans l'histoire de la marque Delano. Né à Miami en 1995, le concept iconique Delano s'est réinventé en 2023 au cœur du Faubourg Saint-Honoré, l'un des quartiers les plus prestigieux de Paris.Installé dans un magnifique hôtel particulier du XVIIIᵉ siècle, Maison Delano Paris allie avec élégance l'héritage de l'architecture parisienne à un design contemporain signé Lazaro Rosa-Violán. Avec ses 56 chambres et suites, son Delano Café, son Delano Bar et sa vaste cour intérieure, l'hôtel offre un cadre intimiste où sophistication, convivialité et authenticité se rencontrent.Depuis 2025, le Delano Café, dirigé par le Chef Paolo Minelli, célèbre une cuisine méditerranéenne inspirée de ses origines italiennes, élaborée au rythme des saisons et récompensée par deux macarons Écotable.Au-delà du lieu, Maison Delano Paris est avant tout une aventure humaine. Nous cultivons un environnement où l'excellence s'accompagne de simplicité, où chaque collaborateur est encouragé à prendre des initiatives, à développer ses compétences et à contribuer pleinement à l'expérience unique que nous offrons à nos hôtes.Nous plaçons l'humain au cœur de notre projet, avec une forte culture de bienveillance, de collaboration, d'excellence et de développement des talents. Rejoindre Maison Delano Paris, c'est intégrer une équipe passionnée et ambitieuse, tout en bénéficiant des nombreuses opportunités d'évolution offertes par Ennismore. Maison Delano Paris recrute un Stagiaire en Conciergerie (H/F)Rejoindre Maison Delano Paris, c’est intégrer une équipe au sein d’une Maison 5 étoiles à taille humaine, où le savoir-faire, l’attention aux détails et l’expérience de nos clients sont au cœur de notre quotidien.Accompagné(e) par notre équipe de conciergerie, vous apprendrez à anticiper les attentes de nos clients et à créer des expériences personnalisées tout au long de leur séjour.Vos principales missionsAccueillir les clients et les renseigner sur les services de la Maison.Participer à l’organisation de leur séjour : réservations de restaurants, transports, spectacles et activités.Conseiller les clients sur les adresses et les lieux à découvrir à Paris, selon leurs envies.Contribuer à la préparation des arrivées et des attentions personnalisées.Participer au suivi des demandes clients en coordination avec les différents services.Accompagner l’organisation des transferts et la prise en charge des bagages avec les équipes concernées.Actualiser les informations sur les adresses, événements et partenaires.Veiller à la satisfaction des clients avec écoute, discrétion et attention aux détails. Vous préparez une formation en hôtellerie ou en tourisme et recherchez un stage conventionné.Vous maîtrisez le français et l’anglais ; une autre langue est un atout.Vous avez le sens de l’accueil et appréciez le contact avec une clientèle internationale.Vous vous intéressez à Paris, à ses adresses et à son offre culturelle.Vous faites preuve de curiosité, d’organisation et d’esprit d’équipe.Vous souhaitez découvrir les standards du service dans l’hôtellerie 5 étoiles. Ce que nous vous proposonsUne immersion au sein d’une Maison 5 étoiles au cœur de Paris.Un accompagnement quotidien par une équipe expérimentée.Une expérience concrète pour développer vos compétences en conciergerie et en relation client.Vous souhaitez mettre votre sens de l’accueil, votre curiosité et votre envie d’apprendre au service d’une expérience client d’exception ? Nous serions ravis de vous rencontrer. Please see the full vacancy for the benefits offered by Maison Delano Paris.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Customer Relations / Hospitality / Concierge",
-      "match_score": 75,
-      "match_summary": "候选人具备优秀的跨文化沟通能力（法语 B2、英语 C1、中文母语）以及出色的客户需求挖掘与服务跟进经验。虽然缺乏传统酒店实习背景，但其在商务拓展和客户关系管理中的细致度与同理心高度契合五星级酒店礼宾部（Concierge）对国际客户接待与个性化服务的核心要求。",
-      "strengths": [
-        "语言能力完全达标：精通法语、英语和中文，完美适应高端国际客户群体",
-        "卓越的客户需求跟进与统筹能力：擅长结构化管理客户档案、会议纪要及个性化诉求",
-        "出色的现场破冰与人际交往能力：在展会和项目中展现出高度的亲和力与服务意识"
-      ],
-      "matched_keywords": [
-        "français",
-        "anglais",
-        "accueil",
-        "clients",
-        "organisation",
-        "esprit d'équipe",
-        "attention aux détails",
-        "Paris"
-      ],
-      "missing_keywords": [
-        "hôtellerie",
-        "conciergerie",
-        "tourisme",
-        "réservations"
-      ],
-      "tailored_headline": "Stagiaire Conciergerie & Relation Client (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & relation client",
-          "bullets": [
-            "Accueil et communication de terrain auprès d'une clientèle internationale et de partenaires de premier plan lors du salon EnerGaïa, garantissant un service attentionné et personnalisé.",
-            "Coordination rigoureuse de réunions transverses et suivi personnalisé des requêtes clients pour structurer des solutions sur mesure.",
-            "Gestion rigoureuse de la documentation et des dossiers partenaires avec un grand sens du détail et de la discrétion."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing & relation client",
-          "bullets": [
-            "Accueil et orientation des étudiants internationaux, analyse de leurs attentes pour proposer des services adaptés et sur mesure.",
-            "Conception de supports d'information clairs sur l'offre locale et parisienne pour enrichir l'expérience des utilisateurs."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en suivi commercial & relation client",
-          "bullets": [
-            "Mise en place d'un outil rigoureux de suivi des demandes clients et des rendez-vous, assurant une attention de chaque instant et zéro oubli dans le parcours client.",
-            "Écoute active des besoins spécifiques de chaque interlocuteur pour proposer des recommandations ciblées et garantir un haut niveau de satisfaction."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": false,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
-          "bullets": []
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": [
-            "Analyse approfondie de la psychologie des parties prenantes et des moteurs décisionnels pour anticiper les attentes des clients et concevoir des solutions personnalisées."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-26T07:51:33.908Z"
-    },
-    {
-      "id": "2536634992",
-      "title": "Stagiaire Guest Relation F/H/X",
-      "company": "Keen",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stagiaire-guest-relation-f-h-x-at-keen-4505259645",
-      "posted_at": "2026-12-25T18:27:14",
-      "employment_type": "INTERN",
-      "description": "Le Royal Monceau - Raffles Paris is hiring through Hosco in Paris. Hôtel des Années Folles construit en 1928, rendez-vous des artistes et écrivains, des gentlemen et des aventuriers, Le Royal Monceau – Raffles Paris incarne depuis toujours ce je-ne-sais-quoi parisien. Spontané, cultivé, audacieux : l'effervescence permanente de création et d'émotion qui y règne, attire les voyageurs en quête de vie à la française.Ayant rouvert en 2010 comme l'hôtel de luxe le plus artistique de Paris, après une transformation complète de 2 ans par le designer Philippe Starck, c'est en 2013 que l'hôtel reçoit la distinction \"Palace\". Composé de 149 chambres et suites prestigieuses, dont 3 Suites Présidentielles, l'hôtel se situe à quelques minutes de l'Arc de Triomphe et des Champs-Élysées. Au Royal Monceau – Raffles Paris, l'Art est omniprésent, avec un service exclusif d'Art Concierge, une Librairie des Arts, une galerie d'art, un cinéma privé de 99 places et également une collection privée d'oeuvres d'art.L'offre culinaire est elle aussi portée par l'esprit de créativité qui anime tout l'hôtel, de la partition sucrée du Chef et entrepreneur Yazid Ichemrahen, à l'effervescence du “Bar Long” jusqu'aux trois restaurants : “Matsuhisa Paris” dédié à la gastronomie péruvo-japonaise par l'illustre Chef Nobu et “Il Carpaccio”, restaurant étoilé aux notes italiennes en collaboration avec la famille Da Vittorio. ne pas manquer : les petits déjeuners et les brunchs d'exception du restaurant “La Cuisine”. Le Raffles Spa & Wellness et sa piscine spectaculaire baignée de lumière naturelle est quant à lui un véritable havre de paix où l'on aime se perdre, pour mieux se retrouver. Le/la Stagiaire Guest Relation joue un rôle central au sein de nos équipes et assiste les différents services au niveau opérationnel. Il/elle s’assure que les standards produits et qualité du Royal Monceau – Raffles Paris sont mis en place et respectés dans les différents services afin de satisfaire la clientèle. Dans ce cadre, le/la Stagiaire Guest Relation : Représente avec exemplarité la Direction auprès de la clientèle et des différents services. S’assure de la satisfaction des clients à travers les attentions promulguées par les différents services d’exploitation. Communique, anticipe et coordonne avec les différents services sur l’activité journalière : VIPs, clients habitués, événement banquet, commercial et presse, groupe, etc. Vérifie l’attribution des produits d’accueils et de la bonne application des programmes de fidélité : VIP, clients habitués, direction. Organise et suit le séjour des clients en relation avec les différents services de l’établissement. Prépare les arrivées des VIPs et transmet les demandes aux services concernés. Vérifie que toutes les demandes clients soient satisfaites avec efficacité. S’assure que les clients reçoivent un service personnalisé et sans attente. S’assure que les Cardex clients soient à jour : demandes, réserves, restaurants préférés. S’assure que les standards de grooming, d’accueil et de service sont respectés. Participe aux briefings quotidiens et informe les différents services. Prépare les mots d’accueil personnalisés à mettre en chambre. S’applique à fidéliser la clientèle par un service attentif, rapide et personnalisé. Répond aux plaintes clients par une écoute active, une coordination des différents services, une communication claire et apaisante auprès du client sur la solution apportée afin de s’assurer de son entière satisfaction. Met en place les solutions nécessaires, en accord avec la direction, pour pallier les problèmes clients. Fait la promotion des Hotels Raffles sur les autres destinations auprès des clients. Vérifie les factures des clients avant leur départ. Assiste les différents services selon les besoins opérationnels. S’assure de la propreté et de l’organisation des parties communes de l’établissement. Contrôle les déductions clients et procède à leur validation avec le/la Responsable du service. Entretient une étroite communication avec les équipes des Relations Clientèle afin de garantir un suivi efficace des dossiers, à la coordination des membres de l’équipe et des différentes requêtes courantes. Vérifie les chambres des VIPs en veillant à la propreté, à la présence des produits d’accueil et à la prise en compte des demandes particulières. Maîtrise toutes les procédures de sécurité, d’urgence et d’évacuation de l’entreprise.Ce descriptif de poste est non exhaustif. Le titulaire peut être amené ",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Project Management / Guest Relations",
-      "match_score": 75,
-      "match_summary": "候选人具备出色的跨部门沟通、客户需求挖掘、项目统筹与多线程跟进能力（如CGN展会接待、OSS客户谈判看板、NUS谈判行为学研究），契合高端酒店Guest Relation岗位对服务质量、VIP统筹及跨部门协调的要求；短板在于缺少直接的高端酒店运营经历。",
-      "strengths": [
-        "优秀的跨部门协同与多渠道沟通能力，曾成功统筹协调多方资源并推进国际客户关系",
-        "出色的客户需求洞察与精细化跟进追踪能力（擅长搭建结构化跟进看板及VIP接待统筹）",
-        "具备法国本地大型展会与高端商业环境的实战经验，抗压能力强，注重服务标准化"
-      ],
-      "matched_keywords": [
-        "Guest Relation",
-        "Coordination",
-        "Service",
-        "VIP",
-        "Communication",
-        "Suivi"
-      ],
-      "missing_keywords": [
-        "Hôtellerie de luxe",
-        "Palace",
-        "Cardex"
-      ],
-      "tailored_headline": "Stage Assistant Guest Relation / Gestion de Projet (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & coordination de projets",
-          "bullets": [
-            "Représentation de la marque sur site lors du salon EnerGaïa, accueil et coordination des interactions avec des partenaires clés et VIPs avec rigueur et sens du service.",
-            "Coordination de réunions transverses entre services (commercial, technique, marketing) pour assurer la fluidité des processus et la satisfaction des exigences clients.",
-            "Suivi rigoureux de dossiers clients internationaux et gestion des communications pour garantir un service personnalisé et de haute qualité."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing & relation client",
-          "bullets": [
-            "Identification et segmentation précise des profils clients pour adapter les offres et garantir une communication personnalisée.",
-            "Mise en place d'outils de suivi et d'analyse des retours clients afin d'améliorer en continu la qualité de service et la satisfaction."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en suivi commercial & relation client",
-          "bullets": [
-            "Création d'un outil structuré de suivi des relations et négociations clients sur Excel (profils, comptes rendus, demandes spécifiques) assurant un suivi sans faille.",
-            "Gestion personnalisée des comptes et des demandes entrantes pour garantir une attention rapide, adaptée et un haut niveau de satisfaction."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": false,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": [
-            "Analyse quantitative et qualitative de l'élasticité prix et construction d'un modèle de pricing B2B data-driven pour optimiser la rentabilité par segment.",
-            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers afin de fluidifier le reporting et la prise de décision."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": [
-            "Analyse approfondie des moteurs décisionnels et des attentes des parties prenantes afin d'optimiser la communication relationnelle et de structurer des solutions sur mesure."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-26T07:51:33.908Z"
-    },
-    {
-      "id": "2536661234",
-      "title": "Stage Administratif Cuisine (4 à 6 mois) (H/F)",
-      "company": "Keen",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-administratif-cuisine-4-%C3%A0-6-mois-h-f-at-keen-4505270112",
-      "posted_at": "2026-12-25T18:31:12",
-      "employment_type": "INTERN",
-      "description": "Sofitel Paris Arc de Triomphe is hiring through Hosco in Paris. Situé à quelques pas des Champs-Elysées, des haut-lieux de la culture et de la Mode, l’hôtel Sofitel Paris Arc de Triomphe invite à ressentir chaque vibration de l’effervescence parisienne. Dans un design élégant et intemporel, l’hôtel accueille une clientèle française et internationale dans ses 124 chambres et Suites, son restaurant Envies, le Bar Sorsi ou ses 5 salons privés.Depuis plusieurs années, l’hôtel est engagé dans une démarche responsable, récompensée par les labels Clef Verte, Tourisme & Handicap et Ecotable, démarche que l’hôtel Sofitel Paris Arc de Triomphe conduit également auprès de ses collaborateurs Heartists pour le bien-être et l’épanouissement de tous. Nous recherchons notre Stagiaire Administratif Cuisine pour une durée de 4 à 6 mois. Encadré(e) par notre Chef de cuisine vos missions seront :Réalisation des fiches techniques du service de la cuisineContrôle et suivi des démarches HACCP (Hazard Analysis Critical Control Point)Aider le chef de Cuisine dans la réalisation des tâches administratives (gestion des commandes, réalisation des plannings, CV du personnel…) Bac+2 en Cuisine/Hôtellerie/Tourisme/commerceBonne aisance relationnelle, un esprit d’équipe et un bon sens de l'organisationExcellente maîtrise du pack officeConvention de stage obligatoire Indemnité nourritureRemboursement à hauteur de 100% du titre de transport parisienUniforme fourni et entretenuTravail en journée (pas de coupure)2 jours de repos consécutifs dans la semaine Please see the full vacancy for the benefits offered by Sofitel Paris Arc de Triomphe.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Project Management / Administrative / Cost Control",
-      "match_score": 68,
-      "match_summary": "候选人具备优秀的项目管理、数据分析和行政支持能力（Excel看板与跨部门统筹），符合该岗位对组织协调和Office软件的要求，但缺乏直接的餐饮厨房行政（HACCP与厨房账务）垂直背景。",
-      "strengths": [
-        "精通 Excel 与数据分析及行政统筹，完美契合餐饮管理与报表盘点需求",
-        "具备出色的跨部门沟通与组织协调能力，能够高效协助主厨完成行政管理任务"
-      ],
-      "matched_keywords": [
-        "tâches administratives",
-        "gestion des commandes",
-        "tableaux",
-        "Pack Office",
-        "organisation",
-        "Convention de stage",
-        "Paris"
-      ],
-      "missing_keywords": [
-        "HACCP",
-        "Cuisine",
-        "Fiches techniques",
-        "Hôtellerie-Restauration"
-      ],
-      "tailored_headline": "Stage Assistant Administratif & Gestion de Projet (4-6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en gestion de projet & coordination administrative",
-          "bullets": [
-            "Coordination de réunions transverses avec 3 fournisseurs pour structurer les grilles tarifaires, le suivi des commandes et les conditions contractuelles.",
-            "Constitution, suivi et analyse rigoureuse de bases de données opérationnelles et financières (186 entreprises) pour optimiser les processus de reporting.",
-            "Gestion rigoureuse des dossiers documentaires et des flux d'information dans le respect des délais et des procédures de conformité."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire en support marketing & outils de suivi",
-          "bullets": [
-            "Conception de tableaux de bord sur Excel pour le suivi des performances, des plannings et des indicateurs d'activité.",
-            "Rédaction de supports administratifs, de présentation et de communication interne/externe avec un grand sens de l'organisation."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en support opérationnel & suivi de processus",
-          "bullets": [
-            "Création d'un outil structuré sur Excel pour le suivi rigoureux des plannings, des comptes rendus et des flux de données opérationnelles.",
-            "Classement, centralisation et mise à jour des dossiers administratifs et des indicateurs de suivi de performance."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Dashboard de Pilotage & Tableaux de Suivi (EDHEC & EY)",
-          "bullets": [
-            "Conception d'un dashboard automatisé sur Excel pour centraliser les KPIs de gestion et fluidifier le reporting administratif.",
-            "Optimisation des processus de contrôle, des flux de données et des outils d'aide à la décision (Projet certifié \"Excellent\")."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": [
-            "Analyse des processus opérationnels et structuration de méthodes de coordination inter-parties."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-26T07:51:33.908Z"
-    },
-    {
-      "id": "2536637285",
-      "title": "Réceptionniste - Stagiaire (H/F/X)",
-      "company": "Keen",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/r%C3%A9ceptionniste-stagiaire-h-f-x-at-keen-4505255851",
-      "posted_at": "2026-12-25T18:31:06",
-      "employment_type": "INTERN",
-      "description": "Maison Delano Paris is hiring through Hosco in Paris. Maison Delano Paris marque une nouvelle étape dans l'histoire de la marque Delano. Né à Miami en 1995, le concept iconique Delano s'est réinventé en 2023 au cœur du Faubourg Saint-Honoré, l'un des quartiers les plus prestigieux de Paris.Installé dans un magnifique hôtel particulier du XVIIIᵉ siècle, Maison Delano Paris allie avec élégance l'héritage de l'architecture parisienne à un design contemporain signé Lazaro Rosa-Violán. Avec ses 56 chambres et suites, son Delano Café, son Delano Bar et sa vaste cour intérieure, l'hôtel offre un cadre intimiste où sophistication, convivialité et authenticité se rencontrent.Depuis 2025, le Delano Café, dirigé par le Chef Paolo Minelli, célèbre une cuisine méditerranéenne inspirée de ses origines italiennes, élaborée au rythme des saisons et récompensée par deux macarons Écotable.Au-delà du lieu, Maison Delano Paris est avant tout une aventure humaine. Nous cultivons un environnement où l'excellence s'accompagne de simplicité, où chaque collaborateur est encouragé à prendre des initiatives, à développer ses compétences et à contribuer pleinement à l'expérience unique que nous offrons à nos hôtes.Nous plaçons l'humain au cœur de notre projet, avec une forte culture de bienveillance, de collaboration, d'excellence et de développement des talents. Rejoindre Maison Delano Paris, c'est intégrer une équipe passionnée et ambitieuse, tout en bénéficiant des nombreuses opportunités d'évolution offertes par Ennismore. Maison Delano Paris recrute un Stagiaire en Réception (H/F)Rejoindre Maison Delano Paris, c’est intégrer une équipe au sein d’une Maison 5 étoiles à taille humaine, où le savoir-faire, l’attention aux détails et l’expérience de nos clients sont au cœur de notre quotidien.Accompagné(e) par notre équipe de réception, vous découvrirez les métiers de l’accueil et développerez vos compétences dans un environnement exigeant et formateur.Vos principales missionsParticiper à l’accueil des clients et aux formalités d’arrivée et de départ.Accompagner les clients tout au long de leur séjour et répondre à leurs demandes.Participer au traitement des appels, des e-mails et des réservations.Contribuer à la préparation des arrivées et au suivi des dossiers clients.Découvrir les procédures de facturation et d’encaissement sous la supervision de l’équipe.Collaborer avec les différents services pour assurer un séjour fluide et personnalisé.Veiller à la bonne présentation de la réception et au respect des standards de la Maison. Vous préparez une formation en hôtellerie, tourisme ou accueil et recherchez un stage conventionné.Vous maîtrisez le français et l’anglais ; une autre langue est un atout.Vous avez le sens du service et appréciez le contact avec une clientèle internationale.Vous faites preuve de curiosité, de rigueur et d’esprit d’équipe.Vous avez envie d’apprendre et de découvrir les standards de l’hôtellerie 5 étoiles. Ce que nous vous proposonsUne immersion au sein d’une Maison 5 étoiles au cœur de Paris.Un accompagnement au quotidien par une équipe expérimentée.Une expérience concrète pour développer vos compétences en réception et en relation client.Vous souhaitez mettre votre enthousiasme, votre sens de l’accueil et votre envie d’apprendre au service d’une expérience client d’exception ? Nous serions ravis de vous rencontrer. Please see the full vacancy for the benefits offered by Maison Delano Paris.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Hospitality / Customer Relations",
-      "match_score": 68,
-      "match_summary": "候选人具备优秀的多语种沟通能力（中英法三语）及出色的客户关系管理经验。由于该岗位为5星级酒店前台接待（Réceptionniste），候选人商科背景及商务拓展经历在客户接待与精细化服务上有相通性，但缺乏直接的酒店运营和酒店管理专业背景。",
-      "strengths": [
-        "出色的多语种沟通能力：具备法语工作能力（B2）与流利英语（C1），完美契合国际化客户接待需求。",
-        "严谨的客户跟进与档案管理经验：在 OSS 与平台实习中具备卓越的 Excel 客户跟进追踪与结构化沟通能力。"
-      ],
-      "matched_keywords": [
-        "accueil",
-        "clients",
-        "relation client",
-        "français",
-        "anglais",
-        "travail d'équipe",
-        "rigueur",
-        "suivi des dossiers"
-      ],
-      "missing_keywords": [
-        "hôtellerie 5 étoiles",
-        "facturation et encaissement",
-        "réservations",
-        "Opéra / Micros (PMS)"
-      ],
-      "tailored_headline": "Stage Réception & Relation Client / Business Development (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en relation client & développement commercial",
-          "bullets": [
-            "Accueil et interaction directe avec une clientèle internationale de haut niveau lors d'événements B2B (salon EnerGaïa), démontrant un grand sens du service et une excellente présentation.",
-            "Coordination rigoureuse de réunions transverses et gestion des communications clients avec un suivi personnalisé des dossiers et des accords contractuels."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing & accueil",
-          "bullets": [
-            "Accueil et écoute active des besoins des étudiants internationaux, assurant un conseil personnalisé et la gestion des demandes de consultation.",
-            "Création de supports de communication ciblés et suivi qualitatif des interactions sur un tableau de bord dédié."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en relation client & suivi commercial",
-          "bullets": [
-            "Création d'un outil structuré de suivi des dossiers et des interactions clients sur Excel, assurant un suivi rigoureux sans perte d'information.",
-            "Gestion personnalisée des comptes et des demandes institutionnelles, garantissant un service attentif et axé sur la satisfaction client."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": false,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
-          "bullets": []
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": [
-            "Étude approfondie des dynamiques relationnelles et des moteurs décisionnels pour optimiser l'écoute active et la qualité de la communication interpersonnelle."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-26T07:51:33.908Z"
-    },
-    {
-      "id": "2536661463",
-      "title": "Stage Ressources Humaines (à partir de février 2027 - 6 mois) (H/F)",
-      "company": "Keen",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-ressources-humaines-%C3%A0-partir-de-f%C3%A9vrier-2027-6-mois-h-f-at-keen-4505252975",
-      "posted_at": "2026-12-25T18:27:13",
-      "employment_type": "INTERN",
-      "description": "Sofitel Paris Arc de Triomphe is hiring through Hosco in Paris. Situé à quelques pas des Champs-Elysées, des haut-lieux de la culture et de la Mode, l’hôtel Sofitel Paris Arc de Triomphe invite à ressentir chaque vibration de l’effervescence parisienne. Dans un design élégant et intemporel, l’hôtel accueille une clientèle française et internationale dans ses 124 chambres et Suites, son restaurant Envies, le Bar Sorsi ou ses 5 salons privés.Depuis plusieurs années, l’hôtel est engagé dans une démarche responsable, récompensée par les labels Clef Verte, Tourisme & Handicap et Ecotable, démarche que l’hôtel Sofitel Paris Arc de Triomphe conduit également auprès de ses collaborateurs Heartists pour le bien-être et l’épanouissement de tous. Nous recherchons notre futur(e) stagiaire en Ressources Humaines pour 6 mois. Vos missions seront les suivantes : Sur le pôle administration du personnel :Gestion administrative : Rédaction des contrats de travail et avenants, de courriers et attestations ;Accueil des nouveaux collaborateurs et préparation du dossier d’entrée et des formalités d’embauche (recueil des documents personnels, DPAE, création de badge, etc.) ;Vérification des titres de séjour ;Suivi du process de départ ;Gestion des vestiaires ;Suivi des visites médicales.Sur le pôle recrutement/formation :Aide pour la diffusion des offres d’emploi sur les sites dédiés, pour la pré sélection des candidats et la préqualification téléphonique, réponse aux candidatures reçues ;Participation à l’organisation des formations et évènements internes ;Communication interne ;Relations école et visites d'école et forums. Actuellement en BAC +3/4 (université ou école de commerce/hôtelière) spécialisation RH, vous êtes reconnu(e) pour vos capacités relationnelles, votre rigueur, votre organisation et votre souci du respect de la confidentialité.Vous avez une excellente expression orale et écrite.Vous maitrisez le Pack office Travailler dans une équipe CHALEUREUSE et ENTHOUSIASTE qui saura vous accompagner au long de votre stageOccuper un poste enrichissant et valorisant par sa polyvalenceIndemnité nourriture mensuelle en fonction de la législation en vigueurRestaurant du personnel FoodlesPrise en charge à hauteur de 100% du Pass NavigoUniforme fourni et entretenu2 jours de repos consécutifs dans la semaineParticipation aux différents évènements internes Please see the full vacancy for the benefits offered by Sofitel Paris Arc de Triomphe.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Human Resources / Project Management",
-      "match_score": 68,
-      "match_summary": "候选人具备出色的跨部门沟通、项目管理与行政数据处理能力（EDHEC背景及丰富实习经验），能够勝任该HR实习中的招聘与院校关系板块，但缺乏直接的纯HR人事行政（Paie/DPAE）全职经验。",
-      "strengths": [
-        "EDHEC商科背景，具备优秀的人际交往、组织协调与跨部门沟通能力",
-        "拥有过往市场推广与B2B跟进经验，契合JD中对招聘甄选、院校关系及内部活动的诉求",
-        "严谨的行政追踪与数据处理习惯（如Excel档案及客户追踪表），契合人事行政要求"
-      ],
-      "matched_keywords": [
-        "Stage",
-        "Paris",
-        "6 mois",
-        "Recrutement",
-        "Relations école",
-        "Communication interne",
-        "Pack office",
-        "Organisation"
-      ],
-      "missing_keywords": [
-        "Administration du personnel",
-        "DPAE",
-        "Gestion des contrats de travail",
-        "Visites médicales"
-      ],
-      "tailored_headline": "Stage Ressources Humaines / Gestion de Projet / Relations École (6 mois) | Disponible dès février 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & gestion de projet",
-          "bullets": [
-            "Coordination de réunions transverses et de projets multi-services (commercial, technique, marketing), garantissant le respect des process et la fluidité de la communication interne.",
-            "Gestion rigoureuse de la documentation contractuelle et des dossiers de partenariat (contrats, accords-cadres, NDA) avec un grand souci du détail et de la confidentialité."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire en marketing & coordination d'événements",
-          "bullets": [
-            "Participation active à l'organisation d'événements ciblés et à la promotion de programmes auprès des étudiants, développant de solides compétences relationnelles et de communication.",
-            "Conception de supports de communication et suivi quantitatif des actions via tableau de bord pour optimiser l'engagement des publics."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en support opérationnel & gestion des relations",
-          "bullets": [
-            "Création d'un outil structuré de suivi des contacts et des dossiers sur Excel, garantissant une rigueur organisationnelle absolue et un suivi sans faille des interactions.",
-            "Gestion des comptes institutionnels et accueil des nouveaux interlocuteurs, démontrant une excellente expression écrite et orale ainsi qu'un grand sens du service."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": false,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
-          "bullets": []
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation (NUS)",
-          "bullets": [
-            "Analyse approfondie des dynamiques relationnelles et des leviers de communication interpersonnelle pour structurer des approches de collaboration gagnant-gagnant."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-26T07:51:33.908Z"
+      "fetched_at": "2026-12-27T07:50:23.803Z"
     }
   ]
 }
