@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T07:50:59.290Z",
-  "total_jobs": 175,
+  "updated_at": "2026-12-28T08:27:58.956Z",
+  "total_jobs": 179,
   "jobs": [
     {
       "id": "2530170169",
@@ -5172,6 +5172,172 @@
       "fetched_at": "2026-12-27T07:50:23.803Z"
     },
     {
+      "id": "2538536721",
+      "title": "Stage Marketing Digital & CRM",
+      "company": "Totemia",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-marketing-digital-crm-at-totemia-4504736125",
+      "posted_at": "2026-12-27T07:00:46",
+      "employment_type": "INTERN",
+      "description": "Rejoins Totemia, une startup en pleine croissance qui accompagne les familles dans le choix de colonies de vacances et de séjours linguistiques pour les 4–17 ans. Au sein d’une équipe à taille humaine, tu participeras à la préparation de notre principale saison commerciale : les vacances d’été. Campagnes emailing, Instagram, coordination avec notre graphiste et suivi des performances : tu suivras des projets concrets, de leur préparation jusqu’aux résultats. Nous recherchons une personne organisée, curieuse et force de proposition, avec une première expérience en marketing digital. Tu bénéficieras d’un accompagnement régulier et de responsabilités progressives pour approfondir tes compétences. Tes missions 1. CRM & emailing Préparer et tenir le planning des newsletters selon les temps forts commerciaux. Sélectionner les séjours à mettre en avant et préparer les briefs pour notre graphiste. Intégrer les contenus, segmenter les audiences, paramétrer et tester les campagnes avant leur envoi après validation. Suivre les performances et proposer des tests pour améliorer les résultats. Surveiller les désinscriptions et les erreurs de distribution, et signaler les anomalies au référent. 2. Réseaux sociaux : Instagram Préparer le calendrier éditorial : posts, reels et stories. Proposer des sujets et coordonner leur production avec notre graphiste. Programmer les publications et animer la communauté, en lien avec le service client. Participer à la mise en place de partenariats et de jeux concours, sous validation du référent. Suivre les performances et identifier les contenus qui fonctionnent. 3. Coordination des contenus & image de marque Tous les contenus sont produits par notre graphiste. Ton rôle sera de : Rédiger les briefs : objectif, cible, message et format. Suivre la production, les délais et les ajustements nécessaires. Vérifier les informations et la qualité des contenus avant diffusion. Veiller au respect de la charte éditoriale et visuelle de Totemia sur les supports destinés aux familles comme aux professionnels. 4. Suivi SEA & SEO Participer aux échanges avec notre agence publicitaire et transmettre les priorités commerciales définies avec l’équipe. Préparer un reporting simple des résultats et des budgets publicitaires. Suivre les performances SEO via notre outil et alerter le référent en cas de dégradation des indicateurs. La gestion des campagnes publicitaires est assurée par l’agence. Les décisions budgétaires restent à la charge du référent. Profil recherché Étudiant·e Bac+4/5 en école de commerce, communication ou marketing, en stage conventionné de césure ou de fin d’études. Une première expérience concrète en marketing digital, notamment en emailing ou en gestion de réseaux sociaux. Une très bonne expression écrite en français et une attention particulière aux détails. Une première utilisation d’un outil d’emailing : Brevo, Klaviyo, Mailchimp ou équivalent. Une bonne compréhension d’Instagram et de ses formats professionnels. De la rigueur, de l’organisation et un intérêt pour l’analyse des performances. Le sens de l’initiative, avec la capacité à demander une validation et à signaler un blocage.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Marketing",
+      "match_score": 92,
+      "match_summary": "候选人高度匹配 Totemia 的数字营销与 CRM 实习岗位。其过往在市场部实习中的受众细分、文案策划、数据看板追踪及社媒推广经验与 JD 需求完美契合，且 EDHEC 商科背景与法语流利度完全满足硬性条件。",
+      "strengths": [
+        "拥有扎实的市场营销实习背景（受众细分、文案策划、转化数据看板追踪）",
+        "具备出色的组织协调与内容把关能力（跨部门沟通、视觉与文案物料审核）",
+        "EDHEC 商科背景，具备优秀的数据分析意识与法语书面表达能力"
+      ],
+      "matched_keywords": [
+        "marketing digital",
+        "emailing",
+        "réseaux sociaux",
+        "Instagram",
+        "segmentation des audiences",
+        "analyse des performances",
+        "rigueur",
+        "organisation"
+      ],
+      "missing_keywords": [
+        "Brevo",
+        "Klaviyo",
+        "SEO",
+        "SEA"
+      ],
+      "tailored_headline": "Stage Marketing Digital & CRM (6 mois) | EDHEC PGE (Année de césure) · Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & marketing",
+          "bullets": [
+            "Coordination de la production de 18 présentations vidéo et supports de communication (300 à 1 000 vues par support), en veillant au respect de la qualité et de la ligne éditoriale.",
+            "Participation à l'organisation de campagnes de prospection et de communication B2B au salon EnerGaïa, en assurant le suivi des performances et l'analyse des retombées."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing",
+          "bullets": [
+            "Réalisation d'études de marché cible et segmentation des audiences (5 segments prioritaires) pour optimiser les campagnes promotionnelles et l'expérience utilisateur.",
+            "Conception de contenus ciblés et de supports de présentation visuels, et suivi des conversions via un tableau de bord dédié (générant 74 visites qualifiées et 11 demandes de consultation)."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & suivi CRM",
+          "bullets": [
+            "Création d'un outil structuré de suivi des interactions et des campagnes sur Excel (profils, historiques de contact, relances), assurant une gestion rigoureuse du pipeline CRM sans perte de leads.",
+            "Segmentation des prospects par besoins et gestion des comptes institutionnels avec création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et l'engagement."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers afin de fluidifier le reporting et le suivi des performances (Projet certifié \"Excellent\").",
+            "Analyse quantitative et qualitative pour optimiser la stratégie de ciblage par segment et structurer des reportings orientés data-driven."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des moteurs décisionnels et des critères de ciblage pour structurer des propositions adaptées aux différentes parties prenantes."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-28T08:27:34.619Z"
+    },
+    {
+      "id": "2538684946",
+      "title": "Stage - Chargé(e) d’avant-vente & Sales Operations B2B (6 mois)",
+      "company": "Beev | Certified B Corp",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-charg%C3%A9-e-d%E2%80%99avant-vente-sales-operations-b2b-6-mois-at-beev-certified-b-corp-4504068986",
+      "posted_at": "2026-12-21T22:36:34",
+      "employment_type": "INTERN",
+      "description": "À propos de Beev Chez Beev, nous sommes un acteur clé de la transition vers la mobilité électrique pour les entreprises. Notre accompagnement est complet : solutions de leasing pour véhicules électriques, installation de bornes de recharge (sur site ou à domicile pour les collaborateurs), et outils de pilotage pour optimiser les flottes et infrastructures. Notre plateforme en ligne et notre équipe dédiée simplifient chaque étape de ce processus. Dans un secteur en pleine expansion, nous recherchons un(e) stagiaire pour un poste essentiel, qui sera formé(e) à la gestion administrative des devis et des offres commerciales. Ce rôle permet à nos commerciaux de se concentrer pleinement sur la relation client. Le rôle 🚀 Stage – Chargé(e) d’avant-vente & Sales Operations B2B 🌍 À propos du poste Rejoins notre équipe Sales B2B au cœur d’un secteur en pleine croissance : la mobilité électrique. Tu joueras un rôle clé dans le cycle de vente en étant le lien entre les équipes commerciales, techniques et nos clients professionnels. Ton objectif ? Transformer les besoins clients en propositions concrètes, claires et performantes. 🎯 Tes missions 🔧 Avant-vente & chiffrage Échanger avec nos clients B2B pour comprendre leurs besoins Dimensionner les installations de bornes de recharge Réaliser des chiffrages précis et adaptés 💼 Création & gestion des offres Produire des devis en collaboration avec les équipes Sales et Technique Mettre à jour les offres dans nos outils (CRM, tableurs, etc.) Garantir la fiabilité et la clarté des propositions 📈 Suivi commercial & closing Envoyer les propositions commerciales aux clients Assurer les relances et suivre les opportunités Adapter les offres selon les retours clients jusqu’à la signature 🧩 Organisation & process Structurer et organiser les documents commerciaux Améliorer les process internes pour gagner en efficacité Assurer une traçabilité claire de chaque opportunité 🌱 Ce que tu vas apprendre Maîtriser l’ensemble du cycle de vente B2B, de la demande au closing Développer une double compétence commerciale et technique Utiliser des outils professionnels (CRM, outils de chiffrage, etc.) Comprendre un secteur innovant : la mobilité électrique Gagner rapidement en autonomie sur des projets concrets 🔥 Pourquoi ce stage est intéressant Un rôle clé et transverse (tu travailles avec tout le monde) Une vraie montée en compétences (pas un stage “exécution”) Un poste à impact direct sur le chiffre d’affaires Un environnement dynamique où tes idées d’amélioration sont valorisées 👀 Profil recherché Intérêt pour le commerce B2B et/ou les sujets techniques À l’aise avec les chiffres et les outils (Excel, CRM…) Bon relationnel et sens de l’organisation Esprit analytique et rigoureux Envie d’apprendre vite et de prendre des responsabilités Le profil idéal 👀 Profil recherché Intérêt pour le commerce B2B et/ou les sujets techniques À l’aise avec les chiffres et les outils (Excel, CRM…) Bon relationnel et sens de l’organisation Esprit analytique et rigoureux Envie d’apprendre vite et de prendre des responsabilités Déroulement des entretiens Premier entretien téléphonique ou visio. (15min) Entretien avec le responsable de stage en visio. (45min) Culture fit, entretien avec l’équipe en présentiel. Modalités Type de Contrat : Stage de 6 mois.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Sales Operations / Business Development",
+      "match_score": 92,
+      "match_summary": "候选人在CGN实习中具备优秀的B2B开拓与跨部门协调能力，EasySales项目具有极强的定价与数据分析契合度，完美匹配Beev的avant-vente与sales operations岗位需求。",
+      "strengths": [
+        "具备扎实的B2B商务拓展与客户关系管理经验（CGN、Oss机构）",
+        "精通Excel数据分析、定价模型设计及自动化仪表盘搭建（EasySales项目）",
+        "具备出色的跨部门沟通与商务报价协同能力"
+      ],
+      "matched_keywords": [
+        "B2B",
+        "chiffrages",
+        "devis",
+        "offres commerciales",
+        "CRM",
+        "Excel",
+        "suivi commercial"
+      ],
+      "missing_keywords": [
+        "bornes de recharge",
+        "mobilité électrique"
+      ],
+      "tailored_headline": "Stage Business Development / Sales Operations & Avant-Vente (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & sales operations",
+          "bullets": [
+            "Coordination de réunions transverses avec 3 fournisseurs pour structurer les grilles tarifaires, les chiffrages précis et les conditions commerciales des équipements énergétiques.",
+            "Prospection B2B et qualification des besoins clients lors du salon EnerGaïa, assurant le suivi des opportunités et la transmission de propositions adaptées.",
+            "Suivi et négociation de 3 partenariats internationaux (1 contrat signé, 2 en cours de revue), garantissant la traçabilité et la conformité administrative des accords."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing & opérations commerciales",
+          "bullets": [
+            "Réalisation d'études de marché ciblées et d'analyses de segmentation pour identifier les besoins prioritaires des clients et optimiser l'offre de service.",
+            "Suivi des conversions et des performances commerciales via un tableau de bord dédié, générant 74 visites qualifiées et 11 demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en suivi commercial & relation client",
+          "bullets": [
+            "Création d'un outil structuré de suivi des négociations et des devis sur Excel (profils clients, comptes rendus, relances), assurant une traçabilité claire des opportunités.",
+            "Segmentation des prospects par besoins spécifiques et gestion des comptes pour améliorer l'efficacité des relances et le taux de conversion commerciale."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Construction d'un modèle de pricing B2B data-driven et analyse des chiffrages pour optimiser la rentabilité par segment et fiabiliser les propositions commerciales.",
+            "Conception d'un Dashboard automatisé sur Excel pour suivre les KPIs commerciaux et structurer les processus de chiffrage et de reporting."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des moteurs décisionnels dans les négociations B2B pour structurer des propositions à valeur partagée et des accords gagnant-gagnant."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-28T08:27:34.619Z"
+    },
+    {
       "id": "2524574488",
       "title": "Alternant(e) Social Media & Création de contenu (H/F)",
       "company": "Osly Solutions",
@@ -8780,6 +8946,171 @@
         }
       ],
       "fetched_at": "2026-12-25T08:03:24.589Z"
+    },
+    {
+      "id": "2538941777",
+      "title": "Stage -  Rédaction, communication, veille",
+      "company": "Newsendip",
+      "location": "Fresnes, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-r%C3%A9daction-communication-veille-at-newsendip-4506662461",
+      "posted_at": "2026-12-27T22:38:55",
+      "employment_type": "INTERN",
+      "description": "Newsendip recrute un(e) stagiaire à partir de fin janvier 2026 pour une durée de 4 à 6 mois. À propos de Newsendip Newsendip est une entreprise spécialisée dans la recherche, l’analyse et la diffusion d’informations à forte valeur ajoutée, avec un tropisme marqué pour les informations européennes et internationales. L'entreprise possède un service de presse en ligne d’actualités internationales et une activité d'agence éditoriale. Cette dernière accompagne des organisations dans leurs besoins de recherche d’information, de rédaction et de production de contenus. L’activité de l’agence s’appuie sur des compétences issues du journalisme et intervient à différentes étapes de la chaîne de l’information : détection, analyse, rédaction et diffusion. Nous recherchons un(e) stagiaire qui pourra accompagner les travaux de l’agence pour différents clients institutionnels. Missions Vos principales missions seront de : Rédiger des articles, pages, newsletters, résumés, synthèses, posts pour les comptes de réseaux sociaux de clients de l’agence ; Effectuer une veille de l’actualité et des informations disponibles en sources ouvertes ; Identifier et suivre les actualités, études, publications, évolutions importantes et signaux faibles sur les thématiques cibles ; Sélectionner et hiérarchiser les informations en fonction de leur pertinence et les restituer selon le style éditorial attendu ; Rédiger des notes et rapports de synthèse ; Vous serez amené(e) à travailler sur des sujets liés aux politiques publiques, au management, à l’emploi et à la formation, à l’environnement, en France et à l’étranger. Newsendip est une petite structure entrepreneuriale, dans laquelle les collaborateurs peuvent être amenés à intervenir sur différentes étapes d'un projet. Le poste offre la possibilité de participer directement au développement des activités de l'entreprise, à l'expérimentation de nouvelles méthodes de travail et à l'évolution de ses outils. Profil recherché Nous recherchons une personne curieuse, rigoureuse, qui aime chercher, comprendre et écrire : Intérêt pour l'actualité française et internationale autour des enjeux économiques, sociaux et environnementaux ; À l'aise avec la recherche d'informations sur Internet et dans des sources spécialisées ; Rigoureux(se) ; Très bonnes capacités de rédaction en français ; Bon niveau d'anglais (lu) ; Une première expérience ou formation en journalisme, communication, veille, intelligence économique, analyse ou recherche d'information ; Une bonne aisance avec les outils numériques. Début du stage : janvier 2026 Durée : 4 à 6 mois Lieu : Paris 18e (Porte de Montmartre) Rémunération : gratification légale au taux de 15% du Plafond Horaire de la Sécurité Sociale. Pour candidater : envoyez un email à contact@newsendip.com dans lequel vous vous décrivez en quelques lignes et en y joignant votre CV.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Marketing",
+      "match_score": 88,
+      "match_summary": "该岗位属于内容创作、资讯 veille 与编辑传播方向。候选人具备扎实的法语专业背景、丰富的市场调研与视频/文案制作经验（中广核18份视频汇报、青协5类人群细分与推广内容），高度契合岗位要求。",
+      "strengths": [
+        "拥有法语专业文学学士学位，具备出色的法语书面表达与信息检索能力",
+        "在中广核实习期间制作了18份视频推介材料，具备极强的信息提炼与受众触达能力",
+        "具备扎实的市场分析、竞争情报 veille 与客户数据追踪经验"
+      ],
+      "matched_keywords": [
+        "rédaction",
+        "veille",
+        "recherche d'information",
+        "synthèse",
+        "analyse",
+        "communication",
+        "enjeux économiques"
+      ],
+      "missing_keywords": [
+        "journalisme",
+        "politiques publiques",
+        "newsletter"
+      ],
+      "tailored_headline": "Stagiaire Veille, Rédaction & Communication (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en communication, veille & développement commercial",
+          "bullets": [
+            "Réalisation d'une veille sectorielle et analyse financière/opérationnelle d'une base de 186 entreprises pour identifier des signaux faibles et opportunités d'investissement.",
+            "Production de 18 présentations vidéo de synthèse (300 à 1 000 vues) et coordination de supports de communication multicanaux.",
+            "Participation active aux actions de prospection et de restitution d'informations stratégiques lors de salons professionnels (EnerGaïa)."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing & communication",
+          "bullets": [
+            "Réalisation d'études de marché, d'analyses documentaires et identification de 5 segments cibles pour structurer des contenus adaptés.",
+            "Conception de supports de présentation, de contenus rédactionnels ciblés et de tableaux de bord de suivi des performances de communication."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & veille institutionnelle",
+          "bullets": [
+            "Création de contenus éditoriaux ciblés et gestion de comptes institutionnels pour renforcer la notoriété et l'engagement de la marque.",
+            "Mise en place d'outils de suivi structurés pour analyser l'efficacité des campagnes de communication et des flux d'information."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Analyse informationnelle & Stratégie de Négociation (NUS)",
+          "bullets": [
+            "Analyse approfondie de sources documentaires et de cas complexes pour structurer des notes de synthèse et des propositions argumentées."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-28T08:27:34.619Z"
+    },
+    {
+      "id": "2539180288",
+      "title": "Stagiaire Conception de contenus métier pour un assistant IA H/F",
+      "company": "Banque Populaire Rives de Paris",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stagiaire-conception-de-contenus-m%C3%A9tier-pour-un-assistant-ia-h-f-at-banque-populaire-rives-de-paris-4503107905",
+      "posted_at": "2026-12-21T21:33:12",
+      "employment_type": "INTERN",
+      "description": "Description de l'entreprise La Banque Populaire Rives de Paris : Proche et Engagée ! Implantée dans 7 départements d'Ile de France et dans l'Oise, la Banque Populaire Rives de Paris est présente à travers un réseau de 206 points de vente, et a la confiance de près de 734 000 clients dont 234 500 sociétaires. Rejoindre la Banque Populaire Rives de Paris c’est adhérer à une banque coopérative, proche et engagée dans la satisfaction de ses clients. C’est aussi intégrer une banque attentive à l’épanouissement professionnel de ses collaborateurs grâce à une politique RH qui met l’accent sur la formation et la mobilité interne. Bénéficiez des opportunités que peut vous offrir la Banque Populaire Rives de Paris, l'une des premières banques du Groupe BPCE (2e groupe bancaire français) en rejoignant nos 2900 collaborateurs ! Nous rayonnons sur les départements suivants : l'Oise, le Val d'Oise, la Seine Saint Denis, Paris, l'Essonne, les Hauts-de-Seine, le Val-de-Marne. Rejoignez un top employeur ! (Certification qui atteste des meilleures pratiques RH des entreprises.) Une opportunité unique vous attend 🚀🌍! Plus d’informations et de témoignages sur notre site recrutement Poste et missions Vous participerez à la conception et à la structuration des contenus portant sur les métiers suivants : Épargne monétaire Épargne financière Gestion de patrimoine et banque privée Vie du compte et des clients À ce titre, vous serez notamment amené(e) à : recueillir et analyser les procédures, supports et ressources documentaires disponibles ; échanger avec les experts métier afin de compléter ou de préciser les informations ; identifier les questions courantes des conseillers et les situations auxquelles l’assistant devra répondre ; rédiger des séquences claires, précises et pédagogiques, adaptées aux besoins des conseillers clientèle ; organiser les informations et vérifier leur cohérence avec les référentiels et pratiques en vigueur ; contribuer à l’amélioration des contenus à partir des relectures et retours des équipes; signaler les informations manquantes, ambiguës ou nécessitant une validation métier. Profil et compétences requises Vous préparez une formation supérieure en banque, finance, gestion de patrimoine, économie ou dans un domaine connexe. Vous manifestez un intérêt pour les métiers de la banque de détail et la transformation des pratiques par l’intelligence artificielle. Vous êtes reconnu(e) pour : vos qualités rédactionnelles et votre capacité à rendre des sujets accessibles ; votre rigueur dans l’analyse et la vérification de l’information ; votre esprit de synthèse et votre sens de l’organisation ; votre aisance relationnelle pour recueillir et structurer les connaissances d’interlocuteurs métier ; votre capacité à travailler en équipe et à intégrer les retours reçus. Une première connaissance des produits d’épargne et des services bancaires serait appréciée. Informations complémentaires sur le poste Durée : 4 à 6 mois, idéalement 6 mois Début souhaité : début mars Rattachement : responsable du département Clients comptes Lieu : Paris 13ème",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Finance / Project Management",
+      "match_score": 88,
+      "match_summary": "候选人的EDHEC金融与管理背景、财务报表分析能力以及跨部门沟通经验，与 Banque Populaire 的 AI 助手业务内容设计岗位高度契合，短板在于零售银行业务的具体产品运营经验较少。",
+      "strengths": [
+        "EDHEC管理学硕士背景，修读过财务报表分析与公司金融，具备扎实的金融与数据素养",
+        "出色的跨部门协调与知识结构化能力（如在CGN统筹多部门评估并梳理流程，在OSS搭建追踪表格）",
+        "严谨的分析与文字表达能力，善于将复杂信息转化为结构化、清晰的文案与演示内容"
+      ],
+      "matched_keywords": [
+        "banque",
+        "finance",
+        "gestion",
+        "analyse",
+        "procédure",
+        "communication",
+        "travail en équipe",
+        "rigueur"
+      ],
+      "missing_keywords": [
+        "épargne monétaire",
+        "épargne financière",
+        "banque de détail",
+        "conseillers clientèle"
+      ],
+      "tailored_headline": "Stagiaire Assistant Gestion de Projet & Documentation Métier / Finance (6 mois) | Disponible dès janvier 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & analyse financière",
+          "bullets": [
+            "Coordination de réunions transverses et recueil d'informations auprès de multiples départements (commercial, technique, marketing) pour structurer des processus et grilles documentaires.",
+            "Constitution et analyse rigoureuse de bases de données financières et opérationnelles complexes (186 entreprises) pour alimenter des supports de présentation clairs et pédagogiques.",
+            "Suivi et documentation de projets internationaux (contrats, accords-cadres et NDA) garantissant la conformité avec les procédures en vigueur."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing & structuration de contenus",
+          "bullets": [
+            "Analyse des besoins cibles et cartographie rigoureuse de ressources documentaires pour structurer des supports de présentation adaptés à chaque public.",
+            "Rédaction de contenus pédagogiques et ciblés, suivis via des tableaux de bord analytiques pour optimiser la clarté et l'efficacité des messages."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en suivi commercial & organisation de données",
+          "bullets": [
+            "Création d'outils de suivi structurés sur Excel (synthèses d'entretiens, profils et historiques) pour centraliser l'information et fluidifier le partage de connaissances.",
+            "Segmentation des besoins clients et gestion rigoureuse des comptes pour assurer une communication cohérente et de qualité."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Modélisation & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Analyse quantitative et qualitative rigoureuse et construction d'un modèle data-driven pour structurer des grilles d'évaluation et optimiser les processus B2B (Projet certifié 'Excellent').",
+            "Conception d'un dashboard automatisé synthétisant les indicateurs clés pour fluidifier le reporting et l'aide à la décision."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des moteurs décisionnels pour structurer des propositions documentées et formaliser des accords à forte valeur ajoutée."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-28T08:27:34.619Z"
     },
     {
       "id": "2533772772",
