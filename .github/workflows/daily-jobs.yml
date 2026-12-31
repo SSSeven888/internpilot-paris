@@ -33,7 +33,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           APIFY_ACTOR_ID: ${{ vars.APIFY_ACTOR_ID }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-          MIN_MATCH_SCORE: ${{ vars.MIN_MATCH_SCORE || '75' }}
+          MIN_MATCH_SCORE: ${{ vars.MIN_MATCH_SCORE || '65' }}
+          TOP_N_JOBS: ${{ vars.TOP_N_JOBS || '15' }}
+          MAX_JOBS_FETCH: ${{ vars.MAX_JOBS_FETCH || '30' }}
         run: node scripts/fetch-and-match.mjs
 
       - name: Commit updated jobs JSON
