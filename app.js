@@ -243,7 +243,7 @@ function bindNavigation() {
 
 /* ---------- Tab 1: Daily Paris Jobs ---------- */
 function bindJobsControls() {
-  ["job-search", "filter-lang", "filter-score", "filter-status"].forEach((id) => {
+  ["job-search", "filter-lang", "filter-score", "filter-start", "filter-status"].forEach((id) => {
     $(id).addEventListener("input", renderJobs);
     $(id).addEventListener("change", renderJobs);
   });
@@ -319,12 +319,14 @@ function renderJobs() {
   const q = $("job-search").value.trim().toLowerCase();
   const lang = $("filter-lang").value;
   const minScore = Number($("filter-score").value || 0);
+  const startFilter = $("filter-start")?.value || "all";
   const status = $("filter-status").value;
 
   const filtered = state.jobs.filter((job) => {
     const flags = state.jobFlags[job.id] || {};
     if (lang !== "all" && job.language !== lang) return false;
     if ((job.match_score || 0) < minScore) return false;
+    if (startFilter === "exact" && job.start_date_match !== "exact") return false;
     if (status === "saved" && !flags.saved) return false;
     if (status === "applied" && !flags.applied) return false;
     if (status === "new" && flags.applied) return false;
@@ -378,6 +380,11 @@ function renderJobs() {
 
           <div class="tag-row">
             <span class="pill pill-lang">${escapeHtml((job.language || "en").toUpperCase())}</span>
+            ${
+              job.start_date_label
+                ? `<span class="pill ${job.start_date_match === "exact" ? "pill-matched" : ""}">📅 ${escapeHtml(job.start_date_label)}</span>`
+                : ""
+            }
             ${job.category ? `<span class="pill">${escapeHtml(job.category)}</span>` : ""}
             ${matched.map((k) => `<span class="pill pill-matched">✓ ${escapeHtml(k)}</span>`).join("")}
             ${missing.map((k) => `<span class="pill pill-missing">+ ${escapeHtml(k)}</span>`).join("")}
