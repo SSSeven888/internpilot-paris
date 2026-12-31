@@ -62,7 +62,12 @@ const APIFY_TITLE_EXCLUSIONS = [
   "Audit",
   "Alternance",
   "Apprentissage",
-  "Apprenti"
+  "Apprenti",
+  "Septembre 2027",
+  "September 2027",
+  "Juillet 2027",
+  "July 2027",
+  "Summer 2027"
 ];
 
 /**
@@ -125,7 +130,9 @@ const EXCLUDE_TITLE_PATTERN = new RegExp(
     // Apprenticeship (Alternance != 6-month Stage)
     "\\balternance\\b",
     "\\bapprentissage\\b",
-    "\\bapprenti(e)?\\b"
+    "\\bapprenti(e)?\\b",
+    // Clearly outside Feb-Mar 2027 start window in title
+    "(septembre|september|octobre|october|juillet|july|juin|june|ao[uû]t|august|summer|[ée]t[ée]|rentr[ée]e|automne|fall)\\s*2027"
   ].join("|"),
   "i"
 );
@@ -366,7 +373,13 @@ async function matchAndTailorJob(job, profile, { apiKey, model }) {
    - 软件开发 / 工程师 / 程序员 / DevOps (Software Engineering, Developer, Développeur)
    - 纯会计 / 做账 / 法定审计 (Accounting, Comptabilité, Statutory Audit)
    注意：财务分析、金融、商业控制 (Business Control / Contrôle de gestion)、FP&A、市场营销、项目管理 (Chef de projet)、商业拓展 (Business Development)、定价 (Pricing)、战略咨询均属于保留方向，不可误判排除。
-4. 简历侧重过往经历：重点针对候选人的 3 段实习经历（exp-cgn, exp-pyed, exp-oss）和 2 个核心项目（proj-easysales, proj-nus）进行筛选与改写。
+4. 入职时间筛选（目标：2027年2月–3月开始的实习）：
+   - 请仔细阅读 JD 中的开始时间（如 février 2027、mars 2027、Feb/Mar 2027、début mars、Q1 2027、dès que possible / ASAP、juillet 2027、septembre 2027 等）。
+   - start_date_match 只能取以下三个值之一：
+     - "exact"：明确写明在 2027年2月 或 2027年3月 开始（含“2-3月”、“février/mars 2027”、“Q1 2027”）。
+     - "compatible"：JD 未注明具体开始月份，或写明 "ASAP / dès que possible / flexible" 且与 2027年2-3月入职不冲突。
+     - "mismatch"：JD 明确要求其他月份开始（如 2027年4月、5月、6月、7月、8月、9月、夏季/秋季，或明确写死仅限2027年1月初且不可推迟）。
+5. 简历侧重过往经历：重点针对候选人的 3 段实习经历（exp-cgn, exp-pyed, exp-oss）和 2 个核心项目（proj-easysales, proj-nus）进行筛选与改写。
    - 请充分调用每段经历的 fact_bank，根据当前 JD 的方向灵活突出最匹配的真实战绩（例如：BD/合作/活动岗重点突出 EnerGaïa 展会零预约约见 EDF 等 3 家市场经理 + Excel 谈判追踪表 + NUS 谈判科研；财务/商业控制/定价岗重点突出 186 家企业财务尽调 + 3 家供应商定价分析 + EasySales B2B 定价模型与 KPI Dashboard；市场岗重点突出 5 类人群细分 + 74 次访问/11 次咨询 + 18 条推介视频 + 品牌运营）。
    - 控制篇幅：每段经历保留 2-3 条精炼有力、含动作动词与量化结果的 bullet，并在 tailored_projects 中通过 included (true/false) 智能决定是否展示某项目，确保整份简历完美排入一页 A4。
 
@@ -386,13 +399,15 @@ ${job.description}
   "language": "fr" | "en" | "zh" | "other",
   "is_excluded_category": true | false,
   "exclude_reason": "若排除则用中文写明原因，否则为空字符串",
+  "start_date_match": "exact" | "compatible" | "mismatch",
+  "start_date_label": "简洁中文标注提取到的开始时间，如 2027年2月、2027年3月、2027年2-3月、ASAP/可协商、未注明时间、2027年9月 等",
   "category": "岗位类别标签，如 Finance / Business Control、Partnerships / BD、Marketing、Project Management、Strategy / Consulting 等",
   "match_score": 0到100的整数,
   "match_summary": "用简洁中文写 1-2 句评估：为什么匹配、核心加分项和潜在短板",
   "strengths": ["核心优势1（中文简述）", "核心优势2（中文简述）"],
   "matched_keywords": ["已命中的JD高频关键词1", "关键词2", "关键词3"],
   "missing_keywords": ["JD提到但简历较弱的关键词1", "关键词2"],
-  "tailored_headline": "与JD语言一致的简历顶部定位行（保留6个月实习及2027可入职信息）",
+  "tailored_headline": "与JD语言一致的简历顶部定位行（保留6个月实习及2027年2-3月可入职信息）",
   "tailored_experiences": [
     {
       "id": "exp-cgn",
@@ -507,8 +522,9 @@ async function main() {
     process.env.APIFY_ACTOR_ID || "fantastic-jobs/advanced-linkedin-job-search-api";
   const geminiApiKey = process.env.GEMINI_API_KEY;
   const geminiModel = process.env.GEMINI_MODEL || "gemini-flash-lite-latest";
-  const limit = Number(process.env.MAX_JOBS_FETCH || 25);
-  const minMatchScore = Number(process.env.MIN_MATCH_SCORE ?? 75);
+  const limit = Number(process.env.MAX_JOBS_FETCH || 30);
+  const minMatchScore = Number(process.env.MIN_MATCH_SCORE ?? 65);
+  const topN = Number(process.env.TOP_N_JOBS || 15);
 
   const rawJobs = await fetchParisInternships24h({
     token: apifyToken,
@@ -544,6 +560,12 @@ async function main() {
         console.log(`  -> Skipped unsupported language: ${ai.language}`);
         continue;
       }
+      if (ai.start_date_match === "mismatch") {
+        console.log(
+          `  -> Excluded by start date (${ai.start_date_label || "not Feb-Mar 2027"})`
+        );
+        continue;
+      }
       if (Number(ai.match_score || 0) < minMatchScore) {
         console.log(`  -> Filtered out (Score=${ai.match_score} < ${minMatchScore})`);
         continue;
@@ -554,7 +576,9 @@ async function main() {
         ...ai,
         fetched_at: nowIso
       });
-      console.log(`  -> Kept! Lang=${ai.language}, Score=${ai.match_score}`);
+      console.log(
+        `  -> Kept! Lang=${ai.language}, Score=${ai.match_score}, Start=${ai.start_date_label || ai.start_date_match || "unknown"}`
+      );
     } catch (err) {
       console.error(`  -> Error analyzing "${job.title}":`, err.message);
     }
@@ -562,7 +586,15 @@ async function main() {
     await new Promise((r) => setTimeout(r, 400));
   }
 
-  matchedResults.sort((a, b) => (b.match_score || 0) - (a.match_score || 0));
+  // Rank by match_score (giving explicit Feb-Mar 2027 start dates a slight priority tie-boost) and keep Top N
+  matchedResults.sort((a, b) => {
+    const rankA = (a.match_score || 0) + (a.start_date_match === "exact" ? 4 : 0);
+    const rankB = (b.match_score || 0) + (b.start_date_match === "exact" ? 4 : 0);
+    if (rankB !== rankA) return rankB - rankA;
+    return (b.match_score || 0) - (a.match_score || 0);
+  });
+
+  const topResults = matchedResults.slice(0, topN);
 
   const dataDir = path.join(ROOT_DIR, "data");
   await fs.mkdir(dataDir, { recursive: true });
@@ -572,10 +604,13 @@ async function main() {
     source: "apify-linkedin-paris-24h",
     is_demo: false,
     min_match_score: minMatchScore,
+    top_n: topN,
+    target_start_window: "2027-02 ~ 2027-03",
     total_fetched: rawJobs.length,
     total_after_rules: filteredJobs.length,
-    total_matched: matchedResults.length,
-    jobs: matchedResults
+    total_qualified: matchedResults.length,
+    total_matched: topResults.length,
+    jobs: topResults
   };
 
   await fs.writeFile(
@@ -583,10 +618,10 @@ async function main() {
     JSON.stringify(todayPayload, null, 2),
     "utf8"
   );
-  await mergeArchive(matchedResults);
+  await mergeArchive(topResults);
 
   console.log(
-    `[Done] Saved ${matchedResults.length} matched Paris internships to data/jobs_today.json.`
+    `[Done] Saved Top ${topResults.length}/${matchedResults.length} qualified Paris Feb-Mar 2027 internships (>=${minMatchScore}) to data/jobs_today.json.`
   );
 }
 
