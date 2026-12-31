@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T08:08:52.678Z",
-  "total_jobs": 229,
+  "updated_at": "2026-12-31T20:48:07.102Z",
+  "total_jobs": 233,
   "jobs": [
     {
       "id": "2530170169",
@@ -246,257 +246,6 @@
         }
       ],
       "fetched_at": "2026-12-24T08:02:17.040Z"
-    },
-    {
-      "id": "2523745854",
-      "title": "Stage - 6 mois - Optimisation des contrôles dépositaire titrisation - F/H",
-      "company": "Natixis Corporate & Investment Banking",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-6-mois-optimisation-des-contr%C3%B4les-d%C3%A9positaire-titrisation-f-h-at-natixis-corporate-investment-banking-4501697136",
-      "posted_at": "2026-12-17T12:33:49",
-      "employment_type": "INTERN",
-      "description": "Description de l’entreprise Institution financière internationale de premier plan, Natixis Corporate & Investment Banking met à disposition des entreprises, institutions financières, fonds d’investissement, agences souverains et supranationaux une palette de services en conseil, investment banking, financements, banque commerciale et sur les marchés de capitaux. Ses équipes d’experts, présentes dans environ 30 pays, conseillent les clients sur leur développement stratégique en les accompagnant dans le développement et la transformation de leurs activités tout en maximisant leur impact positif. Natixis CIB s’engage sur un alignement de son portefeuille de financements sur une trajectoire de neutralité carbone d’ici 2050 tout en aidant ses clients à réduire l’impact environnemental de leur activité. Natixis CIB fait partie du Groupe BPCE, deuxième groupe bancaire en France à travers les réseaux Banque Populaire et Caisse d’Epargne. Elle bénéficie de la puissance financière et des solides notations du Groupe (Standard & Poor's : A+, Moody's : A2, Fitch Ratings: A+, R&I : A+). Poste et missions Vous rejoignez notre équipe , qui recherche un Gestionnaire des contrôles dépositaire titrisation, pour un stage de 6 mois à partir de mars 2027. En collaboration avec votre tuteur, vos missions principales seront de : Contribuer à l’automatisation des travaux de contrôle des rapports de gestion émis par les sociétés de gestion ; Contribuer à l’optimisation des travaux de contrôle de cohérence des bases de données ; Contribuer à la mise en place d’outil d’extraction de données de documents et mise en place de tableaux de bord et de contrôle associé, avec l’utilisation d’IA dans la mesure du possible ; Contribuer à l'optimisation du dispositif d'archivage de documents ; Être force de proposition et de réalisation pour automatiser tout type de tâches effectuée par l’équipe. Vous travaillerez au sein d’une équipe métier, sur des dossiers très techniques, présentant de nombreuses specificités et nécessitant des développement sur mesure. Dans ce contexte, votre forte capacité d’analyse, de compréhension des besoins métier et votre intérêt pour les produits financiers vous permettront de proposer des solutions adaptées aux besoin de l’équipe. Vous travaillez également en collaboration avec la direction informatique, les équipes juridiques et et de conformité spécialisées en titrisation et les métiers susceptibles de partager leurs réalisations d’automatisations. Vos capacités de communication vous permettront de tisser des liens avec ces équipes pour identifier des solutions techniques internes déjà existantes qui pourraient contribuer à l’automatisation des processus dépositaire. #FinanceTransformative Vous évoluez dans un environnement international et inclusif, favorisant le collaboratif avec des missions concrètes et un impact réel. Nous vous accompagnerons tout au long de votre expérience chez nous pour que vous puissiez apprendre et développer vos compétences en travaillant aux côtés de professionnels expérimentés. Vous avez également la possibilité de vous engager en faveur de la société et de causes qui vous tiennent à cœur via notre fondation d’entreprise. En plus d’une indemnité de stage attractive calculée en fonction de votre formation et de votre niveau d’études, vous bénéficiez du remboursement de votre titre de transport à hauteur de 60 %, d’un jour d’absence autorisé payé pour chaque mois travaillé et de l’accès au restaurant de l’entreprise. Vous pourrez également avoir accès au comité d’entreprise. Nous sommes fiers d’être certifié Great Place to Work® 2026 ! Rejoignez-nous pour exprimer votre potentiel dans un environnement de confiance et de collaboration où vos idées ont un réel impact. Profil et compétences requises Étudiant de niveau Bac+4/5, universitaire, d’école de commerce ou d’école d’ingénieur, avec une spécialisation en Finance. Vous disposez de connaissances de base des produits de marché et de crédit et vous avez une bonne maîtrise d'Excel. Vous avez une appétence pour les calculs, le contrôle, l'analyse de bases de données, la comptabilité et la finance. Vous êtes rigoureux et structuré dans vos travaux tout en étant autonome, curieux, force de proposition et à l'écoute. Vous aimez les travaux d'audit. And last but not least, you are perfectly fluent in English. Vous serez contacté par l’un de nos recruteurs avant de rencontrer nos experts métier. Un moment d’échange idéal pour mettre en avant votre pers",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Finance / Contrôle & Automatisation",
-      "match_score": 92,
-      "match_summary": "候选人具备 EDHEC 管理学背景及扎实的财务、数据分析和 Excel/VBA 技能，完美契合 Natixis CIB 发布的存管与资产证券化控制优化实习岗位。加分项在于具备数据看板设计与财务数据筛查实战，完美对接 JD 对自动化与数据控制的要求。",
-      "strengths": [
-        "EDHEC 金融与财务相关课程背景，具备优秀的财务报表分析与成本控制素养",
-        "精通 Excel VBA 及数据看板设计，高度契合 JD 对流程自动化和数据库控制的要求",
-        "拥有严谨的尽调与数据筛查经验（如186家企业财务和运营排查），展现出极高的严谨性"
-      ],
-      "matched_keywords": [
-        "contrôle",
-        "base de données",
-        "automatisation",
-        "Excel",
-        "analyse financière",
-        "gestion de projet",
-        "rigueur",
-        "titrisation"
-      ],
-      "missing_keywords": [
-        "produits de marché et de crédit",
-        "comptabilité de gestion",
-        "audit"
-      ],
-      "tailored_headline": "Stage Assistant Contrôle & Automatisation - Finance (6 mois) | Disponible dès mars 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en finance, analyse de données et développement",
-          "bullets": [
-            "Constitution et analyse financière et opérationnelle rigoureuse d'une base de 186 entreprises françaises en redressement judiciaire pour évaluer la solvabilité et la viabilité des investissements.",
-            "Coordination de revues transverses avec des fournisseurs pour évaluer les structures tarifaires et les conditions commerciales, garantissant un contrôle strict des données contractuelles.",
-            "Participation active à la structuration de dossiers techniques et financiers complexes nécessitant des analyses quantitatives poussées et le respect de procédures strictes."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire en analyse de données et contrôle de performance",
-          "bullets": [
-            "Conception et mise en place d'un tableau de bord de suivi des données et de conversion pour monitorer les performances quantitatives et qualitatives.",
-            "Réalisation d'analyses de données cibles et de segmentation pour optimiser l'exactitude des reporting et des indicateurs de gestion."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en gestion de processus et structuration de données",
-          "bullets": [
-            "Création d'un outil structuré sur Excel pour le suivi rigoureux des données et des indicateurs de performance, assurant une traçabilité sans faille des flux d'informations.",
-            "Optimisation des processus de traitement des dossiers et des bases de données documentaires pour améliorer l'efficacité opérationnelle de l'équipe."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Modélisation financière & Dashboard de contrôle (EDHEC & EY)",
-          "bullets": [
-            "Analyse quantitative rigoureuse et construction d'un modèle de tarification et d'élasticité prix data-driven pour fiabiliser la rentabilité et les contrôles financiers (Projet certifié \"Excellent\").",
-            "Conception d'un Dashboard automatisé sur Excel et VBA synthétisant les indicateurs clés (KPIs) pour fluidifier le reporting, l'extraction de données et la prise de décision."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": [
-            "Analyse des structures décisionnelles et des données d'impact pour structurer des propositions d'accords rigoureuses."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-17T15:50:11.634Z"
-    },
-    {
-      "id": "2523746361",
-      "title": "Bras Droit CEO / COO - Founder's Associate (H/F) - Stage",
-      "company": "Evera",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/bras-droit-ceo-coo-founder-s-associate-h-f-stage-at-evera-4502384388",
-      "posted_at": "2026-12-17T12:12:44",
-      "employment_type": "INTERN",
-      "description": "Le rôle En tant que Bras Droit CEO / COO chez Evera, tu seras au cœur des décisions stratégiques d'une startup en pleine croissance, qui vient de lever des fonds, avec un produit hybride infra-tech et une croissance mensuelle à deux chiffres. Tu travailleras directement avec les fondateurs sur des missions à fort impact, touchant à des domaines clés de l'entreprise (stratégie, ops, sales). 1- Ops Assurer le bon approvisionnement et réception des véhicules en lien avec l’équipe Finance Assurer et suivre les étapes de préparation et de livraison des véhicules Organiser, piloter et assurer le bon déploiement du logiciel Evera Fleet Assurer et suivre les différents événements et interventions sur les véhicules de nos clients Organiser, piloter et assurer les restitutions des véhicules avec nos prestataires Développer et maintenir les relations avec les partenaires fournisseurs et opérationnels d’Evera Mettre en place de nouveaux process opérationnels ou améliorer ceux existants avec ou sans partenaire externe Optimiser les process et les outils internes (opérations, sales, corporate) 2- Sales Suivre et améliorer la gestion du CRM (Hubspot) Créer, enrichir et structurer des bases de données de prospects qualifiés pour permettre à l’équipe Sales de performer Développer le réseau de partenaires prescripteurs / apporteurs d’affaires et stratégiques pour les revenus d’Evera 3- Stratégie / Corporate Participer au suivi, à l’amélioration et la création des indicateurs de performance Créer les reportings mensuels stratégiques (board, interne, monthly partenaires) Accompagner le COO dans ses missions de management et de structure d’équipes (suivi et définition des KPIs & objectifs personnels, création d’outils et de supports d’aide à la vente) Cette position t'offre une opportunité unique d'être exposé(e) à tous les aspects du scaling d'une startup : de la levée de fonds à l'exécution opérationnelle, en passant par le développement produit. Ce poste représente un véritable tremplin pour ta carrière, que ce soit pour rejoindre Evera en CDI, évoluer vers des postes de direction, ou poursuivre dans l'écosystème startup/VC. Si tu es passionné(e) par l'innovation, la tech et la transition énergétique, et que tu souhaites avoir un impact réel sur la démocratisation de la mobilité électrique, rejoins l'aventure Evera ! Le profil idéal Tu es étudiant(e) en Master au sein d’une Grande École de Commerce (Parcours PGE, Finance ou Management) ou d'Ingénieur ; Tu recherches un stage de seconde partie de césure, ou de fin d'études pour une période de 6 mois ; Tu es fort d’une première expérience significative en stage d’au moins 5 mois (Startup // Scale-up // M&A // VC // PE) ; Tu es énergique & force de proposition ; Très structuré(e) et rigoureux(se) ; Autonome et tu aimes les responsabilités ; Tu maîtrises les bases de la finance d'entreprise ; Tu possèdes une grosse capacité de travail ainsi qu’une réelle envie d’être exposé au top management ; Enfin, tu es motivé(e) par l’envie d’apprendre et d’avoir un impact concret sur Evera Pourquoi nous rejoindre chez Evera ? Un contact direct avec les cofondateurs avec une vision totale sur les actions d'une startup après une levée de fonds ; L’opportunité de travailler en autonomie sur des projets variés en collaboration avec les autres équipes et avec un degré élevé de responsabilité ; Une équipe soudée et bienveillante qui a coeur de partager sa connaissance et son expérience ; Le poste est à pourvoir dans nos bureaux de Paris (Station F) avec la possibilité de télétravailler occasionnellement ; Une prise en charge à 50% de ton titre de transport Une carte Swile (prise en charge à 50%) Un Macbook Une gratification de stage attractive et à la hauteur du poste Déroulement des entretiens 1ère interview avec une personne de la team (20min) 💼 Business case @home 📞 2ème interview & revue de ton cas avec les fondateurs (60min) En bonus un café avec toute la team si tu le souhaites.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Strategy / Consulting / Business Development",
-      "match_score": 92,
-      "match_summary": "候选人教育背景（EDHEC PGE 间隔年）与岗位高度契合，在 CGN Europe Energy 中具备出色的 B2B 商务拓展、供应商协调与财务尽调经验，且在 EasySales 项目中展现了极强的 Pricing 与 Excel 决策看板能力，完美对标 Evera 作为 Bras Droit CEO / COO 的核心诉求。",
-      "strengths": [
-        "EDHEC Grande École 管理学硕士背景，符合严格的精英商科学生筛选标准",
-        "具备扎实的 B2B 商务拓展、CRM 流程管理、供应商沟通与财务/运营分析实战经验",
-        "精通高级 Excel 与数据决策看板构建，完美契合 Evera 对运营与战略报表的支持需求"
-      ],
-      "matched_keywords": [
-        "Bras Droit",
-        "Startup",
-        "Strategy",
-        "Ops",
-        "Sales",
-        "CRM",
-        "Base de données",
-        "KPIs",
-        "Reporting",
-        "Process opérationnels"
-      ],
-      "missing_keywords": [
-        "Flotte de véhicules",
-        "Levée de fonds"
-      ],
-      "tailored_headline": "Stagiaire Bras Droit CEO / COO / Strategy & Operations (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & opérations",
-          "bullets": [
-            "Pilotage de la prospection B2B terrain au salon EnerGaïa sans rendez-vous préalable : segmentation rapide des leads et ciblage de grands comptes (SPIE, EDF), débouchant sur 3 entretiens stratégiques avec des responsables marketing.",
-            "Coordination de réunions transverses (commercial, technique, logistique) avec 3 fournisseurs pour structurer les grilles tarifaires, optimiser les processus opérationnels et suivre l'avancement de partenariats internationaux.",
-            "Constitution et analyse d'une base de données de 186 entreprises françaises pour évaluer la viabilité opérationnelle et financière, et production de supports de reporting vidéo à fort impact."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire en marketing & pilotage de la performance",
-          "bullets": [
-            "Réalisation d'études de marché et d'analyses concurrentielles ciblées, identifiant 5 segments prioritaires pour structurer l'acquisition de prospects.",
-            "Conception de supports de présentation et suivi des performances via un tableau de bord dédié, générant 74 visites qualifiées et 11 demandes de consultation."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en structuration CRM & suivi commercial",
-          "bullets": [
-            "Création d'un outil structuré de suivi CRM et de négociation sur Excel pour optimiser la gestion des pipelines et assurer un suivi rigoureux sans perte de leads.",
-            "Segmentation des prospects et gestion des comptes institutionnels pour améliorer l'efficacité des processus commerciaux et l'engagement de la marque."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard de Pilotage Opérationnel (EDHEC & EY)",
-          "bullets": [
-            "Conception d'un modèle de pricing B2B data-driven et d'analyse de rentabilité par segment pour optimiser les processus commerciaux (Projet certifié \"Excellent\").",
-            "Création d'un Dashboard automatisé sur Excel synthétisant les KPIs financiers et opérationnels pour fluidifier le reporting et l'aide à la décision stratégique."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Stratégique (NUS – Singapour)",
-          "bullets": [
-            "Analyse des dynamiques de décision et des critères de négociation B2B afin de structurer des propositions de partenariat à forte valeur ajoutée."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-17T15:50:11.634Z"
-    },
-    {
-      "id": "2523739842",
-      "title": "Stage - Assistant commercial en gestion de Licences - Japanime et Bandes Dessinée (F/H) - MEDIATOON LICENSING",
-      "company": "Média-Participations",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-commercial-en-gestion-de-licences-japanime-et-bandes-dessin%C3%A9e-f-h-mediatoon-licensing-at-m%C3%A9dia-participations-4502363498",
-      "posted_at": "2026-12-17T10:41:54",
-      "employment_type": "INTERN",
-      "description": "Description de l'entreprise Au sein du groupe Média-Participations, acteur majeur de l’Entertainment et leader européen de la bande dessinée (Dargaud, Dupuis, Le Lombard, Kana…), Mediatoon Licensing commercialise un large portefeuille de licences issues de l’univers de la BD (Lucky Luke, Marsupilami, Thorgal, …) et de la japanimation (Naruto, Hunter x Hunter, Assassination Classroom, Dan Da Dan, …). Mediatoon Licensing développe ces univers en produits dérivés, éditions dérivées, opérations promotionnelles, parcs d’attractions… www.mediatoon-licensing.com Description du poste Sous la responsabilité des Responsables Licences vos missions sont les suivantes : Veille concurrentielle et benchmark à l’échelle nationale et internationale ; Prospection, préparation des réunions et pitch de présentation ; Participation aux réunions avec les partenaires ; Aide au suivi des agents internationaux et du portefeuille des licenciés (renouvellement de contrats, support marketing et commercial) ; Préparation et suivi des contrats en interface avec le service juridique et les partenaires; Gestion et suivi des relevés de ventes en interface avec le service financier et les partenaires. Qualifications De formation supérieure ; Intérêt pour le monde de la Licence ; Attrait pour les univers de la bande dessinée et de la japanimation est un plus ; Organisé(e), rigoureux(se), proactif(ve), dynamique et polyvalent(e) ; Bon relationnel ; Maîtrise du français et de l’anglais oral et écrit indispensable ; Maîtrise du Pack Office. Informations complémentaires Type de poste : Stage de 6 mois minimum Date de début : Septembre 2026 Rémunération : Selon profil Lieu du poste : Paris – 19ème",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Partnerships / BD & Licensing Assistant",
-      "match_score": 92,
-      "match_summary": "该岗位属于商业拓展与IP授权管理（Assistant commercial en gestion de Licences），候选人在CGN Europe Energy的B2B拓展、商务谈判及跨部门合同/财务追踪方面拥有极高契合度，EDHEC商科背景与双语能力完美对应该岗位要求。",
-      "strengths": [
-        "具备扎实的B2B商业拓展与展会破冰实战经验（EnerGaïa展会零预约约见核心客户）",
-        "拥有合同审核、财务/销售报表跟进及跨部门项目统筹能力",
-        "EDHEC商科背景、具备卓越的组织能力、严谨性与流利的中英法三语沟通能力"
-      ],
-      "matched_keywords": [
-        "Prospection",
-        "Suivi des contrats",
-        "Veille concurrentielle",
-        "Portefeuille",
-        "Service juridique",
-        "Service financier",
-        "Rigueur",
-        "Anglais et français"
-      ],
-      "missing_keywords": [
-        "Japanime",
-        "Bandes Dessinées",
-        "Licences"
-      ],
-      "tailored_headline": "Stage Assistant Commercial & Gestion de Licences (6 mois) | EDHEC PGE · Disponible pour stage",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & gestion de partenariats",
-          "bullets": [
-            "Prospection B2B terrain et prise de rendez-vous ciblés sans contact préalable lors du salon EnerGaïa, assurant l'approche de partenaires clés et la négociation commerciale.",
-            "Coordination des aspects contractuels, juridiques et financiers en interface avec les fournisseurs et partenaires pour le suivi de 3 accords et partenariats stratégiques.",
-            "Réalisation de veilles concurrentielles, analyses financières et supports de présentation à destination de portefeuilles de clients internationaux."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire marketing & gestion de projets",
-          "bullets": [
-            "Réalisation d'études de marché, d'analyses de la concurrence et segmentation des publics cibles pour optimiser l'approche commerciale et l'attractivité des offres.",
-            "Conception de supports de communication ciblés et suivi des indicateurs de performance via des tableaux de bord dédiés."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en suivi commercial & relation partenaires",
-          "bullets": [
-            "Création d'un outil structuré de suivi des négociations et des portefeuilles clients sur Excel pour optimiser la réactivité et la gestion des comptes.",
-            "Segmentation des prospects, gestion des comptes et animation de contenus pour renforcer l'engagement et le suivi commercial."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": [
-            "Construction d'un modèle de pricing et analyse quantitative de la rentabilité par segment pour structurer les offres B2B.",
-            "Conception d'un Dashboard automatisé sur Excel pour le suivi des KPIs commerciaux et financiers."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": []
-        }
-      ],
-      "fetched_at": "2026-12-17T15:50:11.634Z"
     },
     {
       "id": "2524854376",
@@ -6897,6 +6646,341 @@
       "fetched_at": "2026-12-31T08:07:07.311Z"
     },
     {
+      "id": "2545093990",
+      "title": "Bras Droit CEO / COO - Founder's Associate (H/F) - Stage",
+      "company": "Evera",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/bras-droit-ceo-coo-founder-s-associate-h-f-stage-at-evera-4506747223",
+      "posted_at": "2026-12-31T17:24:50",
+      "employment_type": "INTERN",
+      "description": "Le rôle En tant que Bras Droit CEO / COO chez Evera, tu seras au cœur des décisions stratégiques d'une startup en pleine croissance, qui vient de lever des fonds, avec un produit hybride infra-tech et une croissance mensuelle à deux chiffres. Tu travailleras directement avec les fondateurs sur des missions à fort impact, touchant à des domaines clés de l'entreprise (stratégie, ops, sales). 1- Ops Assurer le bon approvisionnement et réception des véhicules en lien avec l’équipe Finance Assurer et suivre les étapes de préparation et de livraison des véhicules Organiser, piloter et assurer le bon déploiement du logiciel Evera Fleet Assurer et suivre les différents événements et interventions sur les véhicules de nos clients Organiser, piloter et assurer les restitutions des véhicules avec nos prestataires Développer et maintenir les relations avec les partenaires fournisseurs et opérationnels d’Evera Mettre en place de nouveaux process opérationnels ou améliorer ceux existants avec ou sans partenaire externe Optimiser les process et les outils internes (opérations, sales, corporate) 2- Sales Suivre et améliorer la gestion du CRM (Hubspot) Créer, enrichir et structurer des bases de données de prospects qualifiés pour permettre à l’équipe Sales de performer Développer le réseau de partenaires prescripteurs / apporteurs d’affaires et stratégiques pour les revenus d’Evera 3- Stratégie / Corporate Participer au suivi, à l’amélioration et la création des indicateurs de performance Créer les reportings mensuels stratégiques (board, interne, monthly partenaires) Accompagner le COO dans ses missions de management et de structure d’équipes (suivi et définition des KPIs & objectifs personnels, création d’outils et de supports d’aide à la vente) Cette position t'offre une opportunité unique d'être exposé(e) à tous les aspects du scaling d'une startup : de la levée de fonds à l'exécution opérationnelle, en passant par le développement produit. Ce poste représente un véritable tremplin pour ta carrière, que ce soit pour rejoindre Evera en CDI, évoluer vers des postes de direction, ou poursuivre dans l'écosystème startup/VC. Si tu es passionné(e) par l'innovation, la tech et la transition énergétique, et que tu souhaites avoir un impact réel sur la démocratisation de la mobilité électrique, rejoins l'aventure Evera ! Le profil idéal Tu es étudiant(e) en Master au sein d’une Grande École de Commerce (Parcours PGE, Finance ou Management) ou d'Ingénieur ; Tu recherches un stage de seconde partie de césure, ou de fin d'études pour une période de 6 mois ; Tu es fort d’une première expérience significative en stage d’au moins 5 mois (Startup // Scale-up // M&A // VC // PE) ; Tu es énergique & force de proposition ; Très structuré(e) et rigoureux(se) ; Autonome et tu aimes les responsabilités ; Tu maîtrises les bases de la finance d'entreprise ; Tu possèdes une grosse capacité de travail ainsi qu’une réelle envie d’être exposé au top management ; Enfin, tu es motivé(e) par l’envie d’apprendre et d’avoir un impact concret sur Evera Pourquoi nous rejoindre chez Evera ? Un contact direct avec les cofondateurs avec une vision totale sur les actions d'une startup après une levée de fonds ; L’opportunité de travailler en autonomie sur des projets variés en collaboration avec les autres équipes et avec un degré élevé de responsabilité ; Une équipe soudée et bienveillante qui a coeur de partager sa connaissance et son expérience ; Le poste est à pourvoir dans nos bureaux de Paris (Station F) avec la possibilité de télétravailler occasionnellement ; Une prise en charge à 50% de ton titre de transport Une carte Swile (prise en charge à 50%) Un Macbook Une gratification de stage attractive et à la hauteur du poste Déroulement des entretiens 1ère interview avec une personne de la team (20min) 💼 Business case @home 📞 2ème interview & revue de ton cas avec les fondateurs (60min) En bonus un café avec toute la team si tu le souhaites.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "start_date_match": "compatible",
+      "start_date_label": "ASAP/可协商（未明确规定具体月份）",
+      "category": "Strategy / Consulting",
+      "match_score": 92,
+      "match_summary": "候选人在EDHEC商科背景、新能源及初创公司相关实习中的商业拓展、CRM管理与战略分析经验与Evera的CEO/COO助手岗位高度契合；潜在短板在于法国物流车辆运维的具体执行经验可进一步强调其流程优化与跨部门统筹能力。",
+      "strengths": [
+        "EDHEC Grande École 管理学硕士（间隔年），完美契合 JD 对目标院校及学历背景的要求",
+        "在中广核欧洲能源（CGN）拥有扎实的商业发展、B2B 拓展及供应链/供应商跨部门协调经验，极度匹配初创企业 Ops 与 Sales 需求",
+        "具备优秀的财务尽调、Excel 数据建模及 KPI 仪表盘搭建能力（如 EasySales 项目），契合 Corporate / Reporting 要求"
+      ],
+      "matched_keywords": [
+        "Startup",
+        "Business Development",
+        "CRM",
+        "KPIs",
+        "Processus",
+        "Partenaires",
+        "Finance d'entreprise",
+        "Autonome"
+      ],
+      "missing_keywords": [
+        "Gestion de flotte",
+        "Hubspot"
+      ],
+      "tailored_headline": "Stage Bras Droit CEO / COO / Business Development & Ops (6 mois) | Disponible février – mars 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial, Ops & Stratégie",
+          "bullets": [
+            "Coordination de réunions transverses avec 3 fournisseurs d'équipements énergétiques pour structurer les processus opérationnels, grilles tarifaires et conditions commerciales ; suivi et optimisation de partenariats stratégiques (1 contrat signé, 2 accords-cadres/NDA en revue).",
+            "Prospection B2B terrain au salon EnerGaïa sans rendez-vous préalable : segmentation rapide en leads et déploiement d'une approche ciblée auprès de grands acteurs (SPIE, EDF), débouchant sur des entretiens clés avec des responsables marketing.",
+            "Constitution et analyse financière/opérationnelle d'une base de 186 entreprises françaises pour évaluer la viabilité d'investissements ; réalisation de reportings et présentations vidéo stratégiques."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en Marketing & Optimisation de Process",
+          "bullets": [
+            "Conception d'outils de suivi et de tableaux de bord sur les performances et conversions, permettant d'optimiser les process internes et l'acquisition ciblée.",
+            "Réalisation d'analyses concurrentielles et segmentation fine des prospects pour structurer des bases de données et appuyer le développement commercial."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en Gestion de Pipeline & Support Commercial",
+          "bullets": [
+            "Création d'un outil structuré de suivi CRM et des négociations clients sur Excel (profils, comptes rendus, relances), assurant une visibilité totale du pipeline et zéro perte de leads.",
+            "Segmentation des prospects et gestion des comptes institutionnels pour renforcer l'engagement et fluidifier le parcours commercial."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Conception d'un modèle de pricing B2B data-driven et d'un Dashboard automatisé sur Excel pour suivre les KPIs commerciaux et financiers, fluidifiant le reporting et le pilotage stratégique (Certifié \"Excellent\")."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Négociation Commerciale & Stratégie Partenariale (NUS)",
+          "bullets": [
+            "Analyse des leviers décisionnels dans les négociations complexes afin de structurer des accords gagnant-gagnant et d'optimiser la relation avec les parties prenantes."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-31T20:45:51.678Z"
+    },
+    {
+      "id": "2545097777",
+      "title": "Stage- Bras droit du Président (H/F)",
+      "company": "MAISON LE BERRE",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-bras-droit-du-pr%C3%A9sident-h-f-at-maison-le-berre-4507387359",
+      "posted_at": "2026-12-31T13:18:47",
+      "employment_type": "INTERN",
+      "description": "MAISON LE BERRE RECRUTE Stratégie, Business Development & Entrepreneuriat Essonne (91) | 6 mois | Stage conventionné et gratifié | Bac+3/Bac+4 Vous souhaitez découvrir les coulisses de la direction d’un groupe entrepreneurial, comprendre ses décisions stratégiques et participer à son développement en France comme à l’international ? Maison Le Berre, holding familiale fondée en 2023, intervient dans la distribution, l’épicerie fine, le conseil et les services aux entreprises, notamment à travers ses activités B&M, Maison Le Berre & Co, Le Berre & Fournier et Franchise World Link. Vos missions Participer aux projets stratégiques du groupe, aux études de marché et à l’identification de nouvelles opportunités de développement. Accompagner le Président dans la préparation de ses rendez-vous professionnels, l’analyse des dossiers et le suivi des plans d’action. Contribuer aux projets retail, au développement commercial et aux missions de conseil. Participer au développement du réseau de partenaires et à l’organisation d’événements professionnels. Découvrir les outils d’intelligence artificielle et d’automatisation appliqués au pilotage d’entreprise. Votre profil Étudiant(e) Bac+3 ou Bac+4 en école de commerce, management, stratégie, commerce international ou formation équivalente. Très bon niveau d’anglais indispensable. Rigueur, curiosité, capacité d’analyse, sens de l’organisation et esprit d’initiative. Aisance relationnelle et respect de la confidentialité. Permis B et véhicule personnel requis pour les déplacements professionnels. Pourquoi nous rejoindre ? Une immersion directe auprès du Président, des missions transversales et une expérience concrète de l’entrepreneuriat, avec un accompagnement tout au long du stage. Vous souhaitez apprendre vite, prendre des initiatives et participer à des projets ambitieux ? Rejoignez-nous ! Date de démarrage : Dès que possible. Durée : 6 mois. Gratification : 4,50 € par heure de stage. Remboursement des transports : Prise en charge à hauteur de 50 % des frais d’abonnement aux transports en commun, conformément aux dispositions légales en vigueur. Candidatures : service.rh@maison-leberre.com",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "start_date_match": "compatible",
+      "start_date_label": "ASAP/Dès que possible",
+      "category": "Strategy / Consulting",
+      "match_score": 92,
+      "match_summary": "该岗位为家族控股集团的总裁助理（Bras droit du Président），高度契合候选人在商业拓展、战略项目、市场调研及 AI 提效方面的丰富经验。候选人背景全方位吻合，唯需留意 JD 提及的驾照要求。",
+      "strengths": [
+        "高度契合总裁助理定位：兼具商业拓展、战略咨询与项目管理经验",
+        "出色的跨国商务开拓与活动组织能力（EnerGaïa 展会破冰与 EDF 约见）",
+        "熟练掌握 AI 辅助 B2B 调研与数据分析工具，符合数字化运营需求"
+      ],
+      "matched_keywords": [
+        "Stratégie",
+        "Business Development",
+        "Études de marché",
+        "Projets stratégiques",
+        "Réseau de partenaires",
+        "Intelligence artificielle",
+        "Anglais"
+      ],
+      "missing_keywords": [
+        "Permis B",
+        "Véhicule personnel"
+      ],
+      "tailored_headline": "Stage Assistant Stratégie & Business Development / Bras droit (6 mois) | Disponible février – mars 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & stratégie",
+          "bullets": [
+            "Prospection B2B terrain au salon EnerGaïa sans rendez-vous préalable : segmentation rapide et approche de grands comptes EPC (SPIE, EDF), débouchant sur des entretiens ciblés avec des responsables marketing (dont EDF).",
+            "Réalisation d'études de marché, d'analyses financières et opérationnelles de 186 entreprises cibles, et production de supports vidéo stratégiques pour appuyer les décisions d'investissement.",
+            "Coordination de réunions transverses avec des fournisseurs internationaux pour structurer les grilles tarifaires et suivi de partenariats stratégiques (contrats et accords-cadres)."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing & études de marché",
+          "bullets": [
+            "Conduite d'études de marché et analyses concurrentielles pour identifier et cartographier 5 segments cibles prioritaires.",
+            "Conception de supports de présentation stratégiques, de contenus ciblés et de tableaux de bord de suivi, générant 74 visites qualifiées et 11 demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en développement de projets & suivi commercial",
+          "bullets": [
+            "Création d'un outil structuré de suivi des négociations et partenariats sur Excel, assurant une gestion rigoureuse des pipelines et un suivi sans perte de leads.",
+            "Segmentation des prospects, gestion des comptes institutionnels et contribution au développement du réseau de partenaires et de la marque."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Analyse quantitative et qualitative et construction d'un modèle de pricing B2B data-driven pour optimiser la rentabilité par segment (Projet certifié \"Excellent\").",
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers afin de fluidifier le reporting et la prise de décision."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des biais cognitifs et des moteurs décisionnels dans les négociations pour structurer des propositions stratégiques à valeur partagée et des accords gagnant-gagnant."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-31T20:45:51.678Z"
+    },
+    {
+      "id": "2544393391",
+      "title": "Stage – Contrôleur de gestion industriel / Financial Analyst",
+      "company": "AVENiiR",
+      "location": "Fresnes, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-contr%C3%B4leur-de-gestion-industriel-financial-analyst-at-aveniir-4507567943",
+      "posted_at": "2026-12-31T08:36:23",
+      "employment_type": "INTERN",
+      "description": "Stage Contrôleur de gestion industriel / Financial Analyst Groupe AVENiiR | Stage de 6 mois | Bac+4/5 | Normandie / Île-de-France À propos d'AVENiiR AVENiiR est un groupe industriel français en pleine croissance, spécialisé dans l'usinage et la mécanique de haute précision à destination des secteurs de la défense, de l'aéronautique, du spatial et des industries de haute technologie. À travers ses sociétés ADR Usinage, Massip et Verdun, le groupe accompagne des donneurs d'ordre industriels majeurs dans la fabrication de composants techniques à forte valeur ajoutée. Engagé dans une stratégie de croissance externe (Buy & Build), AVENiiR souhaite renforcer son pilotage financier et opérationnel en structurant son contrôle de gestion industriel. Description du poste Directement rattaché(e) à la direction générale du groupe, vous participerez à la construction et au déploiement des outils de contrôle de gestion au sein de nos différentes sociétés. Votre objectif sera de fournir à la direction une vision précise de la performance économique et de la rentabilité des activités, des clients et des affaires, afin d'accompagner les décisions stratégiques et opérationnelles du groupe. Vos principales missions Analyse financière et rentabilité industrielle Analyser les données financières, comptables et opérationnelles des sociétés du groupe. Développer une méthodologie de calcul des coûts de revient industriels. Déterminer les coûts horaires des machines et des moyens de production. Analyser les marges par client, affaire, référence et activité. Analyser les écarts entre les coûts prévisionnels et les coûts réels de production. Identifier les leviers d'amélioration de la rentabilité. Contrôle de gestion et reporting Participer à la mise en place d'une comptabilité analytique harmonisée à l'échelle du groupe. Concevoir des tableaux de bord financiers et opérationnels (KPI). Participer à l'élaboration et au suivi des budgets. Analyser les écarts entre les performances réelles et budgétaires. Contribuer au reporting financier consolidé du groupe en collaboration avec notre partenaire Rydge. Amélioration continue et structuration Automatiser la collecte et le traitement des données financières et industrielles. Harmoniser les méthodes de pilotage entre les différentes sociétés. Formuler des recommandations concrètes auprès de la direction générale. Documenter les outils et processus développés afin d'assurer leur pérennité et leur déploiement lors de futures acquisitions. Profil recherché Étudiant(e) en Master 1 ou Master 2 en finance, contrôle de gestion, audit, école de commerce ou école d'ingénieurs avec une spécialisation financière. Excellente maîtrise d'Excel. Bonnes connaissances en comptabilité, analyse financière et contrôle de gestion. La maîtrise de Power Query, Power BI ou d'un ERP constitue un atout. Fortes capacités analytiques, rigueur et esprit de synthèse. Autonomie, curiosité et esprit d'initiative. Intérêt pour l'industrie, l'entrepreneuriat et la croissance externe. Pourquoi rejoindre AVENiiR ? Travailler directement avec les dirigeants d'un groupe industriel en croissance. Participer à la structuration financière d'un groupe engagé dans une stratégie de Buy & Build. Bénéficier d'une forte autonomie et de responsabilités concrètes. Découvrir les enjeux financiers, stratégiques et opérationnels de PME industrielles. Développer des outils ayant un impact direct sur les décisions de la direction. Évoluer dans un environnement entrepreneurial, dynamique et exigeant. Informations complémentaires Entreprise : Groupe AVENiiR Contrat : stage conventionné Durée : 6 mois Niveau d'études : Bac+4/5 Localisation : Normandie / Île-de-France Déplacements : entre les sites industriels du groupe Gratification : selon profil Date de début : à convenir Comment postuler ? Adressez votre candidature (CV et quelques lignes présentant votre motivation) à info@aveniir.fr avant le 15 janvier 2027. Rejoignez AVENiiR et participez à la construction d'un groupe industriel français ambitieux.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "start_date_match": "compatible",
+      "start_date_label": "à convenir / 实习开始时间可协商",
+      "category": "Finance / Business Control",
+      "match_score": 92,
+      "match_summary": "候选人具备扎实的财务分析、成本与定价建模经验（EDHEC财务背景及EasySales定价模型），完美契合工业集团财务控制与数据看板搭建需求，加分项包含跨部门协同与Excel/VBA自动化技能。",
+      "strengths": [
+        "EDHEC Master in Management 财务与管理学背景，熟悉财务报表分析与成本会计",
+        "拥有 EasySales 标杆项目经验，具备成熟的 B2B 定价模型与自动化 Excel 决策支持仪表盘搭建能力",
+        "在 CGN 期间具备丰富的数据筛选与跨部门协同经验，擅长构建财务Solvabilité尽调与数据分析报告"
+      ],
+      "matched_keywords": [
+        "contrôle de gestion",
+        "analyse financière",
+        "coûts",
+        "rentabilité",
+        "tableaux de bord",
+        "KPI",
+        "Excel",
+        "budget",
+        "reporting",
+        "amélioration continue"
+      ],
+      "missing_keywords": [
+        "Power Query",
+        "Power BI",
+        "ERP"
+      ],
+      "tailored_headline": "Stage Assistant Contrôleur de gestion / Financial Analyst (6 mois) | Disponible février – mars 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en contrôle de gestion & analyse financière",
+          "bullets": [
+            "Constitution et analyse financière/opérationnelle rigoureuse d'une base de 186 entreprises en redressement judiciaire pour évaluer la solvabilité, la structure de coûts et la viabilité d'investissement.",
+            "Coordination de réunions transverses (commercial, technique, financier) avec 3 fournisseurs pour évaluer les structures de coûts, les grilles tarifaires et optimiser les conditions de rentabilité."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en analyse de données & performance",
+          "bullets": [
+            "Réalisation d'études de marché et d'analyses concurrentielles ciblées, structurant des segments pour optimiser l'allocation des ressources et l'efficacité opérationnelle.",
+            "Conception de tableaux de bord de suivi des performances et des conversions sur indicateurs clés (KPI)."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en pilotage de données & suivi commercial",
+          "bullets": [
+            "Création d'un outil structuré sur Excel pour le suivi rigoureux des données, des échéances et des indicateurs de performance, assurant une visibilité accrue des processus.",
+            "Segmentation analytique des portefeuilles et gestion de comptes pour améliorer l'efficacité des reportings et du suivi."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Modèle de Pricing & Dashboard de Pilotage (EDHEC & EY)",
+          "bullets": [
+            "Conception d'un modèle de pricing B2B data-driven et d'analyse de l'élasticité prix pour optimiser la rentabilité par segment et harmoniser les structures tarifaires (Certifié \"Excellent\").",
+            "Création d'un Dashboard automatisé sur Excel pour le suivi en temps réel des KPIs financiers et commerciaux, fluidifiant le reporting de gestion et la prise de décision."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "",
+          "bullets": []
+        }
+      ],
+      "fetched_at": "2026-12-31T20:45:51.678Z"
+    },
+    {
+      "id": "2544393115",
+      "title": "Stage Marketing de Contenu & d’Influence (H/F)",
+      "company": "EIC - Experience Internship Canada",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-marketing-de-contenu-d%E2%80%99influence-h-f-at-eic-experience-internship-canada-4506592306",
+      "posted_at": "2026-12-31T03:34:55",
+      "employment_type": "INTERN",
+      "description": "Le Canada est un marché dynamique où le marketing joue un rôle clé dans la croissance des entreprises. Avec la digitalisation, l'innovation et l'analyse des données; les stratégies marketing nord-américaines évoluent sans cesse pour répondre aux attentes des consommateurs. EIC (Experience Internship Canada) est à la recherche de nouveaux talents pour rejoindre ses équipes dans le domaine du marketing digital. Les bureaux sont situés à Montréal, Toronto et Vancouver, offrant ainsi une expérience internationale enrichissante. En tant que membre de notre équipe marketing, vous participerez activement à l’optimisation des stratégies digitales et à la gestion des différents projets marketing selon les pays ciblés MISSIONS Vous Aurez Les Responsabilités Suivantes Analyse de marché et veille concurrentielle : Étudier les tendances, les comportements des consommateurs et les stratégies des concurrents pour identifier les opportunités dans le marketing digital. Création et gestion de contenus : Créer des articles, vidéos, visuels et infographies adaptés à chaque plateforme de communication. Mise en place de campagnes digitales : Élaborer et suivre des campagnes publicitaires sur les réseaux sociaux, le SEO/SEA, et les campagnes d’emailing pour maximiser la visibilité de l’entreprise. Optimisation de la relation client (CRM) : Mettre à jour et segmenter la base de données clients, analyser les interactions et proposer des actions de fidélisation et d’acquisition. Analyse des performances et reporting : Suivre les KPIs, analyser les résultats des actions marketing et proposer des optimisations pour améliorer l’impact des stratégies. Participation à des événements et activations marketing : Contribuer à l’organisation et la gestion d’événements (lancements de produits, salons, partenariats) pour promouvoir l’entreprise. Profil Recherché PROFIL RECHERCHÉ Formation : Étudiant(e) en école de commerce, marketing, communication ou digital (niveau Licence ou Master). Compétences : Connaissance des plateformes publicitaires (Facebook Ads, Google Ads), CRM, outils d’emailing et d’automatisation. Créativité et curiosité : Capacité à proposer des idées innovantes pour améliorer la stratégie marketing. Compétences analytiques : Aisance avec les chiffres et maîtrise d’Excel / Google Sheets pour l’analyse des données marketing. Communication : Capacité à rédiger des contenus engageants et à adapter le ton selon le public cible. Maîtrise des outils graphiques (un plus) : Connaissance de logiciels comme Canva, Photoshop, ou Illustrator. Langues : Un bon niveau d’anglais est un atout pour évoluer dans un environnement international. Présentation De La Structure EIC est le leader du placement de stagiaires internationaux au Canada. Notre mission est d’accompagner les étudiants internationaux afin de leur offrir une expérience de stage enrichissante en Amérique du Nord dans des conditions optimales ! Pourquoi choisir Experience Internship Canada ? 🌎 ✅ Plus de 200 entreprises partenaires ✅ 17 secteurs d’activité : Finance, Marketing, Informatique & Technologie, Immobilier, Ressources humaines, ONG, Ingénierie, Data Science, Sports… ✅ Leader sur le marché des stages internationaux au Canada (Montréal, Toronto, Vancouver,...)",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "start_date_match": "compatible",
+      "start_date_label": "未注明时间 / ASAP",
+      "category": "Marketing",
+      "match_score": 92,
+      "match_summary": "候选人具备扎实的数字营销、内容创作、受众细分、数据仪表盘及多渠道推广经验，与EIC的国际营销与内容创作实习岗位高度契合，实习经历中的视频制作与受众分析为核心加分项。",
+      "strengths": [
+        "拥有丰富的数字营销、内容创作与视频推介经验（单条播放量300-1000次）",
+        "具备强大的数据分析、受众细分（5类学生客群）与转化追踪能力",
+        "EDHEC商科背景，精通中、英、法三语，具备国际化视野与商务拓展能力"
+      ],
+      "matched_keywords": [
+        "Analyse de marché",
+        "Création de contenus",
+        "Campagnes digitales",
+        "CRM",
+        "Analyse des performances et reporting",
+        "Marketing",
+        "Excel"
+      ],
+      "missing_keywords": [
+        "Facebook Ads",
+        "Google Ads",
+        "SEO/SEA"
+      ],
+      "tailored_headline": "Stage Marketing de Contenu & Digital (6 mois) | Disponible février – mars 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en marketing de contenu & développement commercial",
+          "bullets": [
+            "Réalisation de 18 présentations vidéo et pitch decks ciblés (générant 300 à 1 000 vues chacun) pour renforcer la visibilité de projets énergétiques internationaux.",
+            "Création et analyse d'une base de données de 186 entreprises pour identifier les opportunités de marché et structurer des stratégies de communication et de prospection B2B."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing digital",
+          "bullets": [
+            "Réalisation d'études de marché cible et cartographie des segments prioritaires (5 segments étudiants) pour optimiser l'acquisition et le positionnement de la marque.",
+            "Conception de supports visuels, de contenus rédactionnels ciblés et de tableaux de bord de suivi des conversions, générant 74 visites qualifiées et 11 demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & CRM",
+          "bullets": [
+            "Gestion des comptes institutionnels et création de contenus éditoriaux ciblés pour renforcer l'engagement de la audience et la notoriété de la marque.",
+            "Mise en place d'un outil de suivi CRM sur Excel pour segmenter les prospects selon leurs besoins et optimiser les campagnes de fidélisation et d'acquisition."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Analyse de Marché & Dashboard de Performance (EDHEC & EY)",
+          "bullets": [
+            "Analyse quantitative et qualitative du comportement des consommateurs et de l'élasticité prix pour optimiser la stratégie de ciblage par segment (Projet certifié \"Excellent\").",
+            "Conception d'un Dashboard automatisé sur Excel pour suivre les KPIs marketing et commerciaux et fluidifier le reporting stratégique."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": []
+        }
+      ],
+      "fetched_at": "2026-12-31T20:45:51.678Z"
+    },
+    {
       "id": "2524574488",
       "title": "Alternant(e) Social Media & Création de contenu (H/F)",
       "company": "Osly Solutions",
@@ -8127,416 +8211,6 @@
         }
       ],
       "fetched_at": "2026-12-31T08:07:07.311Z"
-    },
-    {
-      "id": "2523746657",
-      "title": "un(e) Community Manager stagiaire",
-      "company": "JobAffinity by Intuition Software",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/un-e-community-manager-stagiaire-at-jobaffinity-by-intuition-software-4503469795",
-      "posted_at": "2026-12-17T11:24:39",
-      "employment_type": "INTERN",
-      "description": "Édité en France depuis 2009 par Intuition Software, JobAffinity propose une plateforme IA, en mode SaaS, de gestion des recrutements (ATS). Il s'adresse aux entreprises, réseaux multi-sites, cabinets de recrutement et acteurs publics. Ce sont actuellement plus de 400 clients, pour 10 000 utilisateurs, qui nous font confiance. On cherche une personne curieuse, à l’aise avec les réseaux sociaux et qui a envie de créer des contenus qui sortent de l’ordinaire, pour rejoindre notre équipe marketing. Ce que tu feras Créer des contenus pour nos réseaux : posts, carrousels, stories, Reels, TikTok, Shorts Créer des vidéos en motion design (animations, titres, infographies animées), de l’idée au rendu final Suivre les statistiques des réseaux, analyser les résultats et proposer des pistes pour faire progresser la communauté Répondre aux commentaires et aux messages, et animer la communauté au quotidien Surveiller la concurrence et les tendances (formats, sons, hashtags) pour alimenter nos idées Préparer les plannings éditoriaux et tenir le calendrier de publication Imaginer des contenus drôles sur la vie interne de l’entreprise, en t’appuyant sur les trends du moment Proposer tes propres idées de formats et de collaborations Ce qu’on recherche Une bonne connaissance des réseaux sociaux, et une vraie curiosité pour leurs codes Une appétence pour le motion design ou la création graphique animée De l’aisance avec les chiffres : lire un tableau de bord ne te fait pas peur De l’autonomie, de la créativité et le goût de tester Ce Que L'on Te Propose Un stage conventionné de 6 mois, Une gratification minimum de 682,50 € par mois, carte swile, prise en charge partielle du transport, Un rôle concret : tes idées seront lues, testées et peuvent devenir de vraies actions pour JobAffinity ! Des contenus réellement créés par toi, à ajouter à ton portfolio Et le plus dans tout ça ? Ici, les chiens sont les bienvenus au bureau. Une pause caresse entre deux réunions, ça change tout, et côté community management, les coulisses canines font toujours un carton sur les réseaux. Tu te reconnais ? Envoie-nous ton CV, un lien vers un contenu que tu as aimé créer (ou une idée de post pour nous) Pas besoin d’un CV parfait, on préfère un bon sens de l’humour et une idée qui nous surprend. Nous étudions chaque candidature sur ses compétences et sa motivation. Ce poste est ouvert à tous les profils, et nous sommes attentifs à l’accueil des personnes en situation de handicap. Notre Process De Recrutement Deux étapes, une réponse sous 7 jours après chaque entretien. Appel de 20-30 minutes avec la RH pour faire connaissance. Rencontre avec l'équipe Marketing et direction commerciale",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Marketing / Community Management",
-      "match_score": 88,
-      "match_summary": "La candidate possède une expérience solide en création de contenu vidéo (18 vidéos produites chez CGN) et en gestion de campagnes marketing segmentées. Son profil EDHEC apporte la rigueur analytique (dashboards Excel) demandée par le JD pour le suivi des statistiques.",
-      "strengths": [
-        "Expérience concrète en production de contenus vidéo avec des résultats d'audience mesurables (jusqu'à 1000 vues/vidéo)",
-        "Capacité démontrée à concevoir des tableaux de bord de suivi de performance (KPIs)",
-        "Maîtrise du français (B2/Courant) et de l'anglais, idéale pour une plateforme SaaS internationale"
-      ],
-      "matched_keywords": [
-        "réseaux sociaux",
-        "créer des contenus",
-        "vidéos",
-        "statistiques",
-        "tableau de bord",
-        "veille",
-        "plannings éditoriaux"
-      ],
-      "missing_keywords": [
-        "motion design",
-        "TikTok",
-        "Reels",
-        "Shorts"
-      ],
-      "tailored_headline": "Stage Community Manager / Marketing Digital (6 mois) | Disponible dès Janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire Marketing & Développement Commercial",
-          "bullets": [
-            "Production de 18 présentations vidéo et supports visuels pour des investisseurs, générant entre 300 et 1 000 vues par contenu pour accroître la visibilité de l'offre.",
-            "Veille concurrentielle et analyse de 186 entreprises françaises pour identifier les tendances du marché et adapter les argumentaires de communication.",
-            "Coordination de réunions transverses (technique, commercial, marketing) pour assurer la cohérence des messages diffusés aux partenaires internationaux."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire Marketing Digital & Contenu",
-          "bullets": [
-            "Conception de supports de communication et de contenus rédactionnels segmentés par audience (SHS, Business, STEM), générant 74 visites qualifiées sur la plateforme.",
-            "Mise en place d'un dashboard de suivi des conversions pour analyser l'efficacité des campagnes et proposer des optimisations basées sur les données."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire Brand Marketing & Community Management",
-          "bullets": [
-            "Gestion de comptes institutionnels et création de contenus éditoriaux ciblés pour renforcer l'engagement de la communauté et la notoriété de la marque.",
-            "Structuration d'un outil de suivi des interactions clients sur Excel, permettant d'optimiser le calendrier de relance et d'améliorer le taux de conversion."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : Dashboard de Pilotage & Analyse de Performance (EDHEC)",
-          "bullets": [
-            "Conception d'un tableau de bord automatisé sur Excel synthétisant les KPIs commerciaux et financiers pour faciliter le reporting et la prise de décision.",
-            "Analyse de données pour optimiser la stratégie de segmentation, démontrant une forte aisance avec les chiffres et les outils de pilotage."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "Recherche en Négociation Commerciale (NUS)",
-          "bullets": [
-            "Analyse des moteurs décisionnels pour structurer des propositions à forte valeur ajoutée."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-17T15:50:11.634Z"
-    },
-    {
-      "id": "2523747571",
-      "title": "Stage - Chef de produit éditorial et marketing (F/H) - PLASTOY",
-      "company": "Média-Participations",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-chef-de-produit-%C3%A9ditorial-et-marketing-f-h-plastoy-at-m%C3%A9dia-participations-4502353789",
-      "posted_at": "2026-12-17T10:41:54",
-      "employment_type": "INTERN",
-      "description": "Description de l'entreprise Depuis 1982, Plastoy s'est imposé comme l'un des leaders du marché des figurines. La société maîtrise un savoir-faire unique, de la sélection de licences de personnages à la conception, en passant par le prototypage et le contrôle qualité de ses figurines en plastique et en résine. Grâce à son studio de création et à ses ateliers de sculpture et de moulage en Normandie, Plastoy s'appuie sur une expertise reconnue. Son label Collectoys, associé à une exigence de qualité, fait de Plastoy un acteur incontournable dans l'univers de la licence. Chaque année, Plastoy et Collectoys réunissent des générations autour de licences emblématiques de la Pop Culture telles que One Piece, Naruto, Dragon Ball, Jujutsu Kaisen, Solo Leveling, ainsi que des licences intemporelles comme Astérix, Marsupilami, les Schtroumpfs, ou Goldorak… PLASTOY est une filiale du Groupe Média-Participations 3ème Groupe d’édition Français. Description du poste Sous la responsabilité des chefs de produits marketing, vous contribuerez activement au lancement et au développement des produits. Vous participerez également à la création et à l'évolution des supports graphiques ainsi qu'à la rédaction des documents commerciaux. Vous évoluerez au sein de l’univers des produits dérivés, regroupant plusieurs marques et identités, avec pour objectif de renforcer la visibilité et la notoriété des produits sur le marché. Vos Missions Principales Briefs et suivi de création : Gérer les briefs pour la création des contenus liés aux produits, le suivi des plannings, l’approbation, les fiches produits, et les tarifs. Coordination et suivi de production : Assurer la coordination et le suivi de la production des éléments graphiques marketing et la mise à jour des contenus. Élaboration de présentations : Créer des présentations sur les produits pour les supports commerciaux. Pilotage des campagnes marketing : Participer à la gestion et à l'exécution des campagnes marketing. Animation des réseaux sociaux : Contribuer à l’animation et à la gestion de nos réseaux sociaux. Veille concurrentielle et sectorielle : Effectuer une veille pour analyser les tendances du marché et les actions des concurrents Qualifications Qualités personnelles Ouvert et dynamique, avec un excellent relationnel, vous êtes à l'aise face à de nombreux interlocuteurs. Rigoureux(se) et organisé(e), vous savez gérer plusieurs projets simultanément. Vous aimez structurer vos idées et avez une bonne capacité d’analyse. Compétences techniques Maîtrise appréciée des logiciels : Canva, Photoshop, InDesign, PowerPoint, Word, Excel. Bonne connaissance de l’anglais. Intérêts Passion pour la pop culture, y compris les jeux vidéo, le cinéma et l'animation japonaise. Formations Et Expériences Étudiant(e) en école de commerce, marketing ou formation universitaire équivalente (minimum Bac+3) Une première expérience réussie en gestion de projet ou marketing serait un plus. Informations complémentaires Date de début de stage : dès que possible Durée du stage : 6 mois",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Marketing / Project Management",
-      "match_score": 88,
-      "match_summary": "Yingqi 拥有 EDHEC 商学院背景及流利的法英双语能力，非常符合岗位要求。其在市场营销（PYED）和品牌推广（OSS）实习中展现的 Canva 视觉设计、内容创作及数据看板能力，与 JD 中的产品手册制作、社交媒体运营及营销活动执行高度契合。",
-      "strengths": [
-        "内容创作与视觉设计：在 CGN 和 PYED 实习中均有视频制作和 Canva 视觉物料设计经验",
-        "项目协调与严谨性：具备跨部门沟通经验，并能独立搭建 Excel 追踪系统管理复杂流程",
-        "多语言与跨文化背景：法语 B2 且具备国际化视野，适合 Média-Participations 的多元文化环境"
-      ],
-      "matched_keywords": [
-        "Chef de produit",
-        "Marketing",
-        "Canva",
-        "PowerPoint",
-        "Veille concurrentielle",
-        "Supports graphiques",
-        "Réseaux sociaux"
-      ],
-      "missing_keywords": [
-        "Photoshop",
-        "InDesign",
-        "Pop Culture (explicit interest)"
-      ],
-      "tailored_headline": "Stage Assistant Chef de Produit Marketing & Éditorial (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en Gestion de Projet & Coordination Commerciale",
-          "bullets": [
-            "Coordination de réunions transverses entre les départements technique, marketing et commercial pour structurer les offres et les conditions de partenariat.",
-            "Création de 18 supports de présentation vidéo (300 à 1 000 vues par vidéo) pour promouvoir des opportunités d'investissement et renforcer la visibilité des projets.",
-            "Réalisation d'une veille sectorielle et analyse de 186 entreprises pour évaluer leur viabilité opérationnelle et leur positionnement sur le marché."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire Marketing & Communication Visuelle",
-          "bullets": [
-            "Conception de supports de communication visuelle (Canva) et rédaction de contenus promotionnels adaptés à 5 segments cibles, générant 74 visites qualifiées.",
-            "Mise en place d'un tableau de bord de suivi (Dashboard) pour analyser l'efficacité des campagnes et optimiser les taux de conversion.",
-            "Analyse concurrentielle et cartographie des filières universitaires pour identifier les opportunités de croissance sur le marché cible."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire Promotion de la Marque & Contenu Éditorial",
-          "bullets": [
-            "Gestion de l'image de marque et création de contenus éditoriaux ciblés pour les réseaux sociaux afin d'accroître l'engagement de l'audience.",
-            "Optimisation du suivi des négociations via un outil Excel structuré (profils clients, comptes rendus, relances), garantissant une gestion rigoureuse du pipeline."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": [
-            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers pour fluidifier le reporting et le pilotage produit.",
-            "Analyse de l'élasticité prix pour optimiser la rentabilité des segments B2B (Projet certifié 'Excellent')."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Recherche : Comportement Organisationnel & Négociation (NUS)",
-          "bullets": [
-            "Analyse des moteurs décisionnels des parties prenantes pour structurer des propositions de valeur et des accords gagnant-gagnant."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-17T15:50:11.634Z"
-    },
-    {
-      "id": "2523739931",
-      "title": "Stage – Assistant.e Communication et Commercial – Label Cascades Audio – Ellipsanime Production",
-      "company": "Média-Participations",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-assistant-e-communication-et-commercial-%E2%80%93-label-cascades-audio-%E2%80%93-ellipsanime-production-at-m%C3%A9dia-participations-4502366439",
-      "posted_at": "2026-12-17T10:41:54",
-      "employment_type": "INTERN",
-      "description": "Description de l'entreprise Média Participations est un groupe d’édition, de presse, de production audiovisuelle et de logiciels de loisirs, troisième groupe d’édition français et leader européen de la bande dessinée. Lancé en 2023, Cascades est le label audio du groupe Média-Participations. Cascades produit des livres audio et des séries audio immersives adaptées d’univers BD ou audiovisuels. Le catalogue couvre une large gamme de genres (littérature, polars, romance, science-fiction et fantasy, histoire et biographies, non-fiction, jeunesse), mais propose aussi des adaptations d’univers BD et audiovisuels. Description du poste Sous la responsabilité de la Responsable commerciale et marketing de Cascades, vos principales missions seront : Création, planification et publication des contenus du compte Instagram @cascades_audio : vidéos, publications statiques et en stories, à raison de 2 à 3 posts par semaine Gestion et animation de la communauté Instagram de Cascades : modération du compte, réponse aux commentaires et aux messages privés Relation avec les influenceurs : échanges écrits, envois de services de presse digitaux (réponses aux sollicitations et propositions spontanées ciblées), repartage de contenus, organisation de jeux-concours et de cross-posts Veille commerciale et recherche de tendances Social Media, identification d’influenceurs et mise en place de partenariats Coordination avec les équipes de Community Management des éditeurs grand format (lancements simultanés, opérations de cross-promotion, etc.) Création de contenus paid-media : plus occasionnel Envoi des services de presse numériques (influenceurs, presse, éditeurs grand format…) Aide à la préparation des présentations commerciales : présentation mensuelle des enjeux au diffuseur Aide à la préparation et la mise en page de nos catalogues, de nos présentations pour les clients ou les éditeurs grand format Appui à l’organisation de divers événements (festivals, performances, etc.) Qualifications Ecole de commerce / école de communication et marketing Spécialité Industries culturelles et créatives appréciée Connaissance approfondie des réseaux sociaux Appétence pour le montage vidéo, le graphisme et le storytelling Excellentes compétences rédactionnelles Maîtrise de Powerpoint, Photoshop, InDesign, Canva et d’un logiciel de montage vidéo Rigueur, organisation, autonomie, créativité, force de proposition Un goût pour l’audio et le monde du livre est un vrai plus Informations complémentaires Début du contrat : janvier 2027 Durée : 6 mois",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Marketing & Communication / Commercial",
-      "match_score": 88,
-      "match_summary": "La candidate possède un profil hybride idéal : une formation en école de commerce (EDHEC) couplée à une licence de français, et une expérience concrète en création de contenus vidéo et supports visuels (Canva, montage). Son expérience en prospection et en gestion de partenariats chez CGN et OSS s'aligne parfaitement avec les missions commerciales et d'influence du poste.",
-      "strengths": [
-        "Maîtrise courante du français et de l'anglais pour la rédaction et les relations partenaires",
-        "Expérience avérée en création de contenus multimédias (18 vidéos produites, supports Canva)",
-        "Capacité de coordination commerciale et suivi de partenariats (CRM et outils de suivi)"
-      ],
-      "matched_keywords": [
-        "Communication",
-        "Commercial",
-        "Réseaux sociaux",
-        "Montage vidéo",
-        "Canva",
-        "Influenceurs",
-        "PowerPoint",
-        "Événements"
-      ],
-      "missing_keywords": [
-        "Photoshop",
-        "InDesign",
-        "Industries culturelles et créatives"
-      ],
-      "tailored_headline": "Stage Assistant Communication et Commercial (6 mois) | Disponible dès janvier 2027 | EDHEC Business School",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en Développement Commercial & Communication",
-          "bullets": [
-            "Réalisation de 18 supports de présentation vidéo (300 à 1 000 vues chacun) pour promouvoir des opportunités d'investissement, incluant le montage et le storytelling visuel.",
-            "Prospection B2B et identification de partenaires stratégiques lors du salon EnerGaïa ; sécurisation de 3 entretiens avec des responsables marketing de grands groupes (dont EDF).",
-            "Coordination de réunions transverses entre les équipes techniques et commerciales pour structurer les offres et assurer le suivi des accords-cadres et NDA."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire Marketing & Création de Contenu",
-          "bullets": [
-            "Conception de supports de communication visuelle et rédaction de contenus ciblés par segment d'audience (SHS, Business, STEM) via Canva, générant 74 visites qualifiées.",
-            "Analyse de marché et veille concurrentielle pour identifier les tendances et segments prioritaires, optimisant l'engagement sur la plateforme."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire Promotion de la Marque & Suivi Commercial",
-          "bullets": [
-            "Gestion de l'image de marque sur les réseaux sociaux et création de contenus éditoriaux ciblés pour accroître la notoriété et l'engagement de la communauté.",
-            "Optimisation du suivi des relations clients et partenaires via la création d'un tracker Excel structuré, garantissant une réactivité maximale dans les relances."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": [
-            "Conception d'un Dashboard automatisé sur Excel pour le suivi des KPIs commerciaux et financiers, facilitant le reporting et la mise en page des présentations de résultats."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Recherche : Négociation et Comportement Organisationnel (NUS)",
-          "bullets": [
-            "Analyse des leviers de décision des parties prenantes pour structurer des propositions de partenariat gagnant-gagnant et optimiser la gestion des relations influenceurs/éditeurs."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-17T15:50:11.634Z"
-    },
-    {
-      "id": "2523745776",
-      "title": "Stage - Assistant marketing (F/H) Mango/Rustica/Secret d'étoiles",
-      "company": "Média-Participations",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-marketing-f-h-mango-rustica-secret-d-%C3%A9toiles-at-m%C3%A9dia-participations-4502354904",
-      "posted_at": "2026-12-17T10:41:51",
-      "employment_type": "INTERN",
-      "description": "Description de l'entreprise Mango éditions, Rustica éditions et Secret d'étoiles sont des marques de la maison Fleurus Editions. Mango éditions : Mango est un éditeur de livres pratiques inscrits dans l’air du temps, écrits et illustrés par des professionnels qui mettent leur savoir, technique ou théorique, à la portée de leurs lecteurs, des livres pratiques pour apprendre ou se divertir. Mango accompagne ses lecteurs dans leurs envies, leurs besoins. Des lecteurs soucieux de leur qualité de vie qui investissent leurs passions et souhaitent mettre en pratique tout ce qui pourra contribuer à leur bien-être. Rustica éditions : Depuis 1928, les éditions Rustica transmettent les savoir-faire et les valeurs qui leur sont chères autour des thèmes liés à la nature, aux animaux et au jardin, ainsi que les préoccupations de notre société actuelle autour de l'écologie et de l’épanouissement personnel. Leader sur le marché du jardinage et de la permaculture, les éditions Rustica ont à cœur d’offrir une production éditoriale riche et variée, en gardant la nature comme ADN et avec toujours la même exigence de qualité. Secret d’étoiles est une maison d’édition dédiée à l’ésotérisme qui s’adresse à tous ceux qui souhaitent illuminer leur quotidien ou lui donner plus de profondeur : sorcières, alchimistes, chamans, thérapeutes de l’âme, amateurs de tarologie ou d’astrologie… Nous répondons à ces besoins par une production diversifiée, sous différentes formes et approches : essais, beaux livres, témoignages, livres pratiques, livres objets… tous écrits par des auteurs passionnés et spécialistes dans leur domaine : conférenciers, thérapeutes, énergéticiens… Description du poste Marketing Operationnel Au sein du service marketing, vous assisterez la Cheffe de produit Mango et la Cheffe de produit Rustica/Secret d’étoiles sur les missions suivantes : Aide à la préparation de présentations commerciales et rédaction d’argumentaires commerciaux Conception et développement d'outils marketing et promotionnels destinés à la force de vente (PLV, affiches, catalogues…) Communication Réalisation de briefs et suivi de projet avec des graphistes (publicités, PLV, bons de commande…) Création de contenus visuels à destination des sites marchands (pages A+, bannières…) Participation aux animations des sites internet de chaque marque Rédaction de briefs pour les newsletters Etudes Et Analyses De Marché Réalisation ponctuelle d'études de marché Veille concurrentielle Missions évolutives en fonction de votre profil et de vos qualités. Qualifications De formation bac +4/5, vous êtes à la fois rigoureux(se), autonome, curieux(se) et avez une appétence pour le monde de la culture. Gérer différents projets et de multiples intervenants ne vous fait pas peur. Vous êtes à l’aise avec le pack Office. Des connaissances en création de visuels sont un plus. Vous faites preuve de bonnes capacités rédactionnelles et relationnelles. Une première expérience en marketing est souhaitable. Informations complémentaires Durée du stage : 6 mois Avantages : réduction sur les ouvrages du groupe, prise en charge de l'abonnement de transport à hauteur de 75%, restaurant d'entreprise.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Marketing / Project Management",
-      "match_score": 88,
-      "match_summary": "Profil très pertinent grâce à une expérience directe en marketing opérationnel (PYED) et en promotion de marque (OSS). La capacité à créer des supports visuels et à mener des études de marché correspond parfaitement aux besoins de Fleurus Editions.",
-      "strengths": [
-        "Expérience concrète en création de contenus visuels et rédactionnels pour différents segments de clientèle",
-        "Maîtrise des outils d'analyse de marché et de veille concurrentielle",
-        "Forte rigueur organisationnelle démontrée par la gestion de bases de données et de tableaux de bord"
-      ],
-      "matched_keywords": [
-        "Marketing opérationnel",
-        "Études de marché",
-        "Veille concurrentielle",
-        "Supports de présentation",
-        "Contenus visuels",
-        "Pack Office",
-        "Briefs"
-      ],
-      "missing_keywords": [
-        "PLV",
-        "Pages A+",
-        "Newsletters",
-        "Édition / Culture"
-      ],
-      "tailored_headline": "Stage Assistant Marketing Opérationnel & Communication (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en Développement Commercial & Conseil",
-          "bullets": [
-            "Constitution et analyse d'une base de 186 entreprises pour évaluer leur viabilité opérationnelle ; réalisation de 18 présentations vidéo promotionnelles (300 à 1 000 vues chacune).",
-            "Coordination de réunions transverses avec les pôles technique et marketing pour structurer les grilles tarifaires et les conditions commerciales de 3 fournisseurs.",
-            "Suivi de projets et gestion de la documentation de conformité (NDA, accords-cadres) pour sécuriser des partenariats internationaux."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire Marketing Opérationnel",
-          "bullets": [
-            "Réalisation d'études de marché et d'analyses concurrentielles pour une plateforme étudiante ; identification et ciblage de 5 segments de clientèle prioritaires.",
-            "Conception de supports de présentation et de contenus visuels (via Canva) adaptés par profil (SHS, Business, STEM), générant 74 visites qualifiées.",
-            "Mise en place d'un tableau de bord de suivi sur Excel pour mesurer l'efficacité des campagnes promotionnelles et le taux de conversion."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en Promotion de la Marque & Suivi Commercial",
-          "bullets": [
-            "Création de contenus éditoriaux ciblés pour les réseaux sociaux de l'agence afin de renforcer la notoriété de la marque et l'engagement de l'audience.",
-            "Développement d'un outil structuré de suivi des négociations sur Excel, optimisant la relance client et la gestion du pipeline commercial sans aucune perte de lead."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard (EDHEC & EY)",
-          "bullets": [
-            "Analyse quantitative de l'élasticité prix pour optimiser la rentabilité par segment de marché (Projet certifié 'Excellent').",
-            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux pour fluidifier le reporting et la prise de décision."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Recherche : Comportement Organisationnel & Négociation (NUS Singapour)",
-          "bullets": [
-            "Analyse des moteurs décisionnels des parties prenantes pour structurer des propositions à valeur partagée et des accords gagnant-gagnant."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-17T15:50:11.634Z"
-    },
-    {
-      "id": "2523742477",
-      "title": "Stage assistant marketing et communication - éditions Little Urban (F/H) DARGAUD",
-      "company": "Média-Participations",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-marketing-et-communication-%C3%A9ditions-little-urban-f-h-dargaud-at-m%C3%A9dia-participations-4502368381",
-      "posted_at": "2026-12-17T10:41:47",
-      "employment_type": "INTERN",
-      "description": "Description de l'entreprise Créée en 2015, Little Urban est une maison d’édition spécialisée en littérature jeunesse. Respectant un rythme de 2 titres par mois en moyenne, le catalogue se structure autour d’un genre majeur : l’album, avec comme unique exigence, la qualité graphique ET textuelle. Selon cette même ligne, des nouvelles collections ont vu le jour : premières lectures, documentaires, jeux, et depuis 2020 des romans d’exception pour les 9-12 ans. Description du poste Le/la stagiaire assistera le service communication et marketing sur le suivi des opérations de promotion et des relations libraires. Aide à La Relation Libraire Organisation logistique (billets de train, hôtel etc.) Aide aux envois et commandes Création De Contenus Tenu et mise à jour de l’agenda sur le site Réalisation et mise en ligne des ateliers Aide pour les réseaux sociaux : prise de photo et Reels, animation sur Instagram (story, répondre aux commentaires), brainstorming sur les contenus à venir. Veille concurrentielle sur les réseaux Aide à la préparation des outils commerciaux : réalisation des programmes et argumentaires de vente Qualifications De formation supérieure : BAC +4/5, école de commerce, de communication ou spécialisé dans la promotion et commercialisation du livre. Autonomie, rigueur, bonnes capacités rédactionnelles et créativité. Maitrise du Pack Office. Maitrise de la suite Adobe ou d’un outil de création de contenus est un plus. Informations complémentaires Stage de 4 à 6 mois Date de début de stage : 04/01/2027",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Marketing",
-      "match_score": 88,
-      "match_summary": "候选人的市场营销实习经历（如内容创作、社媒运营、短视频制作及商业文案）与该出版社营销助理岗位高度契合，EDHEC商科背景赋予其优秀的商务与项目统筹能力。",
-      "strengths": [
-        "具备扎实的市场营销、内容创作与社媒运营经验（制作过多条播放量达上千的视频及视觉推介物料）",
-        "法国EDHEC商科高商背景，具备出色的结构化思维、团队协作与项目执行能力"
-      ],
-      "matched_keywords": [
-        "école de commerce",
-        "réseaux sociaux",
-        "création de contenus",
-        "communication",
-        "Pack Office",
-        "stage"
-      ],
-      "missing_keywords": [
-        "suite Adobe",
-        "relations libraires"
-      ],
-      "tailored_headline": "Stage Assistant Marketing et Communication (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & marketing",
-          "bullets": [
-            "Réalisation de 18 présentations vidéo et supports de communication visuelle générant 300 à 1 000 vues chacun pour valoriser les offres auprès des partenaires.",
-            "Coordination des supports commerciaux et marketing en lien avec les équipes techniques pour structurer les argumentaires de vente."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing",
-          "bullets": [
-            "Conception de supports de présentation, contenus ciblés par profil et animation des campagnes sur les canaux digitaux, générant 74 visites qualifiées et 11 demandes de consultation.",
-            "Réalisation d'études de marché cible et d'analyses concurrentielles pour identifier les segments prioritaires et adapter la stratégie de communication."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & suivi commercial",
-          "bullets": [
-            "Création de contenus éditoriaux ciblés et gestion des comptes institutionnels pour renforcer la notoriété de la marque et l'engagement de l'audience.",
-            "Mise en place d'un outil structuré de suivi et segmentation des prospects pour optimiser la conversion et le pipeline commercial."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": false,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": []
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": []
-        }
-      ],
-      "fetched_at": "2026-12-17T15:50:11.634Z"
     },
     {
       "id": "2525039635",
@@ -11826,51 +11500,50 @@
       "language": "fr",
       "is_excluded_category": false,
       "exclude_reason": "",
+      "start_date_match": "compatible",
+      "start_date_label": "ASAP/可协商",
       "category": "Marketing",
       "match_score": 88,
-      "match_summary": "候选人在市场营销、内容创作、竞品调研与商业支持方面具备坚实经验（如青年就业平台实习及新能源海外项目视频推介），完美契合该初创公司 Marketing & Communication 实习岗位需求。",
+      "match_summary": "该岗位为市场营销与传讯实习，候选人在PYED平台的市场调研、受众细分及视频制作等经验上高度契合，但由于候选人寻求6个月全职且该岗位为非全薪2个月，需注意匹配度。",
       "strengths": [
-        "具备扎实的市场调研与竞品分析能力，曾独立识别目标客群并搭建看板追踪推广效果",
-        "拥有出色的多渠道内容创作与视频营销经验，单条视频播放量达 300–1,000 次",
-        "EDHEC 商科背景与出色的跨部门沟通、销售支持及数字化工具应用能力"
+        "拥有扎实的市场调研、受众细分（5类客群）与营销文案创作经验",
+        "具备视频内容制作与数据仪表盘追踪能力，契合数字营销需求"
       ],
       "matched_keywords": [
-        "Marketing",
-        "Communication",
-        "Campagnes marketing",
-        "Études de marché",
-        "Réseaux sociaux",
-        "Veille",
-        "Contenus"
+        "marketing",
+        "communication",
+        "études de marché",
+        "réseaux sociaux",
+        "campagnes marketing"
       ],
       "missing_keywords": [
-        "Non rémunéré (岗位属性)",
-        "Stage 2 mois (岗位时长要求偏短)"
+        "service client",
+        "non rémunéré"
       ],
-      "tailored_headline": "Stagiaire en Marketing & Communication (6 mois) | EDHEC PGE | Disponible dès janvier 2027",
+      "tailored_headline": "Stage Assistant Marketing & Communication (6 mois) | Disponible février – mars 2027",
       "tailored_experiences": [
         {
           "id": "exp-cgn",
           "role": "Stagiaire en développement commercial & marketing",
           "bullets": [
-            "Réalisation de 18 présentations vidéo (300 à 1 000 vues chacune) et production de contenus visuels et de pitch decks dans le cadre de projets énergétiques internationaux.",
-            "Coordination de la communication et des supports de présentation lors d'actions commerciales sur le terrain (salon EnerGaïa) et suivi de partenariats."
+            "Prospection B2B terrain au salon EnerGaïa pour un client (CLOU Electronics), segmentation rapide de leads et entretiens sécurisés avec des responsables marketing.",
+            "Production de 18 vidéos de présentation d'entreprises générant 300 à 1 000 vues chacune pour soutenir la stratégie de visibilité."
           ]
         },
         {
           "id": "exp-pyed",
           "role": "Stagiaire au département marketing",
           "bullets": [
-            "Réalisation d'études de marché cible et d'analyses concurrentielles ; cartographie des filières et identification de 5 segments prioritaires.",
-            "Conception de supports de communication, de contenus ciblés par profil et suivi des performances via tableau de bord, générant 74 visites qualifiées et 11 demandes de consultation."
+            "Réalisation d'études de marché cible, d'analyses concurrentielles et identification de 5 segments prioritaires pour une plateforme internationale.",
+            "Conception de contenus ciblés par profil, supports visuels et suivi des performances marketing, générant 74 visites qualifiées et 11 consultations."
           ]
         },
         {
           "id": "exp-oss",
           "role": "Stagiaire en promotion de la marque & suivi commercial",
           "bullets": [
-            "Création de contenus éditoriaux ciblés et gestion de comptes institutionnels pour renforcer la notoriété et l'engagement de la marque.",
-            "Mise en place d'un outil structuré de suivi sur Excel (profils clients, comptes rendus, relances) pour optimiser la conversion des prospects."
+            "Création d'un outil structuré de suivi sur Excel et gestion des comptes institutionnels pour renforcer la notoriété de la marque.",
+            "Segmentation des prospects et création de contenus éditoriaux ciblés pour améliorer l'engagement et l'acquisition."
           ]
         }
       ],
@@ -11878,7 +11551,7 @@
         {
           "id": "proj-easysales",
           "included": false,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
           "bullets": []
         },
         {
@@ -11886,11 +11559,11 @@
           "included": true,
           "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
           "bullets": [
-            "Analyse des comportements d'audience et des leviers décisionnels dans les interactions B2B pour structurer des propositions de valeur adaptées."
+            "Analyse des moteurs décisionnels des parties prenantes pour structurer des propositions de communication et des accords ciblés."
           ]
         }
       ],
-      "fetched_at": "2026-12-31T08:07:07.311Z"
+      "fetched_at": "2026-12-31T20:45:51.678Z"
     },
     {
       "id": "2543991310",
@@ -12058,6 +11731,255 @@
         }
       ],
       "fetched_at": "2026-12-31T08:07:07.311Z"
+    },
+    {
+      "id": "2545095948",
+      "title": "Stagiaire - Chargé(e) de projet, équipe Animation communautaire",
+      "company": "Les entreprises s'engagent",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stagiaire-charg%C3%A9-e-de-projet-%C3%A9quipe-animation-communautaire-at-les-entreprises-s-engagent-4505753714",
+      "posted_at": "2026-12-31T18:00:43",
+      "employment_type": "INTERN",
+      "description": "Les entreprises s’engagent LOCALISATION ADMINISTRATIVE ET GÉOGRAPHIQUE DU STAGE ORGANISME : Les entreprises s’engagent LOCALISATION : Paris centre 2 jours de télétravail possibles (mardi et vendredi) DESCRIPTION DU STAGE Description de la Communauté “Les entreprises s’engagent” “Les entreprises s’engagent”, c’est la Communauté des entreprises qui agissent pour une société inclusive et un monde durable. Emploi et accompagnement des jeunes et des habitants des quartiers prioritaires de la ville (QPV), transition écologique, inclusion par le sport, lutte contre la récidive, emploi des seniors… : elle permet à chaque entreprise qui le souhaite de passer à l’action grâce à des outils clé en main, des événements de sensibilisation et le partage de bonnes pratiques entre pairs. Elle rassemble à ce jour 110 000 entreprises, 101 clubs départementaux et 500 personnes mobilisées quotidiennement partout en France autour de coalitions inédites réunissant entreprises, services de l’État, collectivités, associations et leaders engagés Site internet : https://lesentreprises-sengagent.gouv.fr/ Description du stage Dans le cadre de votre stage de fin d’études (ou de césure), vous rejoindrez l’équipe nationale chargée de l’animation des clubs. La fonction animation communautaire a pour mission d’accompagner, d’outiller et de suivre l’activité des 101 clubs départementaux. Nous sommes au centre des différentes fonctions de l’équipe nationale (partenariat, communication, développement, etc.) pour diffuser à l’ensemble des clubs les enjeux de la Communauté. VOS MISSIONS PRINCIPALES Animation des clubs : Contribuer au développement de la stratégie d’animation et de montée en puissance des clubs ; Renforcer le lien avec les clubs en garantissant une expérience d'accueil fluide et engageante et en répondant aux différentes demandes (mail, téléphone…); Être en suivi des actions mises en place partout en France et soutien au déploiement des formats nationaux propres à chaque thématique de la Communauté ; Cartographier, évaluer, repérer les difficultés, mais aussi les réussites des clubs sur les territoires afin d’y apporter un accompagnement spécifique. Développement de ressources et accompagnement des clubs : Participer à la diffusion du cadre d’action national et aide à la conception des ressources de la Communauté sur lesquels peuvent s’appuyer les animateurs des clubs, et au suivi de l'appropriation des enjeux nationaux ; Développer de ressources pédagogiques opérationnelles (guides pratiques, tutoriels, fiches réflexes, kits de mobilisation) à destination des clubs ; Capitaliser sur les retours d'expérience du terrain pour diffuser les bonnes pratiques et veiller à l'appropriation des outils par l'ensemble du réseau. Suivi de l’organisation et du développement des clubs : Contribuer activement à l’élaboration et l’amélioration continue des processus de suivi des clubs en étant force de proposition et d’initiative ; Être garant de l’accès aux outils par les différentes parties prenantes des clubs, et de l’expérience d’accueil des parties prenantes des clubs lors de leur arrivée et leur départ de la Communauté ; Assurer le contrôle documentaire des clubs et alerter en cas de dérive. Profil recherché Étudiant(e) en Master (Bac+4/5) en : Sciences politiques / affaires publiques Économie / politiques publiques École de commerce (orientation RSE / stratégie / innovation sociale) Institut d’études politiques Management de projet / développement territorial Avec un fort intérêt pour : L’engagement des entreprises Les sujets RSE La mobilisation d’acteurs publics et privés Compétences et savoir-faire Communication et travail d’équipe: aisance à l’oral (visioconférence et téléphone) pour contribuer à former et fédérer des interlocuteurs variés, polyvalence pour travailler en équipe sur des sujets transverses, ; Gestion de projet, maîtrise de la gestion de projet, prise d’initiative dans une dynamique d’amélioration continue et esprit d’action orienté résultats. Rigueur organisationnelle et autonomie dans le travail ; Rédaction et création de supports : bonne capacité rédactionnelle pour contribuer à la conception des parcours de formation et de supports clairs, maîtrise du Pack office (Excel, Word, PowerPoint); La connaissance des enjeux liés au secteur public, à la RSE, à l’engagement des entreprises et de l’Etat et ses mécanismes (subvention, DDETS, etc) est un plus. Qualités personnelles Très bon relationnel et capacité d’adaptation avec une dive",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "start_date_match": "compatible",
+      "start_date_label": "ASAP / 未明确标注（兼容2027年2-3月）",
+      "category": "Project Management / CSR",
+      "match_score": 88,
+      "match_summary": "候选人的 EDHEC 商学院背景与法语专业优势高度契合岗位要求。其在 CGN 的跨部门协调经验及在 OSS 建立的结构化追踪流程，能完美胜任 JD 中提到的‘俱乐部动画’与‘过程监控’职责。虽然过往经历偏商业，但其项目管理方法论可直接迁移至 RSE/社会创新领域。",
+      "strengths": [
+        "法语专业背景结合 EDHEC 商学院教育，具备极佳的跨文化沟通与文档撰写能力",
+        "具备极强的结构化思维，有从零搭建 Excel 追踪系统与自动化看板的实战经验",
+        "拥有在大型能源展会（EnerGaïa）现场协调多方利益相关者的实战能力"
+      ],
+      "matched_keywords": [
+        "Gestion de projet",
+        "Animation",
+        "Rigueur organisationnelle",
+        "Supports de présentation",
+        "Excel",
+        "Reporting",
+        "RSE"
+      ],
+      "missing_keywords": [
+        "Secteur public",
+        "DDETS",
+        "Politiques publiques"
+      ],
+      "tailored_headline": "Stage Chargé(e) de projet - Animation communautaire (6 mois) | Disponible février – mars 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en coordination de projet & développement",
+          "bullets": [
+            "Coordination de réunions transverses entre les pôles technique, commercial et marketing pour structurer les partenariats et les conditions de collaboration.",
+            "Gestion et suivi opérationnel de 3 accords internationaux (contrats et NDA), assurant la conformité documentaire et le respect des jalons.",
+            "Analyse et screening de 186 entreprises pour évaluer leur viabilité opérationnelle, démontrant une forte rigueur dans le contrôle documentaire."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire Marketing & Animation de réseau",
+          "bullets": [
+            "Conception de supports pédagogiques et de kits de communication segmentés par profil, générant une augmentation de l'engagement des cibles (74 visites qualifiées).",
+            "Mise en place d'un dashboard de suivi de performance pour piloter les actions de sensibilisation et optimiser les taux de conversion."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en gestion de processus & suivi des relations",
+          "bullets": [
+            "Optimisation de l'expérience d'accueil et de suivi via la création d'un outil Excel structuré (tracking des interactions, comptes rendus, relances), garantissant zéro perte d'information.",
+            "Segmentation des parties prenantes et création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et l'adhésion au réseau."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Conception d'un outil de reporting automatisé sur Excel synthétisant les KPIs pour fluidifier la prise de décision managériale.",
+            "Analyse de données complexes pour identifier les leviers d'optimisation et de rentabilité (Certifié \"Excellent\")."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Recherche : Négociation & Gestion des Parties Prenantes (NUS)",
+          "bullets": [
+            "Étude des moteurs décisionnels des parties prenantes pour structurer des propositions à valeur partagée et des accords gagnant-gagnant."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-31T20:45:51.678Z"
+    },
+    {
+      "id": "2544727019",
+      "title": "Chef de projet digital (H/F Stage)",
+      "company": "PUSH ARTST",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/chef-de-projet-digital-h-f-stage-at-push-artst-4505735995",
+      "posted_at": "2026-12-31T13:00:51",
+      "employment_type": "INTERN",
+      "description": "La nouvelle scène de l'indépendance musicale PUSH. développe une plateforme dédiée à la connexion entre artistes, labels et auditeurs pour faire émerger la prochaine génération de talents. Plus de 50 professionnels et labels utilisent déjà l'outil, parmi lesquels Warner Chappell, Wagram et Play Two. L'ambition de l'entreprise est de bâtir un écosystème complet pour les artistes indépendants et de repenser le développement des talents. Vos missions En tant que chef de projet digital, vous participez activement au déploiement des projets de la plateforme au sein d'une équipe à Paris avec un format de travail hybride sur une base de 35 heures par semaine. Profil recherché Ce stage conventionné de 2 mois s'adresse à une personne rigoureuse, organisée et passionnée par l'écosystème musical et technologique, prête à s'investir dans le développement de projets digitaux. Vos premiers mois chez PUSH. Dès votre arrivée, vous prenez en main le suivi des projets digitaux en cours et collaborez directement avec l'équipe pour soutenir le développement de la plateforme. Vous apprenez à coordonner les différentes parties prenantes et participez concrètement à l'expansion de notre écosystème musical.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "start_date_match": "compatible",
+      "start_date_label": "ASAP/可协商",
+      "category": "Project Management",
+      "match_score": 88,
+      "match_summary": "候选人具备扎实的数字平台项目管理、跨利益相关方协调以及B2B生态拓展经验，完美契合该音乐科技初创公司的数字化项目推进需求；唯JD提及实习时长为2个月，而候选人偏好6个月（可协商调配）。",
+      "strengths": [
+        "丰富的跨部门与外部利益相关方协调经验（如CGN新能源多方资源协同与项目推进）",
+        "EDHEC商科背景带来的出众项目组织、结构化推进能力与严谨细致的工作风格"
+      ],
+      "matched_keywords": [
+        "chef de projet digital",
+        "déploiement des projets",
+        "partenaires",
+        "coordonner",
+        "écosystème",
+        "Paris"
+      ],
+      "missing_keywords": [
+        "musique indépendante",
+        "labels"
+      ],
+      "tailored_headline": "Stage Assistant Chef de Projet Digital / Business Development (6 mois) | Disponible février – mars 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & gestion de projet",
+          "bullets": [
+            "Coordination de réunions et de projets transverses (commercial, marketing, technique) avec des partenaires externes et internes pour structurer et faire avancer 3 partenariats stratégiques.",
+            "Prospection B2B terrain au salon EnerGaïa pour identifier de nouveaux partenaires et assurer le suivi des relations avec des acteurs clés de l'écosystème (SPIE, EDF).",
+            "Constitution d'une base de données et réalisation de supports de présentation visuels (18 vidéos de présentation) pour dynamiser l'expansion des projets."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en gestion de projets marketing & communication",
+          "bullets": [
+            "Conception de supports de présentation et de contenus ciblés par segment d'audience pour soutenir le déploiement et la promotion de plateformes digitales.",
+            "Suivi des performances et de l'atteinte des objectifs via un tableau de bord de données pour optimiser l'impact des campagnes."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en gestion de projets & coordination des parties prenantes",
+          "bullets": [
+            "Création d'un outil structuré de suivi des relations et des projets sur Excel pour assurer une coordination rigoureuse et un suivi sans faille des parties prenantes.",
+            "Gestion des comptes institutionnels et animation de la communication digitale pour renforcer l'engagement de l'écosystème cible."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Dashboard de Pilotage & Outils de Décision (EDHEC & EY)",
+          "bullets": [
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs de pilotage pour fluidifier le suivi et la prise de décision sur les projets digitaux.",
+            "Analyse quantitative et qualitative rigoureuse pour structurer des modèles de performance data-driven (Projet certifié \"Excellent\")."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": []
+        }
+      ],
+      "fetched_at": "2026-12-31T20:45:51.678Z"
+    },
+    {
+      "id": "2544727287",
+      "title": "Stage en Revenue Management H/F",
+      "company": "Keen",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-en-revenue-management-h-f-at-keen-4506590921",
+      "posted_at": "2026-12-31T06:26:59",
+      "employment_type": "INTERN",
+      "description": "Hôtel Plaza Athénée - Dorchester Collection is hiring through Hosco in Paris. Votre carrière nous tient à cœur et nous travaillons avec les meilleurs professionnels du secteur. En nous rejoignant en tant que Stagiaire en Revenue Management vous avez l’unique opportunité de devenir le(la) meilleur(e) dans votre domaine. Vous apprendrez non seulement de vos collègues, mais également grâce à notre académie de formation, pour atteindre les standards les plus élevés en matière de profession, de service et de leadership, et devenir vous-même une légende. Intégrez les coulisses stratégiques du Plaza Athénée et découvrez les enjeux du Revenue Management au sein de l’hôtellerie de luxe. Aux côtés de nos équipes, vous participerez à l’analyse des performances commerciales, au suivi des indicateurs de marché et à l’optimisation des stratégies tarifaires et de distribution. Esprit analytique, rigueur, curiosité et maîtrise des chiffres seront vos meilleurs atouts pour relever les défis d’un environnement en constante évolution et contribuer à la performance et au rayonnement de notre établissement. Vous serez responsable des missions suivantes : Assister l’équipe Revenue Management France dans la mise en place et l’application de la politique d’optimisation du RevPAR des deux hôtels : Le Meurice et l’Hôtel Plaza Athénée.Assurer de la disponibilité de l’inventaire et que la parité tarifaire est maintenue sur les différents canaux de distribution. De plus, vous : Assistez l’équipe Revenue Management France dans l'élaboration et l'exécution de la stratégie RM pour Le Meurice et Hôtel Plaza Athénée.Contrôlez quotidien de la stratégie: Audit des Réservations et Groupes saisies la veille en accordance avec les standards de la DorchesterCollection et la stratégie des hôtels.Assistez le Directeur du Revenue Management France dans la préparation des forecasts chaque semaine et autres réunions du service S&M et au niveau de la Dorchester Collection.Assistez et participez au Revenue Meetings et met en place ensuite les décisions et plan d'actions.Participez au loading concernant la politique tarifaire (packages, consortia, corporate) ainsi que toute information concernant les deux hôtels sur les différents canaux de distribution en accord avec les standards de la Dorchester Collection et la stratégie des hôtels.Suivez la veille concurrentielle et suivi du calendrier des événements pouvant impacter les hôtels Conduit un projet sur la période de stage définit par le Directeur du Revenue Management France. Nos valeurs, telles que la passion, la personnalité, le respect, l’esprit d’équipe et la créativité, guident chacune de nos actions au quotidien. Vous aurez l’opportunité d’incarner ces principes et de contribuer à la construction de notre héritage, vous serez au cœur de l'excellence et de passionnés qui sauront vous former, transmettre et partager. Please see the full vacancy for the benefits offered by Hôtel Plaza Athénée - Dorchester Collection.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "start_date_match": "compatible",
+      "start_date_label": "ASAP/可协商",
+      "category": "Finance / Revenue Management",
+      "match_score": 88,
+      "match_summary": "候选人具备出色的数据分析、财务尽调及定价模型经验（EasySales 项目），与该奢华酒店 Revenue Management 岗位的精细化数据追踪、市场竞争力分析及策略优化高度契合。",
+      "strengths": [
+        "拥有扎实的数据分析与 Excel 建模能力，曾构建 B2B 定价与价格弹性模型并获“Excellent”评价",
+        "具备跨部门沟通、财务筛选及市场动态监测实战经验，抗压能力强且注重细节"
+      ],
+      "matched_keywords": [
+        "analyse des performances commerciales",
+        "stratégies tarifaires",
+        "veille concurrentielle",
+        "Excel",
+        "esprit analytique",
+        "rigueur"
+      ],
+      "missing_keywords": [
+        "hôtellerie de luxe",
+        "RevPAR",
+        "inventaire",
+        "forecast"
+      ],
+      "tailored_headline": "Stagiaire en Revenue Management / Analyse Financière & Tarification (6 mois) | Disponible février – mars 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & analyse financière",
+          "bullets": [
+            "Prospection B2B et veille concurrentielle sur le terrain (salon EnerGaïa) pour segmenter les acteurs et analyser le positionnement marché, débouchant sur des rendez-vous ciblés.",
+            "Constitution et analyse financière rigoureuse d'une base de 186 entreprises afin d'évaluer leur solvabilité, leur structure de coûts et leur viabilité opérationnelle.",
+            "Coordination de revues tarifaires transverses (commerciale, technique et financière) avec 3 fournisseurs pour structurer les grilles de prix et optimiser la rentabilité."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en analyse de marché & marketing",
+          "bullets": [
+            "Réalisation d'études de marché et d'analyses concurrentielles approfondies, cartographiant la segmentation des clients cibles par profil pour optimiser le positionnement de l'offre.",
+            "Conception de tableaux de bord de suivi des performances et des conversions, assurant une lecture analytique rigoureuse des indicateurs clés."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en gestion de projets & suivi analytique",
+          "bullets": [
+            "Création d'un outil structuré sur Excel pour le suivi rigoureux des pipelines clients, des indicateurs d'engagement et des historiques de contact.",
+            "Segmentation fine des prospects et analyse des retours pour recommander des ajustements d'offres alignés sur la demande."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Analyse quantitative de l'élasticité prix et construction d'un modèle de pricing data-driven pour optimiser les marges et la structure tarifaire par segment (Projet certifié \"Excellent\").",
+            "Conception d'un Dashboard automatisé sur Excel pour le suivi en temps réel des KPIs commerciaux et financiers, facilitant le reporting et l'optimisation stratégique."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Analyse Comportementale & Négociation Stratégique (NUS)",
+          "bullets": [
+            "Analyse des dynamiques de marché et des moteurs décisionnels des parties prenantes afin d'optimiser les propositions de valeur et les accords tarifaires."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-31T20:45:51.678Z"
     },
     {
       "id": "2533772772",
@@ -14065,88 +13987,85 @@
       "fetched_at": "2026-12-31T08:07:07.311Z"
     },
     {
-      "id": "2523747065",
-      "title": "STAGE - PMO Global Tech & AI Modernisation",
-      "company": "AXA en France",
+      "id": "2544326520",
+      "title": "Stage Guest Expérience H/F",
+      "company": "Keen",
       "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-pmo-global-tech-ai-modernisation-at-axa-en-france-4501698038",
-      "posted_at": "2026-12-17T12:14:18",
+      "url": "https://fr.linkedin.com/jobs/view/stage-guest-exp%C3%A9rience-h-f-at-keen-4506710207",
+      "posted_at": "2026-12-31T06:26:58",
       "employment_type": "INTERN",
-      "description": "VOTRE RÔLE ET VOS MISSIONS Les enjeux de modernisation des applications IT et d'intelligence artificielle vous intéressent ? Vous souhaitez contribuer à un programme de transformation technologique d'envergure internationale au sein d'un grand groupe ? En tant que stagiaire PMO Global Tech & AI Modernisation, vous accompagnez le responsable du Centre d'Excellence (CoE) dédié à la modernisation des applications au sein d'AXA Group Operations. Vous intervenez dans le cadre d'un programme de transformation technologique majeur, visant à moderniser les applications métiers historiques du Groupe AXA dans plus de 14 entités, notamment grâce aux opportunités offertes par l'AI. Au sein du CoE, vous contribuez au développement des synergies entre les entités du Groupe, au partage des connaissances et à l'identification de solutions permettant d'accélérer, de sécuriser et d'optimiser les coûts de modernisation des applications. À ce titre, vous : Contribuez au développement du Centre d'Excellence en accompagnant les initiatives communes autour de quatre axes : le partage des connaissances, les achats internationaux, l'optimisation des plateformes techniques et la modernisation des applications ; Participez à l'identification et à l'analyse des outils d'AI et des solutions IT permettant de moderniser les applications existantes, notamment à travers le reverse engineering, l'analyse de code, les outils de développement et l'assistance par AI ; Préparez et animez les groupes de travail réunissant les différentes entités AXA, assurez le suivi des plans d'action et des décisions, et contribuez à la production de supports méthodologiques, de retours d'expérience et au développement d'une base de connaissances partagée ; Développez des outils de reporting et d'analyse pour suivre l'avancement des initiatives, identifier les synergies et faciliter la prise de décision, tout en contribuant aux actions de communication et au développement de la communauté CoE ; Prenez progressivement en charge certains projets ou livrables du CoE, selon votre autonomie et votre disponibilité, comme l'organisation d'un événement d'envergure ou la contribution à la définition d'un modèle opérationnel cible ; …Vous développerez : Votre vision globale des enjeux d’un programme de transformation technologique international Votre compréhension du fonctionnement et des méthodes de travail d’un Centre d’Excellence Votre capacité à évoluer dans un environnement multiculturel et international Votre aisance relationnelle et votre capacité à interagir avec des parties prenantes de haut niveau VOTRE PROFIL Vous recherchez un stage de 6 mois à partir de janvier 2027, dans le cadre de votre dernière année de cycle d'ingénieur avec une spécialisation en informatique, systèmes d'information, technologies digitales ou domaine connexe …Vous aimez : Les nouvelles technologies et les enjeux de transformation digitale L'intelligence artificielle et la modernisation des systèmes applicatifs Analyser des problématiques complexes et proposer des solutions concrètes Travailler dans un environnement dynamique, international et en constante évolution Collaborer avec différents interlocuteurs et contribuer à des projets stratégiques Compétences comportementales / Soft skills : Solides capacités d’analyse et de synthèse, avec une aptitude à restituer des informations complexes de manière claire et structurée. Rigueur, sens de l’organisation et attention particulière aux détails, notamment dans le suivi des actions et des livrables. Excellentes capacités de communication écrite et orale, avec une aisance pour interagir avec différents interlocuteurs. Autonomie, proactivité, esprit d’initiative et force de proposition. Adaptabilité et agilité dans un environnement dynamique, international et en constante évolution. Esprit d’équipe, sens de la collaboration et capacité à coordonner différentes activités avec méthode et efficacité. Compétences techniques / Hard skills : Bonne compréhension de l’écosystème IT et des enjeux de transformation technologique. Intérêt marqué pour l’intelligence artificielle, les nouvelles technologies et la modernisation des applications et des systèmes d’information. Capacité à analyser et synthétiser des informations techniques complexes pour formuler des recommandations et produire des supports d’aide à la décision. Bonne maîtrise des outils bureautiques, notamment PowerPoint et Excel, pour la création de présentations, l’analyse de données et le suivi de ",
+      "description": "Hôtel Plaza Athénée - Dorchester Collection is hiring through Hosco in Paris. Votre carrière nous tient à cœur et nous travaillons avec les meilleurs professionnels du secteur. En nous rejoignant en tant que Stagiaire Guest Expérience vous avez l’unique opportunité de devenir le(la) meilleur(e) dans votre domaine. Vous apprendrez non seulement de vos collègues, mais également grâce à notre académie de formation, pour atteindre les standards les plus élevés en matière de profession, de service et de leadership, et devenir vous-même une légende. Intégrez l’univers de l’hôtellerie de luxe et participez à offrir à chaque client un séjour inoubliable au sein du Plaza Athénée. Au cœur de l’expérience client, vous contribuerez à anticiper les attentes, personnaliser les attentions et créer des moments uniques tout au long du parcours client. Sens du service, empathie, discrétion et souci du détail seront vos meilleurs atouts pour faire de chaque interaction une expérience mémorable et incarner au quotidien les valeurs d’excellence et d’hospitalité de notre maison. En rejoignant notre équipe Guest Experience, vous bénéficierez d’une formation enrichissante, vous permettant de développer des compétences uniques dans l'art de la personnalisation. Vous serez en charge des missions suivantes : Vous serez responsable de l’enregistrement des feedbacks clients dans notre CRM interne Nexus.Vous assistez la directrice des relations clientèle et les researchers dans leurs tâches respectives.Vous assistez le service Guest Experience en participant à la préparation du séjour de nos clients toujours dans l'optique de faire vivre une Expérience Haute Couture.Vous contribuez à la mise en place des traitements VIP.Vous assurez le contrôle des prestations VIP.Vous participez aux différentes tâches administratives du bureau. Nos valeurs, à savoir la passion, la personnalité, le respect, l'esprit d'équipe et la créativité nous guident au quotidien.Vous aurez l’opportunité d’incarner ces principes et de contribuer à la construction de notre héritage, vous serez au cœur de l'excellence et de passionnés qui sauront vous former, transmettre et partager. Please see the full vacancy for the benefits offered by Hôtel Plaza Athénée - Dorchester Collection.",
       "language": "fr",
       "is_excluded_category": false,
       "exclude_reason": "",
-      "category": "Project Management / Strategy",
-      "match_score": 82,
-      "match_summary": "Le profil présente une excellente adéquation avec les besoins de coordination transversale et de reporting (PMO). Les compétences en automatisation Excel/VBA et l'expérience en coordination multi-acteurs chez CGN sont des atouts majeurs, compensant le background business face à la préférence ingénieur du JD.",
+      "start_date_match": "compatible",
+      "start_date_label": "未注明时间（可协商/ASAP）",
+      "category": "Project Management",
+      "match_score": 85,
+      "match_summary": "该岗位为奢华酒店宾客体验实习生，强调整体客户关系管理、CRM操作、VIP接待与跨部门协调。候选人在CGN的商务拓展、客户跟进以及OSS的CRM追踪表、精细化客群管理上表现出极高的对口度，能够很好地胜任行政支持与客户体验工作。",
       "strengths": [
-        "Maîtrise avancée d'Excel (VBA) et des dashboards de pilotage (Projet EasySales)",
-        "Expérience concrète en coordination de réunions transverses et suivi de plans d'action (CGN)",
-        "Capacité d'analyse structurée démontrée par le screening de 186 entreprises"
+        "具备扎实的 CRM 系统及结构化数据追踪经验（Oss 实习中的 Excel 谈判追踪与 Nexus 适配）",
+        "拥有丰富的跨部门协调、客户关系管理与 VIP 贵宾接待准备实战经验（CGN 与项目经验）",
+        "具备极强的细节关注、沟通共情与多任务行政支持能力"
       ],
       "matched_keywords": [
-        "PMO",
-        "Reporting",
-        "Excel",
-        "Tableau de bord",
-        "Coordination",
-        "Analyse de données",
-        "Transformation",
-        "Support méthodologique"
+        "CRM",
+        "Guest Experience",
+        "Relations clientèle",
+        "VIP",
+        "Suivi",
+        "Administration",
+        "Esprit d'équipe"
       ],
       "missing_keywords": [
-        "Cycle d'ingénieur",
-        "Analyse de code",
-        "Reverse engineering"
+        "Hôtellerie de luxe",
+        "Conciergerie",
+        "Art de la personnalisation"
       ],
-      "tailored_headline": "Stagiaire PMO - Transformation Digitale & Modernisation IA (6 mois) | Disponible dès janvier 2027",
+      "tailored_headline": "Stage Guest Expérience / Relations Clientèle & Gestion de Projet (6 mois) | Disponible février – mars 2027",
       "tailored_experiences": [
         {
           "id": "exp-cgn",
-          "role": "Stagiaire en Coordination de Projet & Business Development",
+          "role": "Stagiaire en développement commercial & relation client",
           "bullets": [
-            "Coordination de réunions transverses (équipes techniques, après-vente, marketing) pour structurer des partenariats internationaux et assurer le suivi des décisions.",
-            "Analyse financière et opérationnelle d'une base de 186 entreprises en redressement judiciaire pour évaluer la viabilité d'investissements stratégiques.",
-            "Gestion de la communication client et suivi des négociations (NDA, accords-cadres), garantissant la conformité et l'avancement des livrables."
+            "Gestion de la relation client B2B et coordination des rendez-vous clés sur le terrain au salon EnerGaïa, anticipant les attentes et assurant des prestations de haut niveau auprès de grands comptes.",
+            "Collaboration avec les équipes techniques, marketing et après-vente pour structurer l'accueil et le suivi personnalisé de projets internationaux, garantissant la satisfaction et le respect des accords."
           ]
         },
         {
           "id": "exp-pyed",
-          "role": "Stagiaire Marketing & Analyse de Données",
+          "role": "Stagiaire au département marketing & expérience utilisateur",
           "bullets": [
-            "Conception d'un dashboard de suivi de performance pour monitorer les conversions et optimiser les campagnes de promotion ciblées.",
-            "Analyse de marché et segmentation de 5 groupes cibles, produisant des supports de synthèse pour faciliter la prise de décision stratégique."
+            "Analyse fine des profils clients et segmentation par type de public pour personnaliser les supports de communication et optimiser le parcours client.",
+            "Suivi des indicateurs de performance et des demandes de consultation via un tableau de bord, améliorant l'expérience et l'engagement des utilisateurs."
           ]
         },
         {
           "id": "exp-oss",
-          "role": "Stagiaire Support Opérationnel & Suivi Commercial",
+          "role": "Stagiaire en suivi commercial & relation client",
           "bullets": [
-            "Développement d'un outil Excel structuré de suivi des négociations et des échéances, assurant une visibilité complète sur le pipeline et zéro retard de suivi.",
-            "Segmentation des besoins clients et gestion de comptes institutionnels via la création de contenus éditoriaux ciblés."
+            "Création d'un outil structuré de suivi des interactions sur Excel pour optimiser la gestion du CRM, le suivi des dossiers et la personnalisation des relances clients sans faille.",
+            "Gestion des comptes et des demandes de services ciblées, incarnant le sens du service, l'écoute et le souci du détail pour renforcer la fidélisation."
           ]
         }
       ],
       "tailored_projects": [
         {
           "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": [
-            "Conception d'un Dashboard automatisé sur Excel (VBA) synthétisant les KPIs financiers pour fluidifier le reporting et le pilotage de la performance.",
-            "Analyse quantitative de l'élasticité prix pour optimiser la rentabilité par segment, certifiée 'Excellent' pour la rigueur méthodologique."
-          ]
+          "included": false,
+          "title": "Projet Stratégique : EasySales – B2B Pricing & Dashboard d'Aide à la Décision",
+          "bullets": []
         },
         {
           "id": "proj-nus",
           "included": true,
-          "title": "Recherche : Comportement Organisationnel & Négociation (NUS Singapore)",
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS)",
           "bullets": [
-            "Analyse des moteurs décisionnels des parties prenantes pour structurer des propositions à valeur partagée dans des environnements complexes."
+            "Étude approfondie des dynamiques relationnelles et des moteurs décisionnels des parties prenantes pour structurer des approches sur-mesure axées sur l'empathie et la satisfaction client."
           ]
         }
       ],
-      "fetched_at": "2026-12-17T15:50:11.634Z"
+      "fetched_at": "2026-12-31T20:45:51.678Z"
     },
     {
       "id": "2524276663",
@@ -14647,88 +14566,163 @@
       "fetched_at": "2026-12-24T08:02:17.040Z"
     },
     {
-      "id": "2523744070",
-      "title": "Stagiaire - Production & Ingestion de Contenu (F/H) - ONO",
-      "company": "Média-Participations",
+      "id": "2544363887",
+      "title": "Stage Evénementiel H/F",
+      "company": "Keen",
       "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stagiaire-production-ingestion-de-contenu-f-h-ono-at-m%C3%A9dia-participations-4502367427",
-      "posted_at": "2026-12-17T10:41:54",
+      "url": "https://fr.linkedin.com/jobs/view/stage-ev%C3%A9nementiel-h-f-at-keen-4506705429",
+      "posted_at": "2026-12-31T06:26:59",
       "employment_type": "INTERN",
-      "description": "Description de l'entreprise Lancée en 2023, ONO est la première plateforme française dédiée à la lecture de webtoons et de mangas en ligne, et la seule à proposer à la fois le meilleur des séries asiatiques et des créations originales françaises, au plus près des tendances et des attentes des lecteurs. Portée par le groupe Média-Participations, leader sur le marché BD/Manga en Europe et maison- mère de Dargaud, Dupuis, Le Lombard, Kana et Vega, ONO bénéficie de l'ancrage et de l'expertise d'un des plus grands groupes d'édition français. La plateforme propose un catalogue varié de plus de 550 séries coréennes, japonaises et françaises, accessibles en achat de coins et sans publicité sur mobile et web. Avec de nouveaux épisodes chaque jour, une présence en France comme en Afrique (notamment en Côte d'Ivoire et Cameroun) et des partenariats stratégiques avec des studios coréens et chinois de référence, ONO s'impose comme un acteur incontournable du marché francophone du webtoon. Équipe agile d'une quinzaine de personnes, ONO s'inscrit dans une dynamique avec l'ambition de prendre une place majeure sur ce marché. Elle recherche des talents motivés pour accompagner son développement éditorial, financier et commercial. Description du poste Rattaché(e) à L'équipe Contenu D'ONO, Le/la Stagiaire Assurera La Chaîne De Production Et De Mise En Ligne Des Séries, Depuis La Réception Des Fichiers Jusqu'à La Publication Des Épisodes Sur La Plateforme. Ses Missions S'articulent Autour De Quatre Axes Axe 1 - Réception et contrôle des livrables Réception des assets et suivi des calendriers de dépôt auprès des partenaires et prestataires Vérification technique et qualitative des fichiers reçus Réception des BATs et vérification de leur conformité (texte, image, format, mentions légales) Signalement en interne des pauses, retards, reprises de série et fins de contrat Axe 2 - Ingestion et mise en ligne Création des séries dans la base de données produit (PIM) Ingestion des épisodes sur le CMS selon le calendrier validé par les Assistants d'édition Découpage des épisodes en chapitres via l'outil interne Mise à jour du CMS conformément au calendrier éditorial Axe 3 - Suivi et coordination Mise à jour quotidienne des trackers : Ingestion de contenu, suivi des séries, Notion, Trello Contrôle de la cohérence entre calendriers de publication, trackers et contenu en ligne Coordination avec les équipes éditoriale, marketing et technique sur les points de blocage Axe 4 - Retouches et production graphique Corrections mineures sur les épisodes (raccords, colorimétrie, coquilles, recadrages) Lettrage ponctuel sur certaines séries Création de visuels pour la mise à jour des séries : nouveauté catalogue, nouvelle saison, fin de saison, fin de série… Qualifications Formation BTS Métiers du livre (option Édition), BTS/DUT Design graphique ou équivalent Bac+2 bienvenus Formation en école de l'édition, de la culture, des médias ou du design graphique (Bac+2 à Bac+5) - ex. : Master Métiers du livre et de l'édition, écoles d'arts appliqués, etc. Une spécialisation en production éditoriale, en édition numérique ou en création graphique sera un vrai atout Toute formation combinant une composante éditoriale et une composante technique/graphique sera étudiée Compétences techniques & graphiques Maîtrise de la suite Adobe : Photoshop indispensable Bonnes bases en préparation de fichiers image : formats, résolution, colorimétrie, poids et export web Aisance avec les consignes de lettrage et de retouche appliqués à la bande dessinée numérique Sens du détail graphique : respect des chartes, cohérence visuelle d'une série à l'autre Outils & production éditoriale Maîtrise des outils bureautiques et collaboratifs : Excel / Google Sheets, Notion, Trello Compréhension d'une chaîne de production éditoriale et de ses calendriers de publication Capacité à traiter un volume important de fichiers avec méthode et régularité Soft Skills Rigueur et sens du détail : la qualité de ce qui est publié dépend directement de ce contrôle Organisation et gestion des priorités dans un environnement à publication quotidienne Respect des délais : les calendriers de parution ne se décalent pas Bon relationnel et esprit d'équipe : coordination avec les équipes éditoriale, technique et marketing Autonomie et proactivité dans le suivi des tâches récurrentes et l'alerte en cas d'anomalie Intérêt pour la culture webtoon, manga ou l'industrie créative numérique indispensable Langues Français coura",
+      "description": "Hôtel Plaza Athénée - Dorchester Collection is hiring through Hosco in Paris. Votre carrière nous tient à cœur et nous travaillons avec les meilleurs professionnels du secteur. En nous rejoignant en tant que Stagiaire Evènementiel vous avez l’unique opportunité de devenir le(la) meilleur(e) dans votre domaine. Vous apprendrez non seulement de vos collègues, mais également grâce à notre académie de formation, pour atteindre les standards les plus élevés en matière de profession, de service et de leadership, et devenir vous-même une légende. Intégrez l’univers prestigieux de l’événementiel au sein du Plaza Athénée et participez à la création d’expériences uniques et mémorables. Aux côtés de l’équipe événementielle, vous contribuerez à l’organisation et à la coordination d’événements variés, de la préparation des dossiers clients au suivi opérationnel des prestations, en veillant à chaque détail pour garantir une expérience à la hauteur des attentes. Sens de l’organisation, réactivité, créativité et excellent relationnel seront vos meilleurs atouts pour relever les défis du quotidien et prendre part à la réussite de projets d’exception. Vous apporterez également votre personnalité unique et votre passion au poste et à l’équipe. Vous serez responsable des missions suivantes : Assurez un rôle de support aux Events Managers et à la Directrice.Adjointe du service des Événements, pour que chaque projet soit une véritable réussite.Assistez dans la prise de demandes d’événements ou de groupes.Établissez des propositions commerciales en français ou en anglais, pour répondre aux attentes de nos clients.Gérez et assurez le suivi des réservations via notre plateforme Nexus Sales & Catering, en vous assurant que chaque événement est parfaitement orchestré.Rédigez les contrats après confirmation du client et les proformas pour le suivi des dépôts.Collaborez et transmettez les informations aux services banquets et hébergement.Établissez les fiches de fonctions BEO ou assistez à la constitution des fonctions hébergement pour les groupes ou séminaires.Gérez les réservations de groupe via Opéra.Établissez les factures post-événements et suivez la facturation via Opéra.Tenez à jour les archives et documents administratifs du service.Assurez la gestion des stocks du service. Nos valeurs à savoir la passion, personnalité, respect, esprit d'équipe et créativité, seront vos guides au quotidien. Vous aurez l’opportunité d’incarner ces valeurs, et de poursuivre la construction de notre héritage, vous serez au cœur de l'excellence et de passionnés qui sauront vous former, transmettre et partager. Please see the full vacancy for the benefits offered by Hôtel Plaza Athénée - Dorchester Collection.",
       "language": "fr",
       "is_excluded_category": false,
       "exclude_reason": "",
-      "category": "Project Management / Editorial Production",
-      "match_score": 78,
-      "match_summary": "La candidate présente un profil polyvalent avec une excellente maîtrise des outils de suivi (Excel, Notion) et une expérience concrète en production de contenus (18 vidéos, supports visuels). Son niveau de français (B2/Courant) et sa rigueur analytique (EDHEC) sont des atouts majeurs, bien que ses compétences sur Photoshop soient notées comme 'basiques' face à un besoin 'indispensable'.",
+      "start_date_match": "compatible",
+      "start_date_label": "ASAP/可协商",
+      "category": "Project Management",
+      "match_score": 82,
+      "match_summary": "候选人具备出色的商务拓展、客户跟进及多部门统筹能力，与该高端酒店活动策划及协调助理岗位高度契合；唯一的短板在于酒店物业管理系统（如 Opera、Nexus）无直接背景，需快速上手。",
       "strengths": [
-        "Maîtrise avancée des outils de tracking et de gestion de données (Excel VBA, dashboards)",
-        "Expérience avérée en production de supports visuels et coordination de projets transverses"
+        "丰富的 B2B 客户沟通、商务提案及多部门跨职能协调经验",
+        "严谨的行政档案管理、Excel 追踪与合同跟进能力，符合活动统筹需求"
       ],
       "matched_keywords": [
-        "Excel",
-        "Notion",
-        "Production de contenu",
-        "Suivi de calendrier",
-        "Rigueur",
-        "Coordination",
-        "Base de données"
+        "organisation",
+        "coordination",
+        "propositions commerciales",
+        "suivi",
+        "relationnel",
+        "support",
+        "contrats"
       ],
       "missing_keywords": [
-        "Photoshop (niveau expert)",
-        "CMS",
-        "PIM",
-        "Lettrage",
-        "BAT"
+        "Opéra",
+        "Nexus",
+        "BEO",
+        "banquets"
       ],
-      "tailored_headline": "Stage Assistant Gestion de Projet Éditorial & Ingestion de Contenu (6 mois) | Disponible dès janvier 2027",
+      "tailored_headline": "Stage Assistant(e) Événementiel & Gestion de Projet (6 mois) | Disponible février – mars 2027",
       "tailored_experiences": [
         {
           "id": "exp-cgn",
-          "role": "Stagiaire en Gestion de Projet & Production de Contenu",
+          "role": "Stagiaire en développement commercial & support opérationnel",
           "bullets": [
-            "Production de 18 supports de présentation vidéo pour des investisseurs internationaux, assurant la qualité visuelle et la clarté du message (300 à 1 000 vues par contenu).",
-            "Gestion et analyse d'une base de données de 186 entreprises, exigeant une rigueur extrême dans le contrôle des informations et le respect des critères de conformité.",
-            "Coordination de réunions transverses entre les équipes techniques et commerciales pour structurer les offres, garantissant la cohérence des livrables."
+            "Coordination de réunions transverses et de la communication client pour assurer le suivi rigoureux des propositions commerciales, des contrats et des accords-cadres.",
+            "Prospection et accueil de partenaires et clients sur le terrain (salon EnerGaïa), démontrant un excellent sens relationnel et une forte réactivité face aux demandes."
           ]
         },
         {
           "id": "exp-pyed",
-          "role": "Stagiaire Marketing & Création de Supports Visuels",
+          "role": "Stagiaire au département marketing & coordination de projets",
           "bullets": [
-            "Conception de supports de communication visuelle et de contenus éditoriaux adaptés à 5 segments cibles, utilisant Canva et des bases de Photoshop.",
-            "Mise en place d'un tableau de bord de suivi des performances de conversion, assurant la cohérence entre les campagnes lancées et les résultats obtenus."
+            "Conception de supports de présentation et de communication ciblés par profil pour répondre précisément aux attentes des clients et partenaires.",
+            "Suivi rigoureux des demandes et des interactions via un tableau de bord dédié pour garantir un service fluide et qualitatif."
           ]
         },
         {
           "id": "exp-oss",
-          "role": "Stagiaire Suivi Opérationnel & Content Management",
+          "role": "Stagiaire en promotion de la marque & suivi de la relation client",
           "bullets": [
-            "Développement d'un outil de suivi structuré sur Excel pour la gestion des flux clients, garantissant zéro erreur de relance et une organisation rigoureuse du pipeline.",
-            "Création de contenus éditoriaux ciblés pour les réseaux sociaux de l'agence afin de renforcer l'engagement de l'audience et l'image de marque."
+            "Création d'un outil structuré de suivi des négociations et des dossiers clients sur Excel, assurant une organisation sans faille et un suivi minutieux des contacts.",
+            "Gestion des comptes institutionnels et administration des documents pour renforcer la coordination et le suivi opérationnel."
           ]
         }
       ],
       "tailored_projects": [
         {
           "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": [
-            "Conception d'un Dashboard automatisé sur Excel pour le suivi de KPIs complexes, démontrant une forte capacité à structurer des données pour le reporting.",
-            "Analyse de données quantitatives pour optimiser la gestion de flux, projet certifié 'Excellent' pour sa précision et sa méthodologie."
-          ]
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": []
         },
         {
           "id": "proj-nus",
-          "included": false,
-          "title": "Projet de Recherche : Négociation Commerciale (NUS)",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
           "bullets": [
-            "Analyse des moteurs décisionnels pour structurer des propositions à valeur partagée."
+            "Analyse des moteurs décisionnels et des attentes des parties prenantes afin de structurer des propositions sur mesure et d'optimiser la relation client."
           ]
         }
       ],
-      "fetched_at": "2026-12-17T15:50:11.634Z"
+      "fetched_at": "2026-12-31T20:45:51.678Z"
+    },
+    {
+      "id": "2544393527",
+      "title": "Stage Communication Externe et Relation Presse H/F",
+      "company": "Keen",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-communication-externe-et-relation-presse-h-f-at-keen-4506708282",
+      "posted_at": "2026-12-31T06:26:58",
+      "employment_type": "INTERN",
+      "description": "Hôtel Plaza Athénée - Dorchester Collection is hiring through Hosco in Paris. Votre carrière nous tient à cœur et nous travaillons avec les meilleurs professionnels du secteur. En nous rejoignant en tant que Stagiaire Communication Externe et Relation Presse vous avez l’unique opportunité de devenir le(la) meilleur(e) dans votre domaine. Vous apprendrez non seulement de vos collègues, mais également grâce à notre académie de formation, pour atteindre les standards les plus élevés en matière de profession, de service et de leadership, et devenir vous-même une légende. Participez au rayonnement d’une adresse légendaire en collaborant à des projets presse et communication qui font vivre l’âme du Plaza Athénée. Votre développement professionnel nous tient à cœur. En rejoignant notre équipe de communication, vous aurez l’opportunité d’évoluer aux côtés des experts les plus talentueux du secteur. Grâce à nos formations et à l’expertise de vos collègues, vous développerez les compétences nécessaires pour exceller dans le domaine des relations presse et de la communication, atteignant ainsi les plus hauts standards de professionnalisme et de leadership. Vous serez responsable des missions suivantes : Vous assisterez la responsable de la communication interne et externe de l'entreprise et des relations presse.Vous aidez à la gestion des demandes de presse écrites et online (préparation et envoi des informations) des journalistes, et bureaux de presse internationaux.Vous suivez les dossiers, de la mise à jour des informations aux retombées. Vous assurez la veille des retombées presse, suivi de la valorisation et analyse. Vous réalisez des revues de presse hebdomadaires. Vous organisez des évènements internes ou externe.Vous gérez les mises à jour des bases de données communication (coordonnées journalistes, contacts etc) dans les logiciels prévus à cet effet (Outlook, datapress). Nos valeurs, à savoir la passion, la personnalité, le respect, l’esprit d’équipe et la créativité nous guident au quotidien. Vous aurez l’opportunité d’incarner ces valeurs, et de poursuivre la construction de notre héritage, vous serez au cœur de l'excellence et de passionnés qui sauront vous former, transmettre et partager. Please see the full vacancy for the benefits offered by Hôtel Plaza Athénée - Dorchester Collection.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "start_date_match": "compatible",
+      "start_date_label": "ASAP/未明确具体月份",
+      "category": "Marketing / Communication & Relations Presse",
+      "match_score": 82,
+      "match_summary": "该岗位为Hôtel Plaza Athénée (Dorchester Collection) 的公关与传播实习生。候选人在营销活动、媒体内容制作（如视频推介）、数据库管理以及跨部门沟通方面具备优秀经验，非常契合公关传播需求，且具备EDHEC背景和流利法语。",
+      "strengths": [
+        "拥有扎实的营销推广与视频内容制作经验，擅长传播物料设计与触达分析",
+        "具备优秀的项目管理与数据库/CRM管理能力，熟悉信息更新与跟进追踪",
+        "EDHEC管理学硕士背景，法语达到B2流利工作水平，具备跨文化沟通优势"
+      ],
+      "matched_keywords": [
+        "Communication",
+        "Relations Presse",
+        "Base de données",
+        "Événements",
+        "Veille"
+      ],
+      "missing_keywords": [
+        "Journalistes",
+        "Revue de presse"
+      ],
+      "tailored_headline": "Stage Communication & Relations Presse (6 mois) | Disponible février – mars 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en communication, développement commercial & marketing",
+          "bullets": [
+            "Réalisation de 18 présentations vidéo et supports de communication (300 à 1 000 vues chacun) pour valoriser des projets et renforcer l'image de marque auprès de partenaires internationaux.",
+            "Coordination de réunions transverses et gestion de la communication avec plusieurs partenaires et fournisseurs pour structurer des argumentaires commerciaux alignés."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing & communication",
+          "bullets": [
+            "Réalisation d'études de marché et d'analyses concurrentielles ; identification de 5 segments prioritaires pour optimiser les messages de communication ciblés.",
+            "Conception de supports de communication, de visuels et de contenus ciblés par profil, générant 74 visites qualifiées et 11 demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & gestion de bases de données",
+          "bullets": [
+            "Création d'un outil structuré de suivi et de mise à jour des contacts et des relations clients/partenaires sur Excel pour assurer une gestion rigoureuse des bases de données.",
+            "Gestion des comptes institutionnels, segmentation des prospects et création de contenus éditoriaux ciblés pour renforcer la notoriété et l'engagement de la marque."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Communication & Stratégie Relationnelle (NUS – Singapour)",
+          "bullets": [
+            "Étude des mécanismes d'influence et de la communication persuasive dans les interactions professionnelles afin de structurer des messages clairs et axés sur les besoins des parties prenantes."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-31T20:45:51.678Z"
     },
     {
       "id": "2524277069",
@@ -16978,6 +16972,247 @@
       "fetched_at": "2026-12-31T08:07:07.311Z"
     },
     {
+      "id": "2544394265",
+      "title": "Stage Ressources Humaines H/F",
+      "company": "Keen",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-ressources-humaines-h-f-at-keen-4506702540",
+      "posted_at": "2026-12-31T06:27:00",
+      "employment_type": "INTERN",
+      "description": "Hôtel Plaza Athénée - Dorchester Collection is hiring through Hosco in Paris. Votre carrière nous tient à cœur et nous travaillons avec les meilleurs professionnels du secteur. En nous rejoignant en tant que Stagiaire en Ressources Humaines, vous avez l’unique opportunité de devenir le(la) meilleur(e) dans votre domaine. Vous apprendrez non seulement de vos collègues, mais également grâce à notre académie de formation, pour atteindre les standards les plus élevés en matière de profession, de service et de leadership, et devenir vous-même une légende. Un stage où l’humain est au centre : découvrez les coulisses de la formation, l’engagement du recrutement et l’administration au Plaza Athénée. Bien plus qu’un stage, une immersion dans la gestion des talents au sein d’un palace d’exception. Au sein du service formation, vous serez responsable des missions suivantes : Vous participerez aux mises en place et réalisation des formations délivrées par l’hôtel Plaza Athénée.Vous assisterez la directrice de la formation et la chargée de formation dans leurs diverses missions.Vous contribuerez à l’organisation des journées d’intégration, en gérant les inscriptions, les commandes, la mise en place, la coordination des intervenants, le suivi des présents et la gestion des stocks.Vous serez en charge de la saisie des formations dans le logiciel de suivi, ainsi que de la gestion des courriels et des appels téléphoniques liés à ces formations. Pour l'Administration du personnel, vous serez responsable des missions suivantes : Vous serez responsable du suivi des stagiaires, des tâches administratives avec les écoles, de préparer leur arrivée, vous êtes un référent tout au long de la durée de leur stage.Vous assurerez l'accueil physique et téléphonique pour la Direction des Ressources Humaines, offrant un service professionnel et courtois.Vous gérerez le courrier interne et externe du service, en veillant à une gestion efficace et précise des communications. Pour le Recrutement, vous serez responsable des missions suivantes : Vous serez responsable du recrutement des stagiaires et apprentis pour l’hôtel, en pilotant l’ensemble du processus : annonces, entretiens et sélection.Vous veillerez à un suivi administratif quotidien efficace pour garantir une gestion fluide des candidatures.Vous participez aux différents projets en cours.Vous développerez la marque employeur en collaboration avec la Responsable Recrutement, en utilisant les réseaux sociaux et les outils digitaux pour attirer les meilleurs talents.Vous représenterez l’hôtel lors des forums écoles et des visites, en partageant notre vision et nos opportunités avec les futurs candidats. Nos valeurs, à savoir la passion, la personnalité, le respect, l’esprit d’équipe et la créativité nous guident au quotidien. Vous aurez l’opportunité d’incarner ces valeurs, et de poursuivre la construction de notre héritage, vous serez au cœur de l'excellence et de passionnés qui sauront vous former, transmettre et partager. Please see the full vacancy for the benefits offered by Hôtel Plaza Athénée - Dorchester Collection.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "start_date_match": "compatible",
+      "start_date_label": "未注明时间 / 随时",
+      "category": "Human Resources / Project Management",
+      "match_score": 75,
+      "match_summary": "候选人具备优秀的项目管理、跨部门沟通、招聘支持与院校关系管理经验（如留学生平台及中广核的校园/HR协同背景），能够胜任该奢华酒店的人力资源与招聘实习岗位。",
+      "strengths": [
+        "具备跨部门协调与院校关系管理经验，契合招聘与学校对接职责",
+        "拥有优秀的活动组织、公文处理及客户跟进（CRM）能力",
+        "EDHEC商科背景，双语/三语能力流利（法语B2，英语C1）"
+      ],
+      "matched_keywords": [
+        "Ressources Humaines",
+        "Recrutement",
+        "Formation",
+        "Administration du personnel",
+        "Marque employeur",
+        "Suivi administratif"
+      ],
+      "missing_keywords": [
+        "Gestion de paie",
+        "Droit social français"
+      ],
+      "tailored_headline": "Stage Assistant(e) Ressources Humaines & Recrutement (6 mois) | Disponible février – mars 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement de projets & coordination",
+          "bullets": [
+            "Coordination de réunions transverses et gestion de la communication interne et externe avec plusieurs parties prenantes, assurant un suivi rigoureux des dossiers administratifs et contractuels.",
+            "Organisation logistique et représentation d'entreprise lors d'événements professionnels, démontrant un excellent sens de l'accueil et du relationnel."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en communication & projets étudiants",
+          "bullets": [
+            "Contribution à l'organisation de programmes d'intégration et d'orientation pour les étudiants, incluant la conception de supports de présentation et l'accueil des publics cibles.",
+            "Suivi des interactions et gestion des demandes d'information via un tableau de bord dédié pour garantir un service de qualité et un accompagnement personnalisé."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en support administratif & relation clients",
+          "bullets": [
+            "Création d'un outil structuré de suivi administratif sur Excel (profils, comptes rendus, plannings de contact), garantissant la traçabilité des dossiers et des relances.",
+            "Gestion des relations institutionnelles et du courrier/canaux de communication, assurant une transmission efficace et précise des informations."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": false,
+          "title": "",
+          "bullets": []
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS)",
+          "bullets": [
+            "Analyse des dynamiques relationnelles et des moteurs de communication interpersonnelle pour structurer des approches collaboratives et un service axé sur l'écoute active."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-31T20:45:51.678Z"
+    },
+    {
+      "id": "2544393636",
+      "title": "Stage ESG H/F",
+      "company": "Keen",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-esg-h-f-at-keen-4506713015",
+      "posted_at": "2026-12-31T06:26:58",
+      "employment_type": "INTERN",
+      "description": "Hôtel Plaza Athénée - Dorchester Collection is hiring through Hosco in Paris. Votre carrière nous tient à cœur et nous travaillons avec les meilleurs professionnels du secteur. En nous rejoignant en tant que Stagiaire Environnement Social et Gouvernance, vous avez l’unique opportunité de devenir le(la) meilleur(e) dans votre domaine. Vous apprendrez non seulement de vos collègues, mais également grâce à notre académie de formation, pour atteindre les standards les plus élevés en matière de profession, de service et de leadership, et devenir vous-même une légende. L’Hôtel Plaza Athénée accorde une importance particulière aux enjeux ESG, en intégrant les dimensions environnementales, sociales et gouvernance au cœur de ses pratiques. Cette démarche témoigne de son engagement en faveur d’un développement responsable et durable, tout en répondant aux attentes croissantes des clients et de nos partenaires. Vous serez responsable des missions suivantes : Participer au reporting extra-financier.Suivi des indicateurs de performance ESG de l’hôtel.Assurer la collecte, la saisie et l’analyse des données ESG.Contribuer à la réalisation d’audits internes. Participez à la réalisation et au suivi du plan d’action « zéro carbone ».Application de la stratégie ESG Dorchester Collection.Echanger régulièrement avec les équipes sur le terrain afin d’accompagner la mise en œuvre des initiatives et de favoriser l’adhésion aux démarches ESG. Nos valeurs, à savoir la passion, la personnalité, le respect, l’esprit d’équipe et la créativité nous guident au quotidien. Vous aurez l’opportunité d’incarner ces principes et de contribuer à la construction de notre héritage, vous serez au cœur de l'excellence et de passionnés qui sauront vous former, transmettre et partager. Please see the full vacancy for the benefits offered by Hôtel Plaza Athénée - Dorchester Collection.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "start_date_match": "compatible",
+      "start_date_label": "ASAP/未明确时间",
+      "category": "Project Management",
+      "match_score": 75,
+      "match_summary": "该岗位为ESG实习，候选人在财务数据分析、审计筛选（186家企业重整）、跨部门协作及KPI追踪仪表盘上有坚实经验，完美契合ESG数据收集与审计职能，但缺少酒店奢侈品行业直接背景。",
+      "strengths": [
+        "具备强大的非财务数据处理、KPI指标追踪及审计分析经验（186家企业尽调与EasySales仪表盘）",
+        "出色的跨部门沟通、协调及项目落地能力，能有效推进“零碳”行动与现场团队协作",
+        "EDHEC商科背景，具备严谨的数据分析及可持续发展相关财务底层逻辑"
+      ],
+      "matched_keywords": [
+        "reporting extra-financier",
+        "indicateurs de performance",
+        "collecte, la saisie et l’analyse des données",
+        "audits internes",
+        "plan d’action",
+        "stratégie ESG"
+      ],
+      "missing_keywords": [
+        "hôtellerie de luxe",
+        "développement durable hôtelier"
+      ],
+      "tailored_headline": "Stage Assistant Projet ESG & Reporting Extra-financier (6 mois) | Disponible février – mars 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement durable & analyse de données",
+          "bullets": [
+            "Constitution et analyse rigoureuse de données financières et opérationnelles (base de 186 entreprises), assurant le suivi d'indicateurs de performance et la production de rapports structurés.",
+            "Coordination de réunions transverses et pilotage de projets multi-partenaires, accompagnant la mise en œuvre d'initiatives stratégiques et l'adhésion aux démarches de conformité."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en gestion de projets et reporting",
+          "bullets": [
+            "Conception de tableaux de bord de suivi des performances et collecte de données quantitatives pour piloter l'efficacité des plans d'action.",
+            "Élaboration de supports de communication ciblés pour favoriser l'adhésion des parties prenantes aux nouvelles démarches."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en suivi de projets & coordination",
+          "bullets": [
+            "Création d'outils structurés de suivi et de reporting sur Excel pour centraliser les données, assurer la traçabilité et optimiser le suivi des plans d'action.",
+            "Gestion de la communication interne/externe et animation de projets pour renforcer l'engagement des parties prenantes."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : Dashboard de Suivi des KPIs & Analyse de Données (EDHEC & EY)",
+          "bullets": [
+            "Analyse quantitative rigoureuse et construction de modèles de données pour optimiser la performance et la rentabilité par segment (Projet certifié 'Excellent').",
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs opérationnels et financiers afin de fluidifier le reporting et l'aide à la décision."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation (NUS – Singapour)",
+          "bullets": []
+        }
+      ],
+      "fetched_at": "2026-12-31T20:45:51.678Z"
+    },
+    {
+      "id": "2544326514",
+      "title": "Stage Direction de la Restauration H/F",
+      "company": "Keen",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-direction-de-la-restauration-h-f-at-keen-4506591816",
+      "posted_at": "2026-12-31T06:26:58",
+      "employment_type": "INTERN",
+      "description": "Hôtel Plaza Athénée - Dorchester Collection is hiring through Hosco in Paris. Votre carrière nous tient à cœur et nous travaillons avec les meilleurs professionnels du secteur. En nous rejoignant en tant que Stagiaire Direction de la Restauration, vous avez l’unique opportunité de devenir le(la) meilleur(e) dans votre domaine. Vous apprendrez non seulement de vos collègues, mais également grâce à notre académie de formation, pour atteindre les standards les plus élevés en matière de profession, de service et de leadership, et devenir vous-même une légende. Intégrez l’univers de la restauration au sein d’une maison emblématique de l’hôtellerie parisienne et découvrez les coulisses de la gestion de plusieurs points de vente d’exception. Aux côtés de la Direction de la Restauration, vous participerez au suivi des opérations, à la coordination des équipes et au développement de projets visant à optimiser l’expérience client et la performance des points de vente. Organisation, rigueur, sens du service et esprit d’analyse seront vos meilleurs atouts pour évoluer dans un environnement exigeant et stimulant, où chaque détail contribue à l’excellence de l’expérience gastronomique. Vous serez responsable des missions suivantes : Considérer vos compétences opérationnelles en aidant les équipes Restauration si nécessaire. Participer au développement de projets et à la mise à jour du calendrier des évènements F&B sur l'année.Gérer le suivi des réunions pour chaque service.Etre responsable également de missions spécifiques en relation avec les différents départements du Plaza Athénée (élaboration de cartes, décoration, communication…)Etre responsable du suivi HACCP (contrôle régulier des procédures, suivi des plans d'action suite aux audits…) Nos valeurs à savoir la passion, personnalité, respect, esprit d'équipe et créativité, seront vos guides au quotidien. Vous aurez l’opportunité d’incarner ces principes et de contribuer à la construction de notre héritage, vous serez au cœur de l'excellence et de passionnés qui sauront vous former, transmettre et partager. Please see the full vacancy for the benefits offered by Hôtel Plaza Athénée - Dorchester Collection.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "start_date_match": "compatible",
+      "start_date_label": "未注明具体开始时间（ASAP/可协商）",
+      "category": "Project Management",
+      "match_score": 75,
+      "match_summary": "该岗位为顶级五星级酒店（Plaza Athénée）餐饮管理与项目助理实习，高度看重项目协调、跨部门沟通、精细化运营与活动跟进。候选人拥有出色的 EDHEC 商科背景、跨部门统筹与项目管理经验，完全契合其运营支持与项目发展要求。",
+      "strengths": [
+        "具备EDHEC高等商学院扎实的管理背景及跨部门协调与项目统筹能力",
+        "拥有极强的组织纪律性、精细化跟进习惯（如Excel追踪与流程控制）",
+        "具备出色的多语言沟通能力（法语B2、英语C1、中文母语）"
+      ],
+      "matched_keywords": [
+        "développement de projets",
+        "coordination des équipes",
+        "organisation",
+        "rigueur",
+        "suivi des opérations",
+        "communication"
+      ],
+      "missing_keywords": [
+        "HACCP",
+        "restauration",
+        "hôtellerie de luxe"
+      ],
+      "tailored_headline": "Stage Assistant Chef de Projet / Gestion & Coordination (6 mois) | Disponible février – mars 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & gestion de projet",
+          "bullets": [
+            "Coordination de réunions transverses (commercial, marketing, technique) avec 3 fournisseurs pour structurer les grilles tarifaires, le suivi opérationnel et les accords de coopération.",
+            "Gestion rigoureuse et suivi de dossiers complexes (constitution de bases de données de 186 entreprises et réalisation de 18 supports de présentation), démontrant un grand sens de l'organisation et de la rigueur."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en marketing & coordination de projets",
+          "bullets": [
+            "Conception de supports de communication ciblés et suivi de projets d'activation via un tableau de bord analytique, garantissant l'alignement avec les besoins des publics cibles.",
+            "Pilotage opérationnel de campagnes générant 74 visites qualifiées et 11 demandes de consultation avec un strict respect des délais."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en organisation & suivi des relations",
+          "bullets": [
+            "Création d'un outil structuré de suivi opérationnel et des relations clients sur Excel (comptes rendus d'entretiens et plannings de relance), assurant une coordination sans faille et une rigueur quotidienne.",
+            "Gestion de comptes et standardisation des processus de suivi pour optimiser l'efficacité opérationnelle et la communication interdépartementale."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Outils de Suivi & Dashboard de Décision (EDHEC & EY)",
+          "bullets": [
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs opérationnels et financiers afin de fluidifier le reporting, la gestion et la prise de décision."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Coordination (NUS – Singapour)",
+          "bullets": [
+            "Analyse des dynamiques d'équipe et des moteurs décisionnels pour structurer des processus de communication efficaces et des accords gagnant-gagnant."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-31T20:45:51.678Z"
+    },
+    {
       "id": "2526669089",
       "title": "Stage Janvier 2027 – Assistant de Production (F/H)",
       "company": "Atelier b Production",
@@ -18647,6 +18882,87 @@
         }
       ],
       "fetched_at": "2026-12-29T08:10:20.698Z"
+    },
+    {
+      "id": "2544393489",
+      "title": "Stagiaire Chargé(e) Ressources Humaines",
+      "company": "Keen",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stagiaire-charg%C3%A9-e-ressources-humaines-at-keen-4506590638",
+      "posted_at": "2026-12-31T04:56:49",
+      "employment_type": "INTERN",
+      "description": "Barrière is hiring through Hosco in Paris. Barrière, c’est avant tout une histoire de passion, d’audace et de savoir-faire à la française. Référence incontournable de l’hôtellerie de luxe, des casinos, de la restauration et des loisirs, le Groupe Barrière cultive l’art de recevoir et l’excellence opérationnelle au sein de ses établissements emblématiques en France et à l’international.Au cœur de cette dynamique, le Siège rassemble environ 230 collaborateurs (fonctions supports, directions métiers, Comité Exécutif) qui accompagnent au quotidien la stratégie et le rayonnement du Groupe. Rejoindre nos équipes, c’est évoluer dans un environnement stimulant où l’humain et l’exigence se conjuguent chaque jour.Au sein de la Direction des Ressources Humaines du Siège, vous intégrez une équipe polyvalente et dynamique. Vous intervenez sur un périmètre varié et stimulant auprès de l’ensemble des collaborateurs du Siège, y compris les populations cadres dirigeants et membres du COMEX. VOS MISSIONS PRINCIPALESRecrutement & Marque Employeur : Participation au processus de recrutement sur les fonctions supports (rédaction et diffusion des annonces, tri des CV, pré-qualifications téléphoniques, planification des entretiens et suivi des candidats).QVT, RSE & ESG : Contribution au déploiement des initiatives liées à la Qualité de Vie au Travail (QVT) et aux engagements RSE/ESG du Groupe (organisation d’événements internes, actions de sensibilisation, suivi des indicateurs sociaux et reporting extra-financier).Administration du personnel & Support Juridique : Gestion quotidienne de la vie du collaborateur (rédaction de contrats de travail, avenants, suivi des périodes d'essai, gestion des entrées/sorties, mise à jour des dossiers du personnel, entretien RH et visite médicale obligatoire) Relations Sociales : Appui à la préparation des réunions avec les instances représentatives du personnel (CSE) et suivi des dossiers associés.Projets RH & Digitalisation : Participation à l'optimisation des processus et outils RH (automatisation, création de supports, KPI) dans le cadre d'une amélioration continue souhaitée.Gestion du plan de formation Experience in the hospitality industry is preferred. Please see the full vacancy for the benefits offered by Barrière.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "start_date_match": "compatible",
+      "start_date_label": "未注明具体开始时间（ASAP/灵活）",
+      "category": "Project Management",
+      "match_score": 68,
+      "match_summary": "该岗位为人力资源助理实习，候选人具备扎实的项目管理、跨部门协同及行政流程追踪经验。虽然核心背景偏向商务拓展与项目，但在活动组织、跨部门沟通及流程数字化优化方面与HR支持职能有良好契合度。",
+      "strengths": [
+        "具备优秀的项目管理与跨部门协调能力，曾统筹多次内外部会议与活动组织",
+        "拥有严谨的数据记录与文档管理习惯，熟悉 Excel 追踪表与数据看板搭建",
+        "EDHEC 商科背景，职业素养高，具备跨文化沟通与法语工作能力"
+      ],
+      "matched_keywords": [
+        "Recrutement",
+        "Projets",
+        "Communication",
+        "Suivi",
+        "Organisation"
+      ],
+      "missing_keywords": [
+        "Ressources Humaines",
+        "Administration du personnel",
+        "Droit du travail",
+        "Paie",
+        "CSE"
+      ],
+      "tailored_headline": "Stage Assistant(e) Gestion de Projet & RH (6 mois) | Disponible février – mars 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en coordination de projets & support opérationnel",
+          "bullets": [
+            "Coordination de réunions transverses et animation d'ateliers de travail multi-services (commercial, technique, marketing), garantissant l'alignement des équipes.",
+            "Gestion rigoureuse de la documentation contractuelle, des dossiers administratifs et suivi de projets internationaux avec un haut niveau de confidentialité."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en communication & projets internes",
+          "bullets": [
+            "Organisation d'événements de sensibilisation et de promotion ciblée auprès de différentes communautés, contribuant à l'engagement et à la vie de la structure.",
+            "Création de supports de communication internes et externes et suivi des indicateurs d'audience via un tableau de bord dédié."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en gestion administrative & suivi des dossiers",
+          "bullets": [
+            "Création d'un outil structuré de suivi administratif sur Excel (profils, comptes rendus d'entretiens, agendas de relance), assurant une traçabilité optimale des dossiers.",
+            "Gestion des relations institutionnelles et des communications ciblées pour renforcer l'accompagnement et la coordination interne."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : Dashboard de Suivi & Optimisation des Processus (EDHEC & EY)",
+          "bullets": [
+            "Conception d'un tableau de bord automatisé sur Excel pour le suivi des indicateurs clés de performance (KPI), facilitant le reporting et la prise de décision managériale."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS)",
+          "bullets": []
+        }
+      ],
+      "fetched_at": "2026-12-31T20:45:51.678Z"
     }
   ]
 }
