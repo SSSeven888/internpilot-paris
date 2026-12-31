@@ -56,9 +56,13 @@
               <option value="zh">中文 (ZH)</option>
             </select>
             <select id="filter-score" class="select">
-              <option value="0">全部已保留 (≥ 65 分)</option>
-              <option value="85">高匹配 ≥ 85 分</option>
-              <option value="90">顶尖匹配 ≥ 90 分</option>
+              <option value="0">全部 Top 15 (≥ 65 分)</option>
+              <option value="75">高匹配 ≥ 75 分</option>
+              <option value="85">极高匹配 ≥ 85 分</option>
+            </select>
+            <select id="filter-start" class="select">
+              <option value="all">入职：2027年2-3月及可协商</option>
+              <option value="exact">仅看明确 2027年2-3月</option>
             </select>
             <select id="filter-status" class="select">
               <option value="all">全部状态</option>
@@ -79,7 +83,7 @@
 
         <div class="stats-row" id="jobs-stats-row">
           <div class="stat-card">
-            <div class="stat-label">今日保留岗位</div>
+            <div class="stat-label">今日 Top 15 保留 (≥65分)</div>
             <div class="stat-value" id="stat-matched">0</div>
           </div>
           <div class="stat-card">
