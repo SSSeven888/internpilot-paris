@@ -1,71 +1,316 @@
 {
-  "updated_at": "2026-12-30T08:01:56.758Z",
+  "updated_at": "2026-12-31T08:07:07.311Z",
   "source": "apify-linkedin-paris-24h",
   "is_demo": false,
   "min_match_score": 65,
   "total_fetched": 25,
-  "total_after_rules": 23,
-  "total_matched": 18,
+  "total_after_rules": 24,
+  "total_matched": 12,
   "jobs": [
     {
-      "id": "2542200672",
-      "title": "Stage - Assistant Marketing Opérationnel Cosmétiques France",
-      "company": "Guerlain",
+      "id": "2543991420",
+      "title": "STAGE – ASSISTANT.E RETAIL MERCHANDISING WRTW & TEXTILE ACCESSORIES (F/H/X) - JUILLET 2027",
+      "company": "Celine",
       "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-marketing-op%C3%A9rationnel-cosm%C3%A9tiques-france-at-guerlain-4507317553",
-      "posted_at": "2026-12-30T00:18:06",
+      "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-assistant-e-retail-merchandising-wrtw-textile-accessories-f-h-x-juillet-2027-at-celine-4507548119",
+      "posted_at": "2026-12-31T00:16:38",
       "employment_type": "INTERN",
-      "description": "Intégré(e) à la Direction France dans un contexte de croissance de l'activité et de transformation de la Maison GUERLAIN, vous accompagnerez la Cheffe de Produits Maquillage & Soin dans son quotidien. Job Responsibilities A ce titre, vos missions principales sont: 1/ Analyses chiffrees et reporting Suivi hebdomadaire et mensuel des performances Sell-out de Guerlain et de la concurrence sur les axes Maquillage et Soin, et réalisation de rapports chiffrés Suivi chiffré des lancements de produits Guerlain et concurrence Analyses ad hoc dans le but d’une meilleure compréhension du marché et recommandation 2/ Gestion de projet Création des outils d’aide à la vente pour les besoins des équipes terrain: books nouveauté, outils de présentations, outils spécifiques sur demande etc. Coordination avec les différents fournisseurs et tous les services en interne 3/ Marketing divers Aide à la réalisation des plateformes de lancements pour les équipes en interne Préparation des présentations plan marketing France Mise à jour des bons de commande Visites de marché et suivis des activations concurrences en magasins Profile Etudiant(e) en école de commerce niveau bac+5 ou en cursus équivalent, vous justifiez idéalement d’une première expérience similaire Vous êtes organisé(e), polyvalent(e), rigoureux(se), ouvert(e) d’esprit et proactif(ve) Vous aimez les relations humaines et le travail d’équipe Vous faites preuve d’un excellent relationnel avec vos interlocuteurs (équipes du siège, boutiques, terrain, logistique, prestataires, …) Vous avez un fort intérêt pour l’analyse chiffrée, vous êtes reconnu(e) votre capacité d’analyse et de synthèse Vous avez une bonne maîtrise du Pack Office, notamment d’Excel et PowerPoint Ce stage conventionné est à pourvoir à compter de janvier 2027, pour une durée de 6 mois Lieu de travail – 1er arrondissement, Paris",
+      "description": "CELINE est une Maison de Couture et maroquinerie française en pleine expansion qui appartient au groupe LVMH et qui ambitionne de devenir l’une des marques de luxe les plus emblématiques au monde. Pour faire de cette vision une réalité, nous recherchons des personnalités enthousiastes, passionnées, agiles et désireuses d’évoluer dans un environnement d’excellence. Intégrés au Département Central Merchandising / ou EME Merchandising, de la maison CELINE, nous recherchons un Assistant.e Retail Merchandising afin d’accompagner nos équipes Retail Merchandising sur la catégorie Women RTW & Textile Accessories. Job Responsibilities VOTRE CONTRIBUTION Dans le cadre de ce stage, vous serez amenés à développer des contacts privilégiés avec les Zones et de multiples interlocuteurs internes (Visuel Merchandising, Training, Supply Chain …). Vos principales missions seront les suivantes : Reporting hebdomadaires : analyse des performances (Zones/Produits…) et suivi des indicateurs clé; Identification des opportunités de croissance et des best-sellers, follow up des plans d’action; Analyses ad-hoc; Préparation des réunions mensuelles avec les zones; Préparation et participation aux session d’achat avec les Merchandisers lors des Showrooms; Support sur les lancements produits; Analyses produit, benchmark concurrence. Profile LES CLES POUR REUSSIR Etudes : Etudiant.e en Bac+4/5 en Ecole de commerce ou formation universitaire équivalente. Expérience : Une première expérience de stage en Retail Merchandising, Business Planning ou Retail serait appréciée. Compétences et qualités personnelles : Vous avez de fortes aptitudes analytiques et une vraie appétence pour le produit; Vous faites preuve de rigueur et avez le sens du détail; Vous avez une importante capacité d’adaptation, vous savez travailler sur des tâches multiples et vous fixer des priorités pour délivrer des rapports de qualité dans un environnement exigeant. Vous êtes rapidement autonome; Vous faîtes preuve d’un grand intérêt pour le secteur du Retail & de la Mode; Vous maîtrisez parfaitement les outils du Pack Office, en particulier Excel et Powerpoint. Langues : Anglais courant. Lieu de travail : 75002, PARIS. Date de début potentielle : Juillet 2027 – 6 mois à temps plein (convention de stage école obligatoire). Additional Information NOTRE ENGAGEMENT Dans le cadre de sa démarche #CELINECARES, la Maison CELINE s'engage à construire un environnement de travail inclusif et respectueux, où chaque collaborateur peut se développer et s'épanouir. Nous valorisons la diversité sous toutes ses formes – origines, identités, orientations, générations, capacités et situations de vie – et mettons en œuvre des actions concrètes pour l'inclusion. Notre politique handicap vise à garantir l'égalité des chances pour tous les talents, avec des aménagements personnalisés si nécessaire. Si vous avez besoin d'une assistance spécifique durant le processus de recrutement, n'hésitez pas à nous en informer. Chez CELINE, nous sommes convaincus que la richesse de notre Maison réside dans la singularité de nos collaborateurs.",
       "language": "fr",
       "is_excluded_category": false,
       "exclude_reason": "",
-      "category": "Marketing",
+      "category": "Retail Merchandising / Business Analysis",
       "match_score": 92,
-      "match_summary": "该岗位为娇兰（Guerlain）法国市场运营助理，候选人在 EDHEC 商科背景下拥有丰富的市场调研、项目管理、销售工具开发及数据分析经验，高度契合岗位要求。",
+      "match_summary": "候选人具备 EDHEC 商科背景、扎实的 Excel 数据建模与 KPI 仪表盘设计能力（EasySales 项目），以及出色的跨部门沟通与零售/市场分析经验，高度契合 Celine 零售买手与商品企划（Retail Merchandising）岗位需求。",
       "strengths": [
-        "拥有 EDHEC 商科背景与扎实的市场分析、数据处理及 Excel / PowerPoint 技能",
-        "过往实习中具备丰富的跨部门协同、零售/市场终端支持与物料制作经验",
-        "具备流利的法语（B2）及良好的沟通与人际交往能力，契合奢侈品美妆运营团队要求"
+        "EDHEC 商科背景，具备优秀的数据分析与 Excel 建模能力（曾获 EasySales 优秀商业定价项目认证）",
+        "具备跨部门协同与商业洞察力，能够处理周报分析、KPI 追踪及库存与销售数据监控",
+        "语言流利（英语 C1、法语 B2），完美胜任奢侈品总部跨区域沟通环境"
       ],
       "matched_keywords": [
-        "Analyses chiffrées",
-        "Gestion de projet",
-        "Outils d'aide à la vente",
-        "Coordination",
+        "Retail Merchandising",
+        "Reporting hebdomadaires",
+        "Analyse des performances",
+        "Indicateurs clé",
         "Excel",
-        "PowerPoint",
-        "Visites de marché",
-        "Marketing"
+        "Powerpoint",
+        "Anglais courant",
+        "Ecole de commerce"
       ],
       "missing_keywords": [
-        "Cosmétiques",
-        "Sell-out"
+        "Expérience en Retail de luxe",
+        "Showrooms",
+        "Gestion des stocks"
       ],
-      "tailored_headline": "Stagiaire Assistant Marketing & Gestion de Projet (6 mois) | Disponible dès janvier 2027",
+      "tailored_headline": "Stagiaire Retail Merchandising / Business Analysis (6 mois) | Disponible dès juillet 2027",
       "tailored_experiences": [
         {
           "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & marketing opérationnel",
+          "role": "Stagiaire en développement commercial & analyse de données",
           "bullets": [
-            "Coordination de réunions transverses (commercial, marketing, technique) avec 3 fournisseurs pour structurer les présentations et grilles d'offres, facilitant le suivi de 3 partenariats internationaux.",
-            "Participation à des salons professionnels (EnerGaïa) pour réaliser de la prospection B2B terrain, identifier les tendances concurrentielles et développer des outils d'aide à la vente.",
-            "Réalisation de présentations vidéo et de supports de communication visuelle à fort impact (générant 300 à 1 000 vues par support) pour appuyer les lancements et la stratégie de marque."
+            "Analyse de données quantitatives et élaboration de bases de suivi (186 entreprises), garantissant rigueur et précision dans le reporting et le suivi des indicateurs clés.",
+            "Coordination transverse avec les départements commerciaux et marketing pour structurer des grilles tarifaires et optimiser l'analyse de performance des produits."
           ]
         },
         {
           "id": "exp-pyed",
-          "role": "Stagiaire au département marketing",
+          "role": "Stagiaire en analyse de marché & marketing",
           "bullets": [
-            "Réalisation d'études de marché cible et d'analyses concurrentielles (cartographie des filières et identification de 5 segments prioritaires) pour optimiser le positionnement de la marque.",
-            "Conception de supports de présentation, de contenus promotionnels ciblés et de tableaux de bord de suivi des performances (générant 74 visites qualifiées et 11 demandes de consultation)."
+            "Réalisation d'études de marché ciblées et d'analyses concurrentielles, identifiant 5 segments prioritaires pour optimiser l'offre produit et l'engagement client.",
+            "Conception de tableaux de bord de suivi des performances et de supports visuels, mesurant efficacement les conversions et la portée des actions."
           ]
         },
         {
           "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & suivi commercial",
+          "role": "Stagiaire en gestion de projets & suivi de performance",
           "bullets": [
-            "Création d'outils de suivi structurés sur Excel pour analyser les interactions clients, assurer la remontée d'informations terrain et optimiser les processus de conversion.",
-            "Segmentation des prospects, gestion des comptes et création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et l'engagement des consommateurs."
+            "Création d'un outil structuré sur Excel pour le suivi rigoureux des données clients et des indicateurs de performance, assurant une visibilité optimale du pipeline.",
+            "Segmentation fine des profils clients et gestion de comptes pour répondre aux besoins spécifiques et renforcer la pertinence de l'offre."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Modèle de Pricing B2B & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Construction d'un modèle de pricing data-driven et analyse approfondie de la rentabilité par segment, démontrant de fortes aptitudes analytiques et une sensibilité produit (Projet certifié \"Excellent\").",
+            "Conception d'un Dashboard automatisé sur Excel et PowerPoint pour le suivi des KPIs commerciaux et financiers, fluidifiant le reporting et l'analyse de performance."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Comportement Organisationnel & Stratégie de Négociation (NUS – Singapour)",
+          "bullets": [
+            "Analyse quantitative et qualitative des comportements d'achat et des moteurs décisionnels, structurant des propositions adaptées aux attentes des parties prenantes."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-31T08:07:07.311Z"
+    },
+    {
+      "id": "2543935578",
+      "title": "Summer Sales Intern",
+      "company": "Keen",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/summer-sales-intern-at-keen-4506587226",
+      "posted_at": "2026-12-30T23:46:04",
+      "employment_type": "INTERN",
+      "description": "The Social Hub is hiring through Hosco in Paris. Are you looking for an internship at one of Europe’s most exciting companies? Do you want to hop on our life-long learning journey? Your Mission, Should You Choose To Accept It: As our Summer Sales Intern, you’ll be in charge of converting leads into booking to make sure all our student rooms are sold out for the new academic year. You’ll experience a steep learning curve on anything sales; either when you’re giving a tour to a potential student, or helping out with answering questions online, you’ll be at the forefront of it all. By being organised and efficient in your work, you'll create a seamless customer experience. You'll maintain clear lines of communication with your team and potential students. You will join the team at our hotel for a period of 6 months starting on the 1st April 2027. In Case You Don’t Know Who We Are (Ahem)… Known for being the rule breakers in hospitality, TSH is a fun, creative and inspiring environment where everyone can work, stay, learn and play and most importantly – be themselves. As an employer we look, act and think like a hotel, but instead we offer a lot more. Think student accommodation, long and short stay options, gyms, talks, events, rooftop bar and eat & drink escapes as well as community and coworking spaces. Located in The Netherlands, Germany, Austria, Italy, France, Spain, Portugal, and the UK, with several new openings on the way, this hybrid hospitality concept may take root in the heart of Europe, but our plans are set for going global. Who You Are Currently studying a relevant bachelors in Sales, Advertising, Marketing, or Business Excellent interpersonal and communication skills Ability to work in a fast-paced team environment Fluent in English & French Comfortable in an ambitious and informal work environment Flexible and detail oriented You are a European citizen, currently enrolled in University in Paris/ France What You’ll Do Focus on selling our B2C student rooms by: Handling online and offline tours of the property Supporting our reservations team by responding to student-related emails Respond to leads via third parties Pro-active follow up of leads A variety of commercial projects/tasks based on your location’s needs What We Offer · On the job coaching and guidance. · Monthly compensation for your internship. · An all-expenses-paid, 2 days in-person onboarding at our Amsterdam HQ to meet the team. · The opportunity to work at a dynamic, multi-national company. Not just another hotel - we’re a game changing innovator, challenging every convention and defining the future · The opportunity to work for a Certified B Corp® company that balances profit with positive impact, collaborating with organizations like Movement on the Ground and the TSH Talent Foundation to create meaningful change · The chance to learn and grow in your role with the potential for future growth · Awesome discounts in all our properties in Europe and not just for you, but also for your friends and family! · A wonderful workplace to call home, full of events, fun colleagues and all the other amazing salary/benefits stuff Who you are, is how we want you to be. To us, hybrid hospitality goes across the board, from how we service our guests to how we represent ourselves. Here, everyone belongs, and we welcome people no matter their nationality, gender, age, sexual orientation, religion or culture. Your authenticity keeps our team diverse. Come as you are. Experience in the hospitality industry is preferred. Please see the full vacancy for the benefits offered by The Social Hub.",
+      "language": "en",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Sales / Business Development / Hospitality",
+      "match_score": 92,
+      "match_summary": "该岗位为 The Social Hub (Keen) 的夏季销售实习生，高度匹配候选人的商务拓展、客户跟进及多语言沟通能力。加分项包括优秀的 B2B/B2C 销售破冰、结构化 Excel 客户追踪和法英双语优势；短板是酒店业垂直经验较少，但其出色的商业拓展与项目执行力完全可弥补。",
+      "strengths": [
+        "具备扎实的 B2B/B2C 客户开发与破冰实战经验（如 EnerGaïa 展会现场主动拓客与约见）",
+        "精通结构化客户管道与跟进管理（曾独立搭建 Excel 谈判追踪表，实现零漏单与高效转化）",
+        "具备流利的法语（B2B 工作水平）与英语（C1），完全满足跨国混合酒店环境的沟通需求"
+      ],
+      "matched_keywords": [
+        "Sales",
+        "Leads",
+        "Booking",
+        "Customer Experience",
+        "Communication",
+        "Fluent in English & French",
+        "Detail oriented",
+        "Follow up"
+      ],
+      "missing_keywords": [
+        "Hospitality industry experience",
+        "Property tours"
+      ],
+      "tailored_headline": "Seeking Summer Sales & Business Development Internship (6 Months) | Available April 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Business Development & Sales Outreach Intern",
+          "bullets": [
+            "Led proactive on-site B2B outreach at EnerGaïa with zero pre-booked meetings, segmenting target prospects and securing face-to-face meetings with key decision-makers to drive lead generation.",
+            "Managed client communication, partnership follow-ups, and commercial negotiations, successfully advancing international deals and ensuring seamless client pipeline execution."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Marketing & Lead Generation Intern",
+          "bullets": [
+            "Conducted target market and competitor segmentation, designing tailored promotional messaging and digital assets that drove 74 qualified platform visits and 11 in-depth consultation conversions.",
+            "Monitored campaign reach and conversion performance using structured tracking dashboards to optimize customer engagement and sales funnel efficiency."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Brand Promotion & Client Pipeline Intern",
+          "bullets": [
+            "Built a structured Excel client negotiation and pipeline tracker from scratch, logging client profiles, meeting notes, and follow-up timestamps to ensure zero missed leads and enhanced conversion rates.",
+            "Segmented prospects based on specific service requirements and managed institutional accounts to strengthen brand awareness and customer acquisition."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Strategic Project: EasySales – B2B Pricing & KPI Dashboard",
+          "bullets": [
+            "Built a data-driven pricing model to analyze customer segment profitability and optimize commercial revenue streams (Certified \"Excellent\").",
+            "Designed an automated real-time decision-support dashboard in Excel to track sales KPIs and streamline client reporting workflows."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Research Project: Organizational Behavior in Business Negotiation",
+          "bullets": [
+            "Analyzed stakeholder decision-making drivers and negotiation dynamics to structure value-based commercial proposals and win-win agreements."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-31T08:07:07.311Z"
+    },
+    {
+      "id": "2543804139",
+      "title": "Finance & AI Operations - End-of-studies internship",
+      "company": "Waiv, formerly Owkin Dx",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/finance-ai-operations-end-of-studies-internship-at-waiv-formerly-owkin-dx-4506560421",
+      "posted_at": "2026-12-30T18:46:07",
+      "employment_type": "INTERN",
+      "description": "THE ROLE Waiv's mission is to catalyze precision medicine with clinical-grade, AI-powered diagnostic tests. Getting there takes more than great science: the company has to be well financed, steered and ready to scale. That's where you come in. You'll be the right hand of our Finance & Operations Director, who will coach you and give you more scope as you prove yourself. You'll work close to the ExCom, supporting the budgeting and financial reporting cycle and preparing the analyses that inform its decisions on where Waiv invests. You'll also help redesign how a deep-tech company runs its operations with AI agents, starting with finance and procurement workflows. WHY JOIN WAIV A rare finance role where you also build the AI agents a whole company uses, close to the ExCom of a science-led company in AI and oncology. First 90 days: you'll take over the monthly budget review, contribute to your first ExCom materials and help ship your first AI automations. After the internship: the role is designed to become a permanent position (CDI) as Finance & AI Operations Associate. RESPONSIBILITIES Strategy and ExCom support: Your analyses inform ExCom decisions on where Waiv invests next: help prepare the financial analyses, KPIs and materials for ExCom meetings Support the annual budget exercise with budget owners and track actuals against budget every month, explaining variances and their drivers Maintain the forecast and cash runway view, in coordination with accounting Run ad hoc analyses to support strategic decisions, such as business cases and investment choices Build the AI agents that run Waiv: Map how teams work, then design and ship automations (Claude skills, agents, workflows) that cut out manual work across the company, building on tools the team already uses Support the Fin&Ops and all Waiv teams in defining a company-wide AI automation plan, prioritising the workflows with the most impact Steer the AI roadmap day to day, tracking adoption and reporting progress to leadership Procurement and spend: Build a spend process that lets a scale-up move fast without losing control, from purchase request to payment, in coordination with accounting Make sure spend follows the internal spending policy and is coded to the right budget lines Take part in vendor negotiations and help manage renewals in coordination with the legal team Must-haves: Final-year Master's student at a business or engineering school, with a focus on finance, strategy or a related field, available for a 6-month end-of-studies internship At least one previous internship in strategy or finance consulting, audit, FP&A or business operations Strong financial modelling skills in Excel or Google Sheets and a good understanding of P&L, budgeting and cash management Able to turn numbers into clear, concise messages and presentations Comfortable using AI tools in daily work, and keen to learn how to build AI agents and skills Rigorous, structured and autonomous, and at ease working with senior leaders as well as scientific and technical teams Fluent English (written and spoken) Nice-to-haves: First exposure to supplier negotiations or procurement Experience in a start-up or scale-up environment Interest in healthcare, life sciences or AI Fluent French (written and spoken) is a strong plus Recruitment process First interview with Ginevra, Finance & Operations Director (45 min). Case study to prepare at home. It should take around 3 to 4 hours, and you’ll have one week to complete it. Case study interview with Ginevra and a team member (1 hour). Final interview with Meriem, CEO (30min).",
+      "language": "en",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Finance / Business Control / AI Operations",
+      "match_score": 92,
+      "match_summary": "候选人具备 EDHEC 管理学背景、扎实的财务/定价建模能力（EasySales 获 Excellent 认证）、供应商谈判经验及 AI 辅助工作流背景，高度契合 Waiv 财务与 AI 运营岗位需求。",
+      "strengths": [
+        "EDHEC 顶尖商学院背景与扎实的财务、预算管理及数据建模技能（Excel VBA / EasySales 定价模型）",
+        "具备跨部门供应商谈判、商务合同跟进及 AI 工具辅助业务流程优化的实操经验"
+      ],
+      "matched_keywords": [
+        "Finance",
+        "Budgeting",
+        "Excel",
+        "Vendor negotiations",
+        "Strategic decisions",
+        "AI tools",
+        "Fluent English"
+      ],
+      "missing_keywords": [
+        "Oncology / Healthcare sector experience",
+        "Deep-tech scale-up operations"
+      ],
+      "tailored_headline": "Finance & Operations / Business Development Internship (6 Months) | Available January 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Business Development & Financial Analysis Intern",
+          "bullets": [
+            "Conducted financial and operational screening of 186 French companies under judicial reorganization to assess solvency and cross-border investment viability for management review.",
+            "Coordinated cross-functional commercial and technical reviews across 3 equipment suppliers to evaluate pricing structures, commercial terms, and cost-benefit frameworks.",
+            "Facilitated supplier negotiations and contract executions for 3 international deals (1 signed, 2 under review), ensuring compliance and alignment with budget targets."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Marketing & Data Analytics Intern",
+          "bullets": [
+            "Conducted target market and competitor analysis, segmenting audiences to optimize promotional conversion rates and track performance via data dashboards.",
+            "Designed targeted presentation decks and conversion-tracking workflows across priority segments, driving 74 qualified visits and 11 in-depth consultations."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Brand Promotion & Client Pipeline Intern",
+          "bullets": [
+            "Built a structured Excel client negotiation and pipeline tracker from scratch, monitoring financial metrics, client profiles, and contact timestamps to ensure zero missed follow-ups.",
+            "Segmented prospects by service needs and managed institutional accounts to improve sales conversion rates and operational efficiency."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Strategic Project: EasySales – B2B Pricing & Decision Support Dashboard (EDHEC & EY)",
+          "bullets": [
+            "Built a data-driven pricing and price-elasticity model for B2B financial and segment profitability analysis, eliminating pricing inconsistencies (Certified 'Excellent').",
+            "Designed an automated decision-support dashboard in Excel to track commercial and financial KPIs, streamlining management reporting and forecasting workflows."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Research Project: Organizational Behavior & Commercial Negotiation (National University of Singapore)",
+          "bullets": [
+            "Analyzed stakeholder decision-making drivers and cost-benefit structures in commercial negotiations to support strategic valuation and partnership decisions."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-31T08:07:07.311Z"
+    },
+    {
+      "id": "2543991421",
+      "title": "STAGE – ASSISTANT.E RETAIL MERCHANDISING MRTW & TEXTILE ACCESSORIES (F/H/X) - JUILLET 2027",
+      "company": "Celine",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-assistant-e-retail-merchandising-mrtw-textile-accessories-f-h-x-juillet-2027-at-celine-4507552056",
+      "posted_at": "2026-12-31T00:16:38",
+      "employment_type": "INTERN",
+      "description": "CELINE est une Maison de Couture et maroquinerie française en pleine expansion qui appartient au groupe LVMH et qui ambitionne de devenir l’une des marques de luxe les plus emblématiques au monde. Pour faire de cette vision une réalité, nous recherchons des personnalités enthousiastes, passionnées, agiles et désireuses d’évoluer dans un environnement d’excellence. VOTRE ENVIRONNEMENT Intégrés au Département Central Merchandising / ou EME Merchandising, de la maison CELINE, nous recherchons un Assistant.e Retail Merchandising afin d’accompagner nos équipes Retail Merchandising sur la catégorie Men RTW & Textile Accessories. Job Responsibilities VOTRE CONTRIBUTION Au sein de l’équipe Retail merchandising, vous participerez aux missions suivantes pour les catégories Men Ready-To-Wear & Textile Accessories : Reporting hebdomadaires : analyse des performances (Zones/Produits…) et suivi des indicateurs clé ; Identification des opportunités de croissance et des best-sellers, follow up des plans d’action ; Analyses ad-hoc ; Préparation des réunions mensuelles avec les zones ; Préparation et participation aux session d’achat avec les Merchandisers lors des Showrooms ; Support sur les lancements produits ; Analyses produit, benchmark concurrence. Dans le cadre de ce stage, vous serez amenés à développer des contacts privilégiés avec les Zones et de multiples interlocuteurs internes (Visuel Merchandising, Training, Supply Chain …). Profile VOTRE CONTRIBUTION Au sein de l’équipe Retail merchandising, vous participerez aux missions suivantes pour les catégories Men Ready-To-Wear & Textile Accessories : Reporting hebdomadaires : analyse des performances (Zones/Produits…) et suivi des indicateurs clé ; Identification des opportunités de croissance et des best-sellers, follow up des plans d’action ; Analyses ad-hoc ; Préparation des réunions mensuelles avec les zones ; Préparation et participation aux session d’achat avec les Merchandisers lors des Showrooms ; Support sur les lancements produits ; Analyses produit, benchmark concurrence. Dans le cadre de ce stage, vous serez amenés à développer des contacts privilégiés avec les Zones et de multiples interlocuteurs internes (Visuel Merchandising, Training, Supply Chain …). Additional Information LES CLEFS POUR RÉUSSIR Etudes : Etudiant(e) en Bac+3/4/5 en Ecole de commerce ou formation universitaire équivalente Expérience : Une première expérience de stage en Retail Merchandising, Business Planning ou Retail serait appréciée. Compétences et qualités personnelles : Vous avez de fortes aptitudes analytiques et une vraie appétence pour le produit ; Vous faites preuve de rigueur et avez le sens du détail ; Vous avez une importante capacité d’adaptation, vous savez travailler sur des tâches multiples et vous fixer des priorités pour délivrer des rapports de qualité dans un environnement exigeant. Vous êtes rapidement autonome ; Vous faîtes preuve d’un grand intérêt pour le secteur du Retail & de la Mode ; Vous maîtrisez parfaitement les outils du Pack Office, en particulier Excel et Powerpoint. Langues : Anglais courant. Lieu de travail : 75002, PARIS. Date de début potentielle : Juillet 2027 – 6 mois à temps plein (convention de stage école obligatoire).",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Retail Merchandising / Business Analysis",
+      "match_score": 90,
+      "match_summary": "候选人具备EDHEC商科背景、扎实的Excel数据分析能力（如EasySales定价与KPI Dashboard项目）以及跨部门协同和市场表现分析经验，与Celine的Retail Merchandising岗位高度契合。",
+      "strengths": [
+        "拥有EDHEC商科背景及出色的Excel数据处理与KPI报表搭建能力（EasySales项目）",
+        "具备跨部门协同与商业数据分析实战经验（CGN欧洲能源财务与运营数据筛选、PYED市场调研与数据追踪看板）",
+        "语言能力完全满足要求（英语流利，法语B2工作语言，具备法国实习协议）"
+      ],
+      "matched_keywords": [
+        "Retail Merchandising",
+        "Reporting hebdomadaires",
+        "Analyse des performances",
+        "Excel",
+        "Powerpoint",
+        "Analyse produit",
+        "Anglais"
+      ],
+      "missing_keywords": [
+        "Showrooms",
+        "Suivi des indicateurs clé"
+      ],
+      "tailored_headline": "Stagiaire Retail Merchandising / Business Analysis (6 mois) | Disponible dès juillet 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & analyse de données",
+          "bullets": [
+            "Réalisation d'analyses quantitatives et opérationnelles sur une base de 186 entreprises, structurant des rapports de performance et des supports de présentation visuels.",
+            "Coordination de réunions transverses avec 3 fournisseurs pour évaluer les structures tarifaires et les conditions commerciales, assurant le suivi et la conformité des dossiers.",
+            "Participation à la prospection terrain au salon EnerGaïa (CLOU Electronics), assurant la segmentation des cibles et la gestion des retours clients."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en analyse de marché & marketing",
+          "bullets": [
+            "Réalisation d'études de marché et d'analyses concurrentielles, cartographiant les segments prioritaires et analysant les tendances par profil.",
+            "Conception de supports visuels et suivi des performances via des tableaux de bord de conversion, optimisant l'efficacité des campagnes."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en gestion de la relation client & suivi des indicateurs",
+          "bullets": [
+            "Création d'un outil de suivi structuré sur Excel pour centraliser les données clients, les comptes rendus d'entretiens et les indicateurs de performance.",
+            "Segmentation des prospects et gestion des comptes institutionnels pour renforcer l'engagement et l'efficacité du suivi commercial."
           ]
         }
       ],
@@ -75,77 +320,81 @@
           "included": true,
           "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
           "bullets": [
-            "Analyse quantitative et qualitative de données pour optimiser la rentabilité par segment et structurer des recommandations marketing et tarifaires (Projet certifié \"Excellent\").",
-            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers pour fluidifier le reporting et la prise de décision."
+            "Construction d'un modèle de pricing data-driven sur Excel pour analyser la rentabilité par segment et optimiser l'offre produit (Projet certifié 'Excellent').",
+            "Conception d'un Dashboard automatisé synthétisant les KPIs commerciaux et financiers pour fluidifier le reporting et le suivi des performances."
           ]
         },
         {
           "id": "proj-nus",
           "included": false,
           "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": []
+          "bullets": [
+            "Analyse des moteurs décisionnels dans les négociations pour structurer des propositions à valeur partagée."
+          ]
         }
       ],
-      "fetched_at": "2026-12-30T08:01:56.758Z"
+      "fetched_at": "2026-12-31T08:07:07.311Z"
     },
     {
-      "id": "2542199942",
-      "title": "Stage - Assistant Coordination Commerciale Europe - Juillet 2027",
-      "company": "Guerlain",
+      "id": "2543991318",
+      "title": "STAGE – ASSISTANT.E RETAIL MERCHANDISING WRTW & TEXTILE ACCESSORIES (F/H/X) - JUILLET 2027",
+      "company": "Celine",
       "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-coordination-commerciale-europe-juillet-2027-at-guerlain-4507324259",
-      "posted_at": "2026-12-30T00:18:06",
+      "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-assistant-e-retail-merchandising-wrtw-textile-accessories-f-h-x-juillet-2027-at-celine-4507530919",
+      "posted_at": "2026-12-31T00:16:38",
       "employment_type": "INTERN",
-      "description": "Au sein du département Export Europe, dans un contexte de croissance et de transformation de l'activité chez Guerlain, vous jouerez un rôle actif dans la coordination commerciale de nos distributeurs et dans l'analyse des chiffres d'affaires de notre région. Job Responsibilities À ce titre, vous aurez les responsabilités suivantes : Interlocuteur privilégié pour les 25 pays de l'Export concernant tous les aspects liés aux reports de performance des marchés Coordination de différents sujets avec les différentes équipes internes : marketing, formation, e-retail, merchandising et finance Responsable de la consolidation et de l'analyse de l'ensemble des données et chiffres de la région (sell in, sell out, distribution, BP, etc.) Support aux Responsables de Zone et au Chef de Projet KAM (Key Account Manager) sur le plan commercial : gestion opérationnelle au quotidien, suivi et coordination de divers projets et défis, mise à jour des plans d’affaires, consolidations régionales, etc. Leader, en collaboration avec les Responsables de Zone, les présentations du budget de retour d’information aux pays de l'Export (objectifs de vente, marketing, projets divers, etc.) Assister le Chef de Projet KAM dans le développement de la Maison sur le plan numérique dans les pays de l'Export Réaliser ponctuellement des analyses à l'appui des décisions commerciales : budget A&P, lancements, assortiment, etc. Profile Etudiant(e) en 4e ou 5e année d'école de commerce Votre sens de la rigueur vous permet de savoir gérer les chiffres afin de les utiliser dans nos arguments de vente D'un naturel enthousiaste et curieux(se), vous êtes reconnu(e) pour votre esprit d'équipe, votre bienveillance, votre humilité, votre aisance relationnelle et votre capacité d'adaptation Vous maîtrisez bien Excel Vous parlez anglais et maîtrisez bien le français Ce stage sous contrat est à pourvoir à partir de juillet 2027, pour une durée de 6 mois Lieu : 1er arrondissement, Paris",
+      "description": "CELINE est une Maison de Couture et maroquinerie française en pleine expansion qui appartient au groupe LVMH et qui ambitionne de devenir l’une des marques de luxe les plus emblématiques au monde. Pour faire de cette vision une réalité, nous recherchons des personnalités enthousiastes, passionnées, agiles et désireuses d’évoluer dans un environnement d’excellence. VOTRE ENVIRONNEMENT Intégrés au Département Central Merchandising / ou EME Merchandising, de la maison CELINE, nous recherchons un Assistant.e Retail Merchandising afin d’accompagner nos équipes Retail Merchandising sur la catégorie Women RTW & Textile Accessories. Job Responsibilities VOTRE CONTRIBUTION Dans le cadre de ce stage, vous serez amenés à développer des contacts privilégiés avec les Zones et de multiples interlocuteurs internes (Visuel Merchandising, Training, Supply Chain …). Vos principales missions seront les suivantes : Reporting hebdomadaires : analyse des performances (Zones/Produits…) et suivi des indicateurs clé ; Identification des opportunités de croissance et des best-sellers, follow up des plans d’action ; Analyses ad-hoc ; Préparation des réunions mensuelles avec les zones ; Préparation et participation aux session d’achat avec les Merchandisers lors des Showrooms ; Support sur les lancements produits ; Analyses produit, benchmark concurrence. Profile LES CLEFS POUR RÉUSSIR Etudes : Etudiant(e) en Bac+4/5 en Ecole de commerce ou formation universitaire équivalente. Expérience : Une première expérience de stage en Retail Merchandising, Business Planning ou Retail serait appréciée. Compétences et qualités personnelles : Vous avez de fortes aptitudes analytiques et une vraie appétence pour le produit ; Vous faites preuve de rigueur et avez le sens du détail ; Vous avez une importante capacité d’adaptation, vous savez travailler sur des tâches multiples et vous fixer des priorités pour délivrer des rapports de qualité dans un environnement exigeant. Vous êtes rapidement autonome ; Vous faîtes preuve d’un grand intérêt pour le secteur du Retail & de la Mode ; Vous maîtrisez parfaitement les outils du Pack Office, en particulier Excel et Powerpoint. Langues : Anglais courant. Le Français et l’Italien sont un plus. Lieu de travail : 75002, PARIS. Date de début potentielle : Juillet 2027 – 6 mois à temps plein (convention de stage école obligatoire). Additional Information NOTRE ENGAGEMENT Dans le cadre de sa démarche #CELINECARES, la Maison CELINE s'engage à construire un environnement de travail inclusif et respectueux, où chaque collaborateur peut se développer et s'épanouir. Nous valorisons la diversité sous toutes ses formes – origines, identités, orientations, générations, capacités et situations de vie – et mettons en œuvre des actions concrètes pour l'inclusion. Notre politique handicap vise à garantir l'égalité des chances pour tous les talents, avec des aménagements personnalisés si nécessaire. Si vous avez besoin d'une assistance spécifique durant le processus de recrutement, n'hésitez pas à nous en informer. Chez CELINE, nous sommes convaincus que la richesse de notre Maison réside dans la singularité de nos collaborateurs.",
       "language": "fr",
       "is_excluded_category": false,
       "exclude_reason": "",
-      "category": "Project Management / Business Development / Commercial Coordination",
-      "match_score": 92,
-      "match_summary": "该岗位属于奢侈品商业运营与大客户/区域协同。候选人具备出色的多部门跨职能协调能力、扎实的 Excel 数据分析与 KPI 看板经验，且中法英流利，与娇兰欧洲出口部商业协调岗高度契合。",
+      "category": "Retail Merchandising / Business Analysis",
+      "match_score": 90,
+      "match_summary": "候选人教育背景（EDHEC管理学硕士）及强大的量化分析与Excel技能高度契合Celine Retail Merchandising实习岗位；EasySales定价模型与BI仪表盘项目完美对应其Report与Pricing需求。",
       "strengths": [
-        "丰富的跨部门协同与多市场/多渠道沟通经验（中广核欧洲能源跨供应链、技术、售后、市场等多团队统筹）",
-        "极强的数据处理与 Excel 建模/分析能力（EasySales 获优秀认证、186家企业财务与商业尽调筛查）",
-        "商科背景与出色的跨文化团队合作及关系管理能力（EDHEC 管理学硕士、中法英流利）"
+        "EDHEC Grande École 背景，具备扎实的商业财务分析与数据建模能力",
+        "精通高级 Excel 数据处理、KPI Dashboard 搭建与价格弹性分析（EasySales 项目获 Excellent 认证）",
+        "出色的跨部门沟通、竞品分析及多任务处理能力，契合奢侈品零售运营快节奏环境"
       ],
       "matched_keywords": [
-        "coordination commerciale",
-        "analyse des chiffres d'affaires",
-        "équipes internes",
+        "Retail Merchandising",
+        "Analyses",
+        "Reporting",
         "Excel",
-        "anglais",
-        "français",
-        "gestion de projet"
+        "PowerPoint",
+        "KPI",
+        "Benchmark concurrence",
+        "Anglais courant",
+        "Ecole de commerce"
       ],
       "missing_keywords": [
-        "secteur cosmétique/luxe",
-        "sell in / sell out"
+        "Italien",
+        "Showrooms"
       ],
-      "tailored_headline": "Stage Assistant Coordination Commerciale & Business Development (6 mois) | Disponible dès juillet 2027",
+      "tailored_headline": "Stagiaire Retail Merchandising & Analyse de Données (6 mois) | Disponible dès juillet 2027",
       "tailored_experiences": [
         {
           "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & coordination de projets",
+          "role": "Stagiaire en développement commercial & analyse de données",
           "bullets": [
-            "Coordination de réunions transverses entre les équipes commerciales, marketing, après-vente et techniques pour structurer les données, grilles tarifaires et modèles de coopération.",
-            "Analyse financière et opérationnelle de données (base de 186 entreprises) pour appuyer les décisions stratégiques et gestion du suivi de 3 partenariats internationaux.",
-            "Prospection B2B terrain et gestion rigoureuse des échanges clients pour identifier les besoins et optimiser les propositions commerciales."
+            "Constitution et analyse financière/opérationnelle d'une base de 186 entreprises pour identifier des tendances et opportunités de croissance.",
+            "Coordination de revues transverses (commercial, technique, marketing) pour structurer des grilles tarifaires et conditions commerciales.",
+            "Suivi et analyse de portefeuilles de partenariats internationaux avec rigueur et souci du détail."
           ]
         },
         {
           "id": "exp-pyed",
-          "role": "Stagiaire au département marketing & analyse de données",
+          "role": "Stagiaire au département marketing & analyse de performance",
           "bullets": [
-            "Réalisation d'études de marché cibles et d'analyses concurrentielles, segmentant les publics pour adapter les supports de communication et de vente.",
-            "Suivi des performances et des indicateurs de conversion via un tableau de bord dédié pour optimiser les actions de promotion."
+            "Réalisation d'études de marché et d'analyses concurrentielles approfondies pour identifier 5 segments prioritaires et best-sellers potentiels.",
+            "Conception de supports visuels et suivi des performances via tableau de bord pour optimiser les actions de promotion."
           ]
         },
         {
           "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & suivi de la relation client",
+          "role": "Stagiaire en gestion de pipeline & suivi commercial",
           "bullets": [
-            "Création d'un outil structuré de suivi sur Excel (profils clients, comptes rendus, échéances) assurant une visibilité optimale du pipeline et un suivi rigoureux.",
-            "Segmentation des prospects et gestion des comptes institutionnels pour renforcer l'engagement et accompagner la performance commerciale."
+            "Création d'un outil structuré de suivi sur Excel (comptes rendus, indicateurs clés et relances) garantissant la fiabilité des reportings.",
+            "Segmentation des prospects et gestion des comptes institutionnels pour renforcer l'engagement et l'efficacité opérationnelle."
           ]
         }
       ],
@@ -155,90 +404,8 @@
           "included": true,
           "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
           "bullets": [
-            "Construction d'un modèle de pricing data-driven sur Excel pour analyser la rentabilité par segment et optimiser les indicateurs commerciaux (Projet certifié 'Excellent').",
-            "Conception d'un Dashboard automatisé synthétisant les KPIs financiers et commerciaux afin de fluidifier le reporting et la prise de décision."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "",
-          "bullets": []
-        }
-      ],
-      "fetched_at": "2026-12-30T08:01:56.758Z"
-    },
-    {
-      "id": "2542199876",
-      "title": "Stage - Assistant Contrôle de Gestion Europe - Juillet 2027",
-      "company": "Guerlain",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-contr%C3%B4le-de-gestion-europe-juillet-2027-at-guerlain-4507312835",
-      "posted_at": "2026-12-30T00:18:06",
-      "employment_type": "INTERN",
-      "description": "Intégré(e) à la Direction Finance dans un contexte de croissance de l'activité et de transformation de la Maison GUERLAIN, vous intégrez l’équipe EMEA qui regroupe l’ensemble des filiales européennes ainsi que le Business Export Europe et Afrique. Vous êtes l’interlocuteur de différents départements pour la région Europe (finance, marketing, merchandising…) Job Responsibilities A ce titre, vos missions principales sont: Clôtures mensuelles : Participation à la revue du CA (J+1) et des P&L (J+4) Elaboration et analyse des différents reportings à destination des opérationnels Contrôle du suivi des dépenses de POSM de l’Export Europe Afrique Vérification de la cohérence des données dans les différents systèmes : SAP, Essbase, Cognos et Magnitude Consolidation des périmètre Export et filiales Europe Révisés / Budget : Participation à la consolidation et à l’analyse des données du révisé/budget Participation à l’élaboration de la présentation à destination du Top Management Intégration des données dans les différents systèmes Outlook (prévision du CA des 3 prochains mois) : Elaboration du reporting pour les Outlook mensuels et mise à disposition auprès des opérationnels Consolidation des données et analyse de la cohérence des remontées Rôle d’alerte quand nécessaire Analyse ad-hoc : Analyse du portefeuille hebdomadaire de la zone Europe Suivi des CAPEX Suivi sell-out Profile Etudiant(e) en école de commerce niveau bac+5 ou en cursus universitaire, de formation financière Vous maîtrisez Excel (formules, graphiques) et Powerpoint Vous avez de bonne connaissance des notions financières (P&L, consolidation,..). La connaissance de SAP et Essbase sont un plus Vous êtes curieux(se), force de proposition et rigoureux(se). Vous vous reconnaissez dans nos valeurs : esprit d’équipe et dépassement de soi, exigence et bienveillance Vous avez une orientation business et de fortes capacités analytiques Ce stage conventionné est à pourvoir à compter de juillet 2027, pour une durée de 6 mois Lieu de travail – 1er arrondissement, Paris",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Finance / Business Control",
-      "match_score": 92,
-      "match_summary": "该岗位为娇兰（Guerlain）欧洲区管理控制实习生，候选人的EDHEC商科背景、卓越的Excel及财务报表分析能力与JD高度契合，尤其是EasySales项目中的定价与KPI Dashboard经验和CGN项目中的财务尽调能力构成强有力加分项。",
-      "strengths": [
-        "EDHEC Master in Management 背景，财务与管理控制相关课程扎实",
-        "精通 Excel 建模、数据分析及仪表盘设计，与 JD 要求的 Excel 与财务报表技能完美匹配",
-        "具备跨部门协同、严谨的数据核对及财务/运营分析经验（CGN财务尽调与EasySales定价模型）"
-      ],
-      "matched_keywords": [
-        "Contrôle de Gestion",
-        "Finance",
-        "Excel",
-        "Reporting",
-        "P&L",
-        "Analyse",
-        "Rigueur",
-        "Esprit d'équipe"
-      ],
-      "missing_keywords": [
-        "SAP",
-        "Essbase",
-        "Magnitude"
-      ],
-      "tailored_headline": "Stagiaire Assistant Contrôle de Gestion / Finance (6 mois) | Disponible dès juillet 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en contrôle financier & développement commercial",
-          "bullets": [
-            "Réalisation de l'analyse financière et opérationnelle d'une base de 186 entreprises en redressement judiciaire pour évaluer leur solvabilité, structuration de données et élaboration de supports de reporting vidéo.",
-            "Coordination de revues transverses (commercial, technique, marketing) avec 3 fournisseurs pour évaluer les structures tarifaires, les conditions commerciales et la cohérence des données budgétaires.",
-            "Suivi rigoureux de projets internationaux (1 contrat signé, 2 en cours de revue) garantissant la conformité documentaire et l'alignement des indicateurs financiers."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing & analyse de données",
-          "bullets": [
-            "Réalisation d'analyses concurrentielles et segmentation de marchés cibles, assurant un suivi rigoureux des performances via la construction d'un tableau de bord de données.",
-            "Conception de supports de présentation analytiques et pilotage des indicateurs de conversion, générant 74 visites qualifiées et 11 demandes de consultation."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en gestion de processus & suivi commercial",
-          "bullets": [
-            "Création d'un outil structuré sur Excel pour le suivi et le reporting rigoureux des indicateurs clients et des cycles de négociation, garantissant une visibilité optimale du pipeline.",
-            "Segmentation rigoureuse des prospects et gestion des comptes pour améliorer l'efficacité des processus commerciaux et la cohérence du suivi."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard de Reporting Financier (EDHEC & EY)",
-          "bullets": [
-            "Construction d'un modèle de pricing B2B data-driven et analyse quantitative de la rentabilité par segment (Projet certifié \"Excellent\").",
-            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs financiers et commerciaux pour fluidifier le reporting et la prise de décision."
+            "Analyse quantitative et qualitative de l'élasticité prix et construction d'un modèle de pricing data-driven pour optimiser la rentabilité par segment (Projet certifié \"Excellent\").",
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers afin de fluidifier le reporting hebdomadaire et la prise de décision."
           ]
         },
         {
@@ -250,1048 +417,65 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-30T08:01:56.758Z"
+      "fetched_at": "2026-12-31T08:07:07.311Z"
     },
     {
-      "id": "2542199286",
-      "title": "Stage - Assistant Développement Marketing Make-Up - Juillet 2027",
-      "company": "Guerlain",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-d%C3%A9veloppement-marketing-make-up-juillet-2027-at-guerlain-4507320368",
-      "posted_at": "2026-12-30T00:18:06",
+      "id": "2544119616",
+      "title": "Assistant Marketing/Communication - Stage 2 mois",
+      "company": "Zeeta",
+      "location": "Fresnes, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/assistant-marketing-communication-stage-2-mois-at-zeeta-4466797180",
+      "posted_at": "2026-12-31T00:50:50",
       "employment_type": "INTERN",
-      "description": "Depuis 1828, Guerlain a toujours eu pour vocation de révéler des merveilles – à travers la création de parfums et de produits de beauté d'exception et audacieux. Nous menons une transformation à un rythme soutenu et sommes engagés dans une trajectoire d'élévation accélérée qui nous mènera vers une destination claire : être la maison de haute parfumerie et de haute cosmétique la plus iconique en termes d'image et de produits, surpassant la concurrence, et la plus exclusive. Guerlain, synonyme de beauté et d'excellence depuis près de deux siècles, vous invite à un processus de sélections unique. À travers notre Assessment Center, nous ambitionnons d'aller au-delà des premières impressions pour révéler les compétences qui feront toute la différence. Après un premier entretien RH, si votre profil est retenu, vous serez invité(e) à venir rencontrer directement nos managers dans nos locaux à La Samaritaine. Postulez dès maintenant et participez à une expérience de recrutement conçue pour développer votre potentiel. Au sein de la Direction Marketing, dans un contexte de croissance et de transformation de l'activité chez GUERLAIN, vous participerez au développement et à la gestion quotidienne des projets Maquillage. Job Responsibilities Dans le cadre de ce poste, vous contribuerez aux missions suivantes : Développement produit, 360 et coordination avec les différents départements (direction artistique, digital, merchandising, etc.) Réflexion créative, rédaction et recherche conceptuelle (études de tendances, recherche de matières, moodboards, recherche de claims, concepts, etc.) Analyse quantitative et qualitative des performances produits et de la concurrence Veille concurrentielle, identification des besoins des consommateurs et des tendances futures (suivi de cahiers de tendances, défilés, etc.) Participation à l'élaboration de présentations stratégiques : présentations, maquettes d'outils, vidéos, etc. Participation à la réflexion stratégique et créative ainsi qu'au développement et à la conception de divers projets Profile Étudiant(e) de niveau Bac+4/5 en école de commerce ou équivalent universitaire, vous justifiez idéalement d'une première expérience de stage en marketing (développement ou opérationnel) dans le secteur du luxe (la connaissance des parfums et cosmétiques est un plus). Vos capacités d'organisation vous permettent de gérer avec rigueur vos priorités et différentes tâches en parallèle, tout en faisant preuve de proactivité et d'engagement. Enthousiaste et curieux(se) de nature, vous êtes reconnu(e) pour votre esprit d'équipe, votre bienveillance, votre humilité, votre bon relationnel et votre adaptabilité. Votre intuition et votre capacité d'innover vous permettent d'être à l'avant-garde des recommandations créatives et d'anticiper l'émergence de nouvelles tendances créatives. Vous maîtrisez couramment l'anglais, avez un réel attrait pour les sujets digitaux et maîtrisez parfaitement le Pack Office (Word, Excel et PowerPoint). Ces stages sont à pourvoir à compter de juillet 2027, pour une durée de 6 mois. Lieu de travail – Paris 1er.",
+      "description": "Description du poste Le poste d’Assistant Marketing/Communication – Stage 2 mois consiste à soutenir la Start Up dans la mise en œuvre des actions marketing et de communication au quotidien. À temps plein et entièrement à distance, la mission inclut la création et la mise à jour de contenus pour les réseaux sociaux, le site web et les supports de communication. La personne en stage participe à la préparation de campagnes marketing, au suivi de leurs performances et à la réalisation de reporting simple. Elle contribue également à la coordination de petites actions commerciales et à la veille sur les tendances du marché et les activités des concurrents. Qualifications Compétences en communication : capacité à rédiger des contenus clairs et adaptés aux différents supports, aisance relationnelle écrite et orale. Compétences en études de marché : savoir rechercher, analyser et synthétiser des informations sur les audiences, les concurrents et les tendances. Compétences en service client : sens de l’écoute, réactivité et capacité à traiter des demandes simples de clientes et clients ou de partenaires. Compétences en vente et en marketing : intérêt pour les techniques de vente, soutien à la mise en place de campagnes Sales & Marketing et suivi de leurs résultats. Maîtrise des outils numériques : connaissance des réseaux sociaux, suites bureautiques (par exemple Google Workspace ou Microsoft Office) et éventuellement outils de gestion de contenu. Formation en cours en marketing, communication, commerce ou domaine similaire, autonomie, sens de l’organisation et envie d’apprendre dans un environnement digital. Bac+2 Communication/Marketing Stage Non rémunéré",
       "language": "fr",
       "is_excluded_category": false,
       "exclude_reason": "",
       "category": "Marketing",
-      "match_score": 92,
-      "match_summary": "该岗位为娇兰（Guerlain）彩妆营销开发实习生，与候选人在EDHEC商科背景、市场营销实习经历及创意策划能力高度契合。核心加分项包括多维市场分析、消费者细分与视觉/视频内容制作能力，短板在于奢侈品美妆垂直行业经验较少。",
+      "match_score": 88,
+      "match_summary": "候选人在市场营销、内容创作、竞品调研与商业支持方面具备坚实经验（如青年就业平台实习及新能源海外项目视频推介），完美契合该初创公司 Marketing & Communication 实习岗位需求。",
       "strengths": [
-        "拥有扎实的商科（EDHEC PGE）背景与市场营销实习经验，具备出色的消费者细分与市场趋势调研能力",
-        "具备独立构思视频、演示文稿及创意物料的实战经验，完美呼应娇兰对创意表达和数字化素养的要求",
-        "法语流利（B2）且英语达到C1水平，具备跨文化团队协作及出色的组织协调能力"
-      ],
-      "matched_keywords": [
-        "marketing",
-        "développement produit",
-        "études de tendances",
-        "analyse quantitative et qualitative",
-        "présentations stratégiques",
-        "école de commerce",
-        "anglais"
-      ],
-      "missing_keywords": [
-        "secteur du luxe",
-        "parfums et cosmétiques"
-      ],
-      "tailored_headline": "Stage Assistant(e) Marketing & Développement (6 mois) | Disponible dès juillet 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & marketing",
-          "bullets": [
-            "Réalisation de veilles concurrentielles, d'analyses de marché et de supports de communication visuelle (18 présentations vidéo de 300 à 1 000 vues) pour évaluer l'attractivité de projets et le positionnement d'offres.",
-            "Coordination transverse avec les départements marketing, technique et commercial pour structurer des argumentaires, des grilles tarifaires et optimiser la présentation de solutions auprès de partenaires clés."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing",
-          "bullets": [
-            "Conduite d'études de marché cible et d'analyses concurrentielles approfondies ; identification de 5 segments prioritaires de consommateurs pour affiner le ciblage et la stratégie de marque.",
-            "Conception de supports de présentation créatifs, de contenus visuels et de messages promotionnels segmentés (générant 74 visites qualifiées et 11 demandes de consultation), tout en suivant la performance via tableau de bord."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & suivi de projet",
-          "bullets": [
-            "Segmentation des publics cibles et gestion de comptes institutionnels à travers la création de contenus éditoriaux et visuels ciblés pour renforcer la notoriété et l'engagement de la marque.",
-            "Mise en place d'outils de suivi structurés et de tableaux de bord analytiques pour optimiser la gestion des projets relationnels et assurer un suivi rigoureux des interactions clients."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Analyse Marché, Pricing & Dashboard (EDHEC & EY)",
-          "bullets": [
-            "Analyse quantitative et qualitative du comportement consommateur et de l'élasticité prix pour concevoir un modèle de pricing data-driven et optimiser la rentabilité par segment (Projet certifié \"Excellent\").",
-            "Conception d'un dashboard de pilotage sur Excel synthétisant les KPIs de performance pour fluidifier le reporting stratégique et la prise de décision."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "",
-          "bullets": []
-        }
-      ],
-      "fetched_at": "2026-12-30T08:01:56.758Z"
-    },
-    {
-      "id": "2542199161",
-      "title": "Stage - Assistant Développement Marketing Brand Animation - Juillet 2027",
-      "company": "Guerlain",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-d%C3%A9veloppement-marketing-brand-animation-juillet-2027-at-guerlain-4507326217",
-      "posted_at": "2026-12-30T00:18:06",
-      "employment_type": "INTERN",
-      "description": "Depuis 1828, Guerlain a toujours eu pour vocation de révéler des merveilles – à travers la création de parfums et de produits de beauté d'exception et audacieux. Nous menons une transformation à un rythme soutenu et sommes engagés dans une trajectoire d'élévation accélérée qui nous mènera vers une destination claire : être la maison de haute parfumerie et de haute cosmétique la plus iconique en termes d'image et de produits, surpassant la concurrence, et la plus exclusive. Guerlain, synonyme de beauté et d'excellence depuis près de deux siècles, vous invite à un processus de sélections unique. À travers notre Assessment Center, nous ambitionnons d'aller au-delà des premières impressions pour révéler les compétences qui feront toute la différence. Après un premier entretien RH, si votre profil est retenu, vous serez invité(e) à venir rencontrer directement nos managers dans nos locaux à La Samaritaine. Postulez dès maintenant et participez à une expérience de recrutement conçue pour développer votre potentiel. Au sein de la Direction Marketing, dans un contexte de croissance et de transformation de l'activité chez GUERLAIN, vous participerez au développement et à la gestion quotidienne des projets Brand Animation. Job Responsibilities Dans le cadre de ce poste, vous contribuerez aux missions suivantes : Développement produit, 360 et coordination avec les différents départements (direction artistique, digital, merchandising, etc.) Réflexion créative, rédaction et recherche conceptuelle (études de tendances, recherche de matières, moodboards, recherche de claims, concepts, etc.) Analyse quantitative et qualitative des performances produits et de la concurrence Veille concurrentielle, identification des besoins des consommateurs et des tendances futures (suivi de cahiers de tendances, défilés, etc.) Participation à l'élaboration de présentations stratégiques : présentations, maquettes d'outils, vidéos, etc. Participation à la réflexion stratégique et créative ainsi qu'au développement et à la conception de divers projets Profile Étudiant(e) de niveau Bac+4/5 en école de commerce ou équivalent universitaire, vous justifiez idéalement d'une première expérience de stage en marketing (développement ou opérationnel) dans le secteur du luxe (la connaissance des parfums et cosmétiques est un plus). Vos capacités d'organisation vous permettent de gérer avec rigueur vos priorités et différentes tâches en parallèle, tout en faisant preuve de proactivité et d'engagement. Enthousiaste et curieux(se) de nature, vous êtes reconnu(e) pour votre esprit d'équipe, votre bienveillance, votre humilité, votre bon relationnel et votre adaptabilité. Votre intuition et votre capacité d'innover vous permettent d'être à l'avant-garde des recommandations créatives et d'anticiper l'émergence de nouvelles tendances créatives. Vous maîtrisez couramment l'anglais, avez un réel attrait pour les sujets digitaux et maîtrisez parfaitement le Pack Office (Word, Excel et PowerPoint). Ces stages sont à pourvoir à compter de juillet 2027, pour une durée de 6 mois. Lieu de travail – Paris 1er.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Marketing",
-      "match_score": 92,
-      "match_summary": "候选人背景完美契合奢侈品美妆大厂的市场营销与品牌活动（Brand Animation）岗位。EDHEC商科背景、具备扎实的市场调研、竞品分析、多部门协同及创意视觉呈现经验，且语言要求（法语B2、英语C1）完全匹配。",
-      "strengths": [
-        "EDHEC商科硕士背景，完全符合Bac+4/5院校要求",
-        "具备扎实的市场分析、消费者画像细分及竞品调研经验",
-        "熟练运用PowerPoint、Excel及视觉创意工具（Canva、视频剪辑），契合项目演示与创意物料制作需求",
-        "具备出色的跨部门协同与多任务处理能力"
+        "具备扎实的市场调研与竞品分析能力，曾独立识别目标客群并搭建看板追踪推广效果",
+        "拥有出色的多渠道内容创作与视频营销经验，单条视频播放量达 300–1,000 次",
+        "EDHEC 商科背景与出色的跨部门沟通、销售支持及数字化工具应用能力"
       ],
       "matched_keywords": [
         "Marketing",
-        "Développement produit",
-        "Analyse quantitative et qualitative",
-        "Veille concurrentielle",
-        "Tendances",
-        "Présentations stratégiques",
-        "Excel",
-        "PowerPoint"
-      ],
-      "missing_keywords": [
-        "Secteur du luxe (parfums et cosmétiques)",
-        "Direction artistique"
-      ],
-      "tailored_headline": "Stage Assistant(e) Développement Marketing & Brand Animation (6 mois) | Disponible dès juillet 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial, marketing & coordination de projets",
-          "bullets": [
-            "Coordination de réunions transverses (marketing, technique, commercial) avec des fournisseurs internationaux pour structurer l'offre et aligner les supports de communication et visuels.",
-            "Réalisation de 18 présentations vidéo et supports de pitch pitch-decks stratégiques (générant 300 à 1 000 vues chacun) mettant en valeur les atouts produits et l'analyse de marché.",
-            "Veille concurrentielle et analyse qualitative des tendances de marché pour identifier les besoins des clients et adapter l'approche de prospection."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing & études de marché",
-          "bullets": [
-            "Réalisation d'études de marché cible et d'analyses concurrentielles approfondies ; identification de 5 segments de consommateurs prioritaires et cartographie des besoins.",
-            "Conception de supports de présentation créatifs, de contenus visuels et promotionnels par segment, et suivi des performances via des tableaux de bord dédiés."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & suivi de projets",
-          "bullets": [
-            "Gestion des comptes institutionnels et création de contenus éditoriaux et visuels ciblés pour renforcer la notoriété de la marque et l'engagement de l'audience.",
-            "Mise en place d'outils de suivi structurés (Excel) pour analyser l'efficacité des campagnes de communication et optimiser le ciblage des prospects."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Analyse de Marché & Dashboard KPIs (EDHEC & EY)",
-          "bullets": [
-            "Analyse quantitative et qualitative des performances produits et élaboration d'un modèle data-driven pour optimiser la rentabilité par segment de clientèle (Certifié \"Excellent\").",
-            "Conception de présentations stratégiques et de dashboards automatisés sur Excel pour synthétiser les KPIs marketing et commerciaux."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "",
-          "bullets": []
-        }
-      ],
-      "fetched_at": "2026-12-30T08:01:56.758Z"
-    },
-    {
-      "id": "2542198917",
-      "title": "Stage - Assistant E-commerce International - Juillet 2027",
-      "company": "Guerlain",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-e-commerce-international-juillet-2027-at-guerlain-4507321357",
-      "posted_at": "2026-12-30T00:18:06",
-      "employment_type": "INTERN",
-      "description": "Intégré(e) à la Direction du Digital & Omnicanalité dans un contexte de croissance de l'activité et de transformation de la Maison GUERLAIN, vous participez activement au développement et à l’implémentation de la stratégie d’e-merchandising sur tous nos axes (Parfum, Maquillage, Soin) ainsi que nos temps forts commerciaux, sur un scope Monde, afin d’atteindre les objectifs de vente et d’image. Job Responsibilities A ce titre, vos missions sont les suivantes : 1/ Création des guidelines e-merchandising Contribuer à la création des guidelines d’e-merchandising visant à soutenir les lancements produits et les temps forts commerciaux de la Maison. Vous travaillerez pour cela en étroite collaboration avec les équipes Marketing et participerez aux réunions stratégiques de validation Développer les assets et les briefs de webmastering nécessaires à la mise en œuvre de ces guidelines. Vous coordonnerez pour cela les différents métiers de la chaîne de production e-merchandising : graphistes, copywriters, webmasters, product owners Réaliser des veilles concurrentielles, benchmarks et faire des recommandations afin de faire évoluer nos guidelines Analyser les KPIs e-commerce 2/ Implémentation des guidelines et suivi Coordonner la mise en place des guidelines e-merchandising en collaboration avec les webmasters sur nos 31 sites à travers le monde Devenir le(la) référent(e) e-merchandising auprès des marchés et les accompagner sur les sujets d’adaptations locales Participer à la contribution, la recette et créer les tickets support 3/ Vous pourrez être amené(e) à travailler sur les projets d’optimisation continue du site Guerlain.com : Nouveaux parcours clients, enrichissement des contenus, respect de la charte graphique du site etc Profile Etudiant(e) Bac +4/+5 en école de commerce, communication ou équivalent universitaire, vous justifiez d’une première expérience en stage Vous avez une réelle appétence pour le Digital Vous êtes rigoureux/se, proactive et orienté(e) vers l’action et les résultats De nature enthousiaste et curieux/se, vous êtes reconnu(e) pour vos qualités de travail en équipe, votre bon relationnel et votre capacité d’adaptation Vous parlez et écrivez couramment Anglais et maitrisez le pack Office (Word, Excel et PowerPoint). La connaissance du CMS Salesforce est un plus Ce stage conventionné est à pourvoir à compter de juillet 2027, pour une durée de 6 mois Lieu de travail – Paris 1er",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Marketing",
-      "match_score": 92,
-      "match_summary": "该岗位为娇兰国际电商助理（E-commerce International），候选人在市场营销、多部门跨职能协调、数字内容制作、数据分析及国际化沟通方面展现出高度匹配度，EDHEC商科背景与实习经验完美契合。",
-      "strengths": [
-        "拥有扎实的市场营销与品牌推广实习经验（涵盖受众细分、物料制作与数字化触达）",
-        "具备出色的跨部门协同与多渠道沟通能力，能够与设计、文案及项目经理紧密合作",
-        "具备国际化视野、数据分析能力以及流畅的英语与法语工作能力"
-      ],
-      "matched_keywords": [
-        "Digital",
-        "Marketing",
-        "e-merchandising",
-        "KPIs",
-        "Coordination",
-        "Anglais",
-        "Excel"
-      ],
-      "missing_keywords": [
-        "Salesforce CMS",
-        "Webmastering",
-        "Recette"
-      ],
-      "tailored_headline": "Stage Assistant E-commerce International (6 mois) | Disponible dès juillet 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & marketing digital",
-          "bullets": [
-            "Coordination de réunions transverses avec les équipes techniques et marketing pour structurer des supports de présentation visuels et piloter l'implémentation de projets digitaux (18 présentations vidéo générant 300 à 1 000 vues).",
-            "Prospection et analyse de marchés cibles lors du salon EnerGaïa, en étroite collaboration avec les équipes marketing pour segmenter les audiences et optimiser l'approche client.",
-            "Suivi rigoureux de partenariats internationaux et garantie de la conformité des livrables et documents contractuels."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing",
-          "bullets": [
-            "Réalisation d'études de marché et analyses concurrentielles pour identifier 5 segments prioritaires et concevoir des supports de communication ciblés (visuels et copy).",
-            "Suivi des KPIs de performance et de conversion via un tableau de bord dédié, générant 74 visites qualifiées et 11 demandes de consultation."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & suivi digital",
-          "bullets": [
-            "Création d'un outil structuré de suivi et de gestion des leads sur Excel pour optimiser le parcours client et assurer un suivi rigoureux sans perte d'opportunités.",
-            "Segmentation des prospects et création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et l'engagement de l'audience."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": [
-            "Analyse quantitative et qualitative de la performance par segment et construction d'un modèle data-driven pour optimiser l'expérience client et la rentabilité.",
-            "Conception d'un Dashboard automatisé sur Excel pour le suivi des KPIs, fluidifiant le reporting et l'analyse de données."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": [
-            "Analyse des comportements et des moteurs décisionnels des consommateurs afin d'élaborer des propositions adaptées à la valeur perçue."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-30T08:01:56.758Z"
-    },
-    {
-      "id": "2542198837",
-      "title": "Stage - Assistant Marketing Opérationnel - Travel Retail Worldwide - Juillet 2027",
-      "company": "Guerlain",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-marketing-op%C3%A9rationnel-travel-retail-worldwide-juillet-2027-at-guerlain-4507318518",
-      "posted_at": "2026-12-30T00:18:06",
-      "employment_type": "INTERN",
-      "description": "Au sein du Département Marketing Opérationnel International, dans un contexte de croissance et de transformation pour la Maison Guerlain, vous assisterez l'équipe dans ses missions quotidiennes et supporterez les quatre régions – Asie, Europe, Moyen-Orient et Amériques – en définissant la stratégie et les lignes directrices mondiales du Travel Retail et en répondant à leurs besoins. Job Responsibilities À ce titre, vos missions sont les suivantes : Être l'un des contacts clés des régions Travel Retail pour leurs besoins opérationnels actuels et futurs dans les 4 catégories: fragance, make-up, skincare et brand animation Développement et adaptation d'outils marketing 360° (Bibles produits, outils trade, présentations aux retailers, etc.) Participer au déploiement et au suivi des projets de lancement sur l'ensemble de la zone Consolider les reports et analyser les lancements Créer des newsletters Travel Retail et communiquer les best practices mises en œuvre dans les quatre régions Contribuer à la coordination logistique du département Profile Étudiant en école de commerce ou équivalent (niveau bac +4/5), vous justifiez d'une première expérience en entreprise dans une fonction Marketing La connaissance du monde des Parfums & Cosmétiques est un plus Vous êtes organisé, engagé et rigoureux Vous maîtrisez parfaitement la suite Office et parlez couramment l'anglais Vous avez un bon relationnel et êtes capable de travailler avec une variété de professions et de contacts différents Vous êtes capable de réagir rapidement et de manière autonome, et vous souhaitez travailler dans un environnement dynamique et stimulant Ce stage conventionné est à pourvoir à compter de juillet 2027, pour une durée de 6 mois Localisation - Paris 1er arrondissement",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Marketing",
-      "match_score": 90,
-      "match_summary": "候选人具备扎实的商科背景及市场营销实习经验（如平台营销、品牌推广与数据看板分析），完美契合Guerlain国际运营市场实习岗位。加分项在于优秀的跨文化沟通与多区域项目协调能力，短板是缺少美妆垂直行业直接实习经验。",
-      "strengths": [
-        "EDHEC商科背景，具备优秀的数据分析与项目管理能力",
-        "拥有扎实的市场营销、受众细分、物料设计与数据看板追踪经验",
-        "出色的跨部门与国际化沟通协作能力，精通英法双语"
-      ],
-      "matched_keywords": [
-        "Marketing Opérationnel",
-        "développement",
-        "outils marketing",
-        "analyser",
-        "communication",
-        "coordination",
-        "anglais"
-      ],
-      "missing_keywords": [
-        "Parfums & Cosmétiques",
-        "Travel Retail"
-      ],
-      "tailored_headline": "Stagiaire Assistant Marketing Opérationnel (6 mois) | Disponible dès juillet 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & marketing",
-          "bullets": [
-            "Représentation d'un client au salon EnerGaïa pour piloter la prospection B2B, segmenter les cibles et coordonner des entretiens avec des responsables marketing et partenaires clés.",
-            "Réalisation d'analyses opérationnelles et création de 18 supports de présentation vidéo dynamiques générant 300 à 1 000 vues chacun pour soutenir la stratégie de communication.",
-            "Coordination de réunions transverses (commercial, marketing, technique) avec 3 fournisseurs internationaux pour structurer l'offre de produits et optimiser les supports commerciaux."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing",
-          "bullets": [
-            "Réalisation d'études de marché cibles et d'analyses concurrentielles ; cartographie des filières et identification de 5 segments prioritaires pour optimiser le ciblage marketing.",
-            "Conception de supports de communication ciblés par profil et suivi des performances via tableau de bord, générant 74 visites qualifiées et 11 demandes de consultation."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & suivi opérationnel",
-          "bullets": [
-            "Création d'un outil structuré de suivi des interactions et des campagnes sur Excel pour assurer un suivi rigoureux des ret retours et optimiser la conversion.",
-            "Segmentation des prospects et création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et l'engagement de l'audience."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": [
-            "Analyse quantitative et qualitative et construction d'un modèle de pricing data-driven pour optimiser la rentabilité par segment (Projet certifié 'Excellent').",
-            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers pour fluidifier le reporting et la prise de décision."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": [
-            "Analyse des comportements et des moteurs décisionnels dans les interactions pour structurer des propositions adaptées aux différents profils de partenaires."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-30T08:01:56.758Z"
-    },
-    {
-      "id": "2542198815",
-      "title": "Stage - Assistant Chef de projet Brand Content",
-      "company": "Guerlain",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-chef-de-projet-brand-content-at-guerlain-4507318519",
-      "posted_at": "2026-12-30T00:18:06",
-      "employment_type": "INTERN",
-      "description": "Intégré(e) à la Direction de la Communication, dans un contexte de croissance de l'activité et de transformation de la Maison GUERLAIN, vous évoluerez au sein de l’équipe Brand Content en participant activement à la création et à la coordination des contenus (films et visuels) Parfum, Maquillage, Soin, SPA et Patrimoine de la Maison. Le Brand Content comprend les contenus « storytelling » des lancements de la Maison comme les coulisses du savoir-faire derrière les produits, les collaborations avec les artistes, les interviews avec les experts, les archives de la Maison, etc. A ce titre vous participerez au développement des contenus digitaux à destination du 360° (social media, e-commerce, e-retail, CRM, PR-Influence, POS) pour répondre aux besoins liés aux lancements stratégiques et tactiques sur chacun des axes. Job Responsibilities Vos missions sont les suivantes : Participation au développement du brief créatif (benchmarks, inspirations, idées innovantes, achats d’art) Étude des appels d’offres pour répondre aux besoins des projets en cours Suivi des productions images et vidéos auprès des prestataires identifiés (pré-production, tournage, post-production, livraison) Suivi du planning des projets en cours pour assurer le respect des deadlines Gestion de la comptabilité fournisseur (émission des bons de commande) Profile Etudiant(e) Bac +4/+5 en école de commerce, communication ou équivalent universitaire, vous justifiez idéalement d’une première expérience en création de contenus en agence ou en entreprise – dans l’univers du luxe (Parfums & Cosmétiques est un plus) Votre sensibilité à l’image et à la stratégie de marque vous permet d’être force de proposition dans les recommandations créatives et d’anticiper l’émergence de nouvelles tendances créatives Vous avez une véritable appétence pour les sujets de création de contenus Votre sens de l'organisation vous amène à savoir gérer avec rigueur vos priorités et différentes tâches simultanément, de façon toujours proactive et engagée De nature enthousiaste et curieuse, vous êtes reconnu(e) pour vos qualités de travail en équipe, votre bienveillance, votre humilité, votre bon relationnel et vos capacités d’adaptation Vous êtes à l’aise dans les échanges en anglais. Vous maitrisez le pack Office (Word, Excel et PowerPoint) ; une connaissance de la suite Adobe Creative Cloud (Premiere Pro, Photoshop) est un plus Ce stage conventionné est à pourvoir à compter de janvier 2027, pour une durée de 6 mois. Lieu de travail – Paris 1er",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Marketing & Brand Content / Project Management",
-      "match_score": 90,
-      "match_summary": "该岗位为娇兰（Guerlain）Brand Content 助理项目经理，候选人具备 EDHEC 商科背景及扎实的市场营销、内容创作（如制作 18 条视频推介、社媒物料设计）和项目管理经验，高度契合奢侈品/美妆品牌内容与数字化营销方向。",
-      "strengths": [
-        "拥有高商背景（EDHEC PGE），具备极强的市场敏感度与项目统筹能力",
-        "过往实习中曾独立负责多媒体内容创作（如 18 份视频推介、社媒素材及图文内容），熟悉视觉与品牌故事传达",
-        "具备优秀的多任务处理、跨部门协同与英语沟通能力，完美契合 JD 要求"
-      ],
-      "matched_keywords": [
-        "Brand Content",
-        "Chef de projet",
-        "Création de contenus",
+        "Communication",
+        "Campagnes marketing",
+        "Études de marché",
         "Réseaux sociaux",
-        "Coordination",
-        "Pack Office",
-        "Anglais"
+        "Veille",
+        "Contenus"
       ],
       "missing_keywords": [
-        "Expérience dans l'univers du luxe / cosmétiques",
-        "Suite Adobe Creative Cloud"
+        "Non rémunéré (岗位属性)",
+        "Stage 2 mois (岗位时长要求偏短)"
       ],
-      "tailored_headline": "Stage Assistant(e) Chef de Projet Brand Content & Marketing (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement de projets & brand content",
-          "bullets": [
-            "Pilotage de la création de supports de communication visuelle et réalisation de 18 présentations vidéo (300 à 1 000 vues chacune) pour valoriser l'image de marque auprès de partenaires internationaux.",
-            "Coordination des projets transverses (marketing, technique, commercial) avec des prestataires et fournisseurs, assurant le respect des plannings et des briefs créatifs.",
-            "Participation active au salon EnerGaïa pour renforcer la visibilité de la marque, en assurant une prospection ciblée et des rendez-vous avec des acteurs majeurs (EDF, SPIE)."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing & création de contenus",
-          "bullets": [
-            "Conception de supports visuels, de présentations et de contenus promotionnels ciblés par segments d'audience (sciences, commerce, humanités), renforçant l'engagement et l'attractivité de la plateforme.",
-            "Mise en place d'un tableau de bord de suivi des performances marketing, générant 74 visites qualifiées et 11 demandes de consultation approfondie."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & suivi de projets",
-          "bullets": [
-            "Gestion des comptes institutionnels et création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et l'engagement de l'audience.",
-            "Création d'un outil structuré de suivi sur Excel (profils, comptes rendus, plannings) pour optimiser la coordination des projets et le suivi des parties prenantes."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": false,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": []
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Stratégie de Négociation & Communication (NUS – Singapour)",
-          "bullets": [
-            "Analyse des moteurs décisionnels et des messages clés dans les interactions stratégiques afin de structurer des propositions de communication à forte valeur ajoutée."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-30T08:01:56.758Z"
-    },
-    {
-      "id": "2542199363",
-      "title": "Stage - Assistant Développement Marketing Soin - Juillet 2027",
-      "company": "Guerlain",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-d%C3%A9veloppement-marketing-soin-juillet-2027-at-guerlain-4507322340",
-      "posted_at": "2026-12-30T00:18:06",
-      "employment_type": "INTERN",
-      "description": "Depuis 1828, Guerlain a toujours eu pour vocation de révéler des merveilles – à travers la création de parfums et de produits de beauté d'exception et audacieux. Nous menons une transformation à un rythme soutenu et sommes engagés dans une trajectoire d'élévation accélérée qui nous mènera vers une destination claire : être la maison de haute parfumerie et de haute cosmétique la plus iconique en termes d'image et de produits, surpassant la concurrence, et la plus exclusive. Guerlain, synonyme de beauté et d'excellence depuis près de deux siècles, vous invite à un processus de sélections unique. À travers notre Assessment Center, nous ambitionnons d'aller au-delà des premières impressions pour révéler les compétences qui feront toute la différence. Après un premier entretien RH, si votre profil est retenu, vous serez invité(e) à venir rencontrer directement nos managers dans nos locaux à La Samaritaine. Postulez dès maintenant et participez à une expérience de recrutement conçue pour développer votre potentiel. Au sein de la Direction Marketing, dans un contexte de croissance et de transformation de l'activité chez GUERLAIN, vous participerez au développement et à la gestion quotidienne des projets Soin. Job Responsibilities Dans le cadre de ce poste, vous contribuerez aux missions suivantes : Développement produit, 360 et coordination avec les différents départements (direction artistique, digital, merchandising, etc.) Réflexion créative, rédaction et recherche conceptuelle (études de tendances, recherche de matières, moodboards, recherche de claims, concepts, etc.) Analyse quantitative et qualitative des performances produits et de la concurrence Veille concurrentielle, identification des besoins des consommateurs et des tendances futures (suivi de cahiers de tendances, défilés, etc.) Participation à l'élaboration de présentations stratégiques : présentations, maquettes d'outils, vidéos, etc. Participation à la réflexion stratégique et créative ainsi qu'au développement et à la conception de divers projets Profile Étudiant(e) de niveau Bac+4/5 en école de commerce ou équivalent universitaire, vous justifiez idéalement d'une première expérience de stage en marketing (développement ou opérationnel) dans le secteur du luxe (la connaissance des parfums et cosmétiques est un plus) Vos capacités d'organisation vous permettent de gérer avec rigueur vos priorités et différentes tâches en parallèle, tout en faisant preuve de proactivité et d'engagement Enthousiaste et curieux(se) de nature, vous êtes reconnu(e) pour votre esprit d'équipe, votre bienveillance, votre humilité, votre bon relationnel et votre adaptabilité Votre intuition et votre capacité d'innover vous permettent d'être à l'avant-garde des recommandations créatives et d'anticiper l'émergence de nouvelles tendances créatives Vous maîtrisez couramment l'anglais, avez un réel attrait pour les sujets digitaux et maîtrisez parfaitement le Pack Office (Word, Excel et PowerPoint) Ces stages sont à pourvoir à compter de juillet 2027, pour une durée de 6 mois Lieu de travail – Paris 1er",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Marketing",
-      "match_score": 88,
-      "match_summary": "候选人教育背景与商科市场营销经历高度契合娇兰（Guerlain）美妆护肤品助理岗位需求，尤其在竞品分析、消费者细分、创意文案及跨部门协调方面表现优异；具备EDHEC精英商学院背景及优秀的英文能力。",
-      "strengths": [
-        "具备扎实的市场营销、竞品分析及消费者细分实操经验（青促会与OSS留学机构实习）",
-        "出色的创意策划与演示文稿制作能力，曾制作多个视频推介及战略演示短片",
-        "EDHEC商学院在读，具备优秀的逻辑结构与项目管理能力"
-      ],
-      "matched_keywords": [
-        "marketing",
-        "analyse quantitative et qualitative",
-        "veille concurrentielle",
-        "présentations stratégiques",
-        "école de commerce",
-        "anglais",
-        "Excel"
-      ],
-      "missing_keywords": [
-        "secteur du luxe",
-        "parfums et cosmétiques"
-      ],
-      "tailored_headline": "Stage Assistant(e) Marketing Soin – 6 mois | EDHEC (PGE) | Disponible dès juillet 2027",
+      "tailored_headline": "Stagiaire en Marketing & Communication (6 mois) | EDHEC PGE | Disponible dès janvier 2027",
       "tailored_experiences": [
         {
           "id": "exp-cgn",
           "role": "Stagiaire en développement commercial & marketing",
           "bullets": [
-            "Participation à l'élaboration de présentations stratégiques, de supports visuels et de pitchs vidéo (générant 300 à 1 000 vues chacun) pour valoriser l'offre auprès de partenaires clés.",
-            "Coordination de projets transverses (marketing, technique, commercial) avec des fournisseurs internationaux pour structurer l'offre et aligner les spécifications produits.",
-            "Réalisation de veilles concurrentielles et d'analyses sectorielles approfondies pour identifier les tendances et les besoins des partenaires européens."
+            "Réalisation de 18 présentations vidéo (300 à 1 000 vues chacune) et production de contenus visuels et de pitch decks dans le cadre de projets énergétiques internationaux.",
+            "Coordination de la communication et des supports de présentation lors d'actions commerciales sur le terrain (salon EnerGaïa) et suivi de partenariats."
           ]
         },
         {
           "id": "exp-pyed",
           "role": "Stagiaire au département marketing",
           "bullets": [
-            "Réalisation d'études de marché cible et d'analyses concurrentielles pour identifier 5 segments prioritaires et cartographier les profils de consommateurs.",
-            "Conception de supports de communication visuelle, de contenus créatifs et de présentations par segment, générant 74 visites qualifiées et 11 demandes de consultation."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & suivi",
-          "bullets": [
-            "Segmentation des publics cibles et création de contenus éditoriaux et institutionnels ciblés pour renforcer la notoriété de la marque et l'engagement de l'audience.",
-            "Mise en place d'un outil de suivi structuré sur Excel pour optimiser la gestion des retours clients et le suivi des performances de conversion."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
-          "bullets": [
-            "Analyse quantitative et qualitative de l'élasticité prix et construction d'un modèle de pricing B2B data-driven pour optimiser la rentabilité par segment (Projet certifié 'Excellent').",
-            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers pour fluidifier le reporting et la prise de décision."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS)",
-          "bullets": [
-            "Analyse des biais cognitifs et des moteurs décisionnels afin de structurer des propositions à valeur partagée."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-30T08:01:56.758Z"
-    },
-    {
-      "id": "2542199196",
-      "title": "Stage - Assistant Développement Marketing Parfum - Juillet 2027",
-      "company": "Guerlain",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-d%C3%A9veloppement-marketing-parfum-juillet-2027-at-guerlain-4507322341",
-      "posted_at": "2026-12-30T00:18:06",
-      "employment_type": "INTERN",
-      "description": "Depuis 1828, Guerlain a toujours eu pour vocation de révéler des merveilles – à travers la création de parfums et de produits de beauté d'exception et audacieux. Nous menons une transformation à un rythme soutenu et sommes engagés dans une trajectoire d'élévation accélérée qui nous mènera vers une destination claire : être la maison de haute parfumerie et de haute cosmétique la plus iconique en termes d'image et de produits, surpassant la concurrence, et la plus exclusive. Guerlain, synonyme de beauté et d'excellence depuis près de deux siècles, vous invite à un processus de sélections unique. À travers notre Assessment Center, nous ambitionnons d'aller au-delà des premières impressions pour révéler les compétences qui feront toute la différence. Après un premier entretien RH, si votre profil est retenu, vous serez invité(e) à venir rencontrer directement nos managers dans nos locaux à La Samaritaine. Postulez dès maintenant et participez à une expérience de recrutement conçue pour développer votre potentiel. Au sein de la Direction Marketing, dans un contexte de croissance et de transformation de l'activité chez GUERLAIN, vous participerez au développement et à la gestion quotidienne des projets Parfum. Job Responsibilities Dans le cadre de ce poste, vous contribuerez aux missions suivantes : Développement produit, 360 et coordination avec les différents départements (direction artistique, digital, merchandising, etc.) Réflexion créative, rédaction et recherche conceptuelle (études de tendances, recherche de matières, moodboards, recherche de claims, concepts, etc.) Analyse quantitative et qualitative des performances produits et de la concurrence Veille concurrentielle, identification des besoins des consommateurs et des tendances futures (suivi de cahiers de tendances, défilés, etc.) Participation à l'élaboration de présentations stratégiques : présentations, maquettes d'outils, vidéos, etc. Participation à la réflexion stratégique et créative ainsi qu'au développement et à la conception de divers projets Profile Étudiant(e) de niveau Bac+4/5 en école de commerce ou équivalent universitaire, vous justifiez idéalement d'une première expérience de stage en marketing (développement ou opérationnel) dans le secteur du luxe (la connaissance des parfums et cosmétiques est un plus). Vos capacités d'organisation vous permettent de gérer avec rigueur vos priorités et différentes tâches en parallèle, tout en faisant preuve de proactivité et d'engagement. Enthousiaste et curieux(se) de nature, vous êtes reconnu(e) pour votre esprit d'équipe, votre bienveillance, votre humilité, votre bon relationnel et votre adaptabilité. Votre intuition et votre capacité d'innover vous permettent d'être à l'avant-garde des recommandations créatives et d'anticiper l'émergence de nouvelles tendances créatives. Vous maîtrisez couramment l'anglais, avez un réel attrait pour les sujets digitaux et maîtrisez parfaitement le Pack Office (Word, Excel et PowerPoint). Ces stages sont à pourvoir à compter de juillet 2027, pour une durée de 6 mois. Lieu de travail – Paris 1er.",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Marketing",
-      "match_score": 88,
-      "match_summary": "该岗位为娇兰（Guerlain）香水产品营销助理，候选人拥有EDHEC商科背景与扎实的市场调研、文案、视频视觉呈现及跨部门沟通经验，与JD中的“Marketing, 360, études de tendances, présentations stratégiques”高度契合，语言要求全法语贴合。",
-      "strengths": [
-        "具备EDHEC高等商学院背景及扎实的市场分析、文案策划与视觉物料产出能力",
-        "过往实习中曾独立设计视频推介与演示材料，完美对应JD中对视频和简报制作的要求",
-        "熟练掌握跨部门协同与项目管理，具备良好的组织协调能力与多任务并行能力"
-      ],
-      "matched_keywords": [
-        "Marketing",
-        "Développement produit",
-        "Études de tendances",
-        "Analyse quantitative et qualitative",
-        "Présentations stratégiques",
-        "Anglais",
-        "Pack Office",
-        "École de commerce"
-      ],
-      "missing_keywords": [
-        "Secteur du luxe",
-        "Parfums et cosmétiques"
-      ],
-      "tailored_headline": "Stage Assistant Marketing Parfum (6 mois) | Master en Management EDHEC (PGE) | Disponible dès juillet 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement marketing & coordination de projets",
-          "bullets": [
-            "Participation à l'élaboration de présentations stratégiques et production de 18 supports vidéo promotionnels (300 à 1 000 vues chacun) mettant en valeur l'image de marque et les offres.",
-            "Coordination de réunions transverses (marketing, technique, commercial) avec des fournisseurs internationaux pour structurer l'offre de produits et aligner les spécifications."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing",
-          "bullets": [
-            "Réalisation d'études de marché et d'analyses concurrentielles approfondies, incluant l'identification de 5 segments cibles et la veille sur les tendances de consommation.",
-            "Conception de supports de communication ciblés (textes promotionnels, visuels et présentations par profil), générant 74 visites qualifiées et 11 demandes de consultation."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & suivi de projets",
-          "bullets": [
-            "Création de contenus éditoriaux ciblés et gestion des comptes institutionnels pour renforcer la notoriété de la marque et l'engagement de l'audience.",
-            "Mise en place d'un outil structuré de suivi et d'analyse des interactions pour optimiser l'approche client et le reporting des performances."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Analyse de Marché & Dashboard KPI (EDHEC & EY)",
-          "bullets": [
-            "Analyse quantitative et qualitative du positionnement et élaboration de modèles data-driven pour évaluer la rentabilité par segment de clientèle (Projet certifié 'Excellent').",
-            "Conception d'un tableau de bord automatisé sur Excel pour synthétiser les indicateurs de performance clés (KPIs) et fluidifier le reporting stratégique."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "Projet de Recherche : Comportement de Consommation & Négociation (NUS – Singapour)",
-          "bullets": [
-            "Analyse des comportements de décision et des motivations des consommateurs afin de structurer des propositions de valeur adaptées."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-30T08:01:56.758Z"
-    },
-    {
-      "id": "2542198950",
-      "title": "Stage - Assistant.e Chargé.e de projets Communication Corporate",
-      "company": "Guerlain",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-e-charg%C3%A9-e-de-projets-communication-corporate-at-guerlain-4507313778",
-      "posted_at": "2026-12-30T00:18:06",
-      "employment_type": "INTERN",
-      "description": "Intégré(e) à la Direction Communication Internationale dans un contexte de croissance de l'activité et de transformation de la Maison Guerlain, vous participez activement au développement des projets de Communication Corporate (Guerlain Parfumeur, Made in France & savoir-faire, Héritage, Engagement durable...). Job Responsibilities A ce titre, vos missions sont les suivantes : Construction du calendrier éditorial Corporate : thématiques de prises de parole ainsi que les canaux de communication adaptés, en lien avec nos équipes Coordination de la diffusion des différents outils de communication : posts réseaux sociaux, communiqués et dossiers de presse, newsletters… Gestion et logistique des événements Corporate de la Maison (tournages, inaugurations, salons...) Déploiement et organisation de la stratégie de communication Corporate dans les marchés via la création d’un kit de communication (guidelines, photos, vidéos, launch plateformes...) Profile Etudiant(e) en formation école de commerce, communication ou équivalent universitaire Bac + 4/5 Vous bénéficiez d'une première expérience en communication Vous êtes reconnu(e) pour vos qualités rédactionnelles et votre connaissance des codes des réseaux sociaux (Digital savvy) Vous êtes enthousiaste, créatif(ve), avec une réelle sensibilité esthétique Vous parlez et écrivez couramment Anglais et maitrisez le pack Office (Word, Excel et PowerPoint) Ce stage conventionné est à pourvoir à compter de janvier 2027, pour une durée de 6 mois Lieu de travail – Paris 1er",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Marketing & Corporate Communication",
-      "match_score": 88,
-      "match_summary": "候选人具备EDHEC商科背景、多媒体内容创作（如18条视频制作）及项目协调经验，高度契合Guerlain企业传播与项目助理岗位，加分项在于跨部门协调与新媒体视觉审美，短板在于非纯传播专业出身。",
-      "strengths": [
-        "拥有EDHEC商学院高等商业背景及间隔年实习资质，契合Bac+4/5要求",
-        "具备扎实的内容创作与多媒体经验（如制作18条视频推介 decks，熟悉视觉传播与社交媒体）",
-        "出色的跨部门协调与项目管理能力，曾负责展览活动运营及国际合作沟通"
-      ],
-      "matched_keywords": [
-        "école de commerce",
-        "communication",
-        "gestion de projets",
-        "réseaux sociaux",
-        "événements",
-        "Anglais",
-        "Pack Office"
-      ],
-      "missing_keywords": [
-        "relations presse",
-        "revue de presse"
-      ],
-      "tailored_headline": "Stage Assistant.e Chargé.e de Communication & Projets (6 mois) | Disponible dès janvier 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en communication & projets - CGN Europe Energy",
-          "bullets": [
-            "Coordination et participation logistique aux événements et salons professionnels (ex. EnerGaïa), assurant la représentation de la marque et l'interaction ciblée avec les acteurs clés du secteur.",
-            "Production de 18 supports de présentation vidéo dynamiques générant 300 à 1 000 vues chacun, renforçant la visibilité des projets auprès des investisseurs.",
-            "Pilotage de la communication transverse entre les équipes marketing, techniques et commerciales pour structurer les contenus et outils de communication."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire en marketing & communication - Platform for Youth Employment Development",
-          "bullets": [
-            "Création de supports de communication ciblés (visuels, présentations et contenus éditoriaux) adaptés aux différents segments d'audience pour dynamiser l'engagement.",
-            "Mise en place d'outils de suivi et analyse des performances de diffusion pour optimiser la stratégie de communication et l'impact des campagnes."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & communication - Oss Education Abroad Agency",
-          "bullets": [
-            "Animation des comptes institutionnels et création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et l'engagement de l'audience.",
-            "Gestion rigoureuse des interactions et des campagnes de relance multicanales pour optimiser le suivi des projets de communication et des relations partenaires."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": false,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision",
-          "bullets": []
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Communication & Stratégie d'Influence (NUS)",
-          "bullets": [
-            "Analyse approfondie des leviers de communication et des dynamiques d'influence pour structurer des propositions de valeur et des argumentaires percutants."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-30T08:01:56.758Z"
-    },
-    {
-      "id": "2542198912",
-      "title": "Stage - Assistant Reporting Financier & Consolidation - Juillet 2027",
-      "company": "Guerlain",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-reporting-financier-consolidation-juillet-2027-at-guerlain-4507322339",
-      "posted_at": "2026-12-30T00:18:06",
-      "employment_type": "INTERN",
-      "description": "Intégré(e) à la Direction Finance, au sein d’une équipe de trois personnes, dans un contexte de croissance de l'activité et de transformation de la Maison GUERLAIN votre rôle consiste à assurer la remontée et la fiabilité des données consolidées du secteur Guerlain, pour tous les reporting (LVMH ou interne), animer le réseau des marchés afin de s’assurer du respect des deadlines, de la bonne compréhension et bonne application des instructions, et de la qualité des données remontées et participer à la réflexion sur l’optimisation et la fiabilisation des process de reporting. Job Responsibilities A ce titre, vos missions seront les suivantes : Coordonner la bonne remontée de l’information par les filiales Collecter et analyser les données remontées par les filiales, Produire les reporting sur les clôtures réelles & prévisionnelles : chiffre d’affaires (par marché / par ligne commerciale / par canal), compte de résultat (KPI’s), stocks, boutiques, … Calculer les écritures de consolidation & de gestion Analyser les effets change Assister & former les marchés sur l’ensemble des problématiques de reporting, S’assurer du bon fonctionnement des outils de remontées (BFC & Orion) et analyser les écarts Profile Etudiant(e) Bac+4/5 en école de commerce ou équivalent universitaire, avec spécialisation en Finance d’entreprise De nature rigoureux(se), vous savez gérer les priorités et respecter les deadlines Vous maitrisez l’anglais et le Pack Office La connaissance de Magnitude, Essbase et VBA est un plus Ce stage conventionné est à pourvoir à compter de juillet 2027, pour une durée de 6 mois Lieu de travail – 1er arrondissement, Paris",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Finance / Business Control",
-      "match_score": 88,
-      "match_summary": "候选人具备EDHEC商科背景及财务分析、数据建模和Excel VBA技能，与Guerlain财务报表合并与Reporting岗位高度契合；加分项在于优秀的财务尽调经验与自动化看板能力，短板是缺少直接的BFC/Consolidation实习经验。",
-      "strengths": [
-        "EDHEC商科背景，主修财务报表分析与公司金融，具备扎实的财务理论基础",
-        "精通高级 Excel 与 VBA，在 EasySales 项目中独立设计自动化 KPI 决策支持看板",
-        "具备严谨的财务筛选与数据处理经验（中广核欧洲能源 186 家企业财务尽调与重整分析）"
-      ],
-      "matched_keywords": [
-        "Finance d'entreprise",
-        "Reporting",
-        "Analyse des données",
-        "Excel",
-        "VBA",
-        "Rigueur",
-        "Deadlines",
-        "Anglais"
-      ],
-      "missing_keywords": [
-        "Consolidation",
-        "Magnitude",
-        "BFC",
-        "Orion"
-      ],
-      "tailored_headline": "Stagiaire Assistant Reporting Financier & Consolidation (6 mois) | Disponible dès juillet 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & analyse financière",
-          "bullets": [
-            "Constitution et analyse financière et opérationnelle rigoureuse d'une base de 186 entreprises françaises en redressement judiciaire pour évaluer la solvabilité, la structure financière et la viabilité des investissements.",
-            "Coordination de revues financières et tarifaires transverses avec 3 fournisseurs, structurant les grilles de coûts et le suivi des conditions commerciales.",
-            "Gestion rigoureuse des processus documentaires et des contrats dans le respect des délais et des exigences de conformité."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire en analyse de données & marketing",
-          "bullets": [
-            "Réalisation d'analyses quantitatives et qualitatives et cartographie de segments cibles pour optimiser le suivi des performances.",
-            "Conception de tableaux de bord de suivi des conversions et production de rapports de performance orientés résultats."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en gestion de projets & reporting opérationnel",
-          "bullets": [
-            "Création d'un outil structuré de suivi et de reporting sur Excel (synthèses, indicateurs clés et horodatage), garantissant la fiabilité des données et le respect des échéances.",
-            "Analyse de données et segmentation rigoureuse des flux pour fiabiliser le suivi des indicateurs d'activité."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Modélisation Financière & Dashboard de Pilotage",
-          "bullets": [
-            "Analyse quantitative et élaboration d'un modèle financier et de pricing data-driven pour évaluer la rentabilité par segment (Projet certifié 'Excellent').",
-            "Conception d'un Dashboard automatisé sur Excel (maîtrise de VBA) synthétisant les KPIs financiers et commerciaux afin de fluidifier le reporting et la prise de décision."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": [
-            "Analyse des moteurs décisionnels et des données quantitatives dans le cadre d'études stratégiques."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-30T08:01:56.758Z"
-    },
-    {
-      "id": "2542198870",
-      "title": "Stage - Assistant Contrôle de Gestion Marketing - Juillet 2027",
-      "company": "Guerlain",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-contr%C3%B4le-de-gestion-marketing-juillet-2027-at-guerlain-4507310954",
-      "posted_at": "2026-12-30T00:18:06",
-      "employment_type": "INTERN",
-      "description": "Intégré(e) à la Direction Finance dans un contexte de croissance de l'activité et de transformation de la Maison GUERLAIN, vous intégrez le pôle Contrôle de Gestion Marketing. Job Responsibilities A ce titre, vos missions sont les suivantes : Controlling produits : Participer à l’élaboration des business plan innovation des 3 axes maquillage, soin et parfum Mettre à jour les reportings et suivre l’évolution de la rentabilité des produits des 3 axes Produire des analyses et études ponctuelles de rentabilité produits Elaborer les P&L par franchise du chiffre d’affaires au résultat, suivre des moyens moteurs, analyser la rentabilité Process budgétaire et clôtures mensuelles : Participer à la valorisation financière du plan à 3 ans stratégique marketing Participer aux clôtures mensuelles Préparer les fichiers d’analyse du chiffre d’affaires mensuel Profile Etudiant(e) Bac +4/+5 en école de commerce ou équivalent universitaire, de formation financière Votre sens de l'organisation vous amène à savoir gérer avec rigueur vos priorités et différentes tâches simultanément, de façon toujours proactive et engagée De nature enthousiaste et curieuse, vous êtes reconnu(e) pour vos qualités de travail en équipe, votre rigueur, votre humilité, votre bon relationnel et vos capacités d’adaptation Vous maitrisez Excel, la connaissance de SAP, Power BI ou Anaplan est un plus Ce stage conventionné est à pourvoir à compter de juillet 2027, pour une durée de 6 mois Lieu de travail – Paris 1er",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Finance / Business Control",
-      "match_score": 88,
-      "match_summary": "La candidate possède un profil EDHEC avec une solide base en finance et une maîtrise avancée d'Excel. Son projet EasySales (Pricing & Dashboard) est parfaitement aligné avec les missions de contrôle de gestion produit et d'analyse de rentabilité chez Guerlain.",
-      "strengths": [
-        "Expertise en modélisation de pricing et création de dashboards automatisés (Projet EasySales/EY)",
-        "Expérience en analyse financière et screening de solvabilité (Stage CGN)",
-        "Formation académique EDHEC (PGE) avec cours de comptabilité de gestion et finance"
-      ],
-      "matched_keywords": [
-        "Contrôle de gestion",
-        "Excel",
-        "Rentabilité",
-        "Business plan",
-        "Reporting",
-        "Analyse quantitative",
-        "P&L"
-      ],
-      "missing_keywords": [
-        "SAP",
-        "Power BI",
-        "Anaplan",
-        "Clôtures mensuelles"
-      ],
-      "tailored_headline": "Stage Assistant Contrôle de Gestion Marketing (6 mois) | Disponible dès Juillet 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en Business Development & Analyse Financière",
-          "bullets": [
-            "Analyse financière et opérationnelle d'une base de 186 entreprises en redressement judiciaire pour évaluer la solvabilité et la viabilité d'investissement transfrontalier.",
-            "Coordination de réunions transverses (commercial, technique, marketing) avec 3 fournisseurs pour structurer les grilles tarifaires et les conditions commerciales.",
-            "Suivi de la conformité et des négociations contractuelles pour 3 partenariats internationaux (contrats et accords-cadres)."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire Marketing (Analyse de données)",
-          "bullets": [
-            "Conception d'un tableau de bord de suivi de performance (Dashboard) pour monitorer la portée des campagnes et les taux de conversion par segment.",
-            "Réalisation d'études de marché et segmentation de 5 groupes cibles prioritaires pour optimiser l'allocation des ressources promotionnelles."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en Support Commercial & Processus Excel",
-          "bullets": [
-            "Développement d'un outil structuré de suivi des négociations sur Excel (profils clients, chronologie des contacts, relances) pour optimiser le pipeline commercial.",
-            "Segmentation des prospects selon les besoins de services spécifiques pour améliorer l'efficacité du suivi et le taux de conversion."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique EasySales : Pricing & Dashboard (EDHEC & EY)",
-          "bullets": [
-            "Construction d'un modèle de pricing B2B basé sur l'analyse de l'élasticité-prix pour optimiser la rentabilité par segment (Projet certifié 'Excellent').",
-            "Développement d'un Dashboard automatisé sur Excel synthétisant les KPIs financiers et commerciaux pour fluidifier le reporting et l'aide à la décision."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": true,
-          "title": "Recherche en Négociation & Comportement Organisationnel (NUS)",
-          "bullets": [
-            "Analyse des moteurs décisionnels des parties prenantes en négociation commerciale pour structurer des propositions à valeur ajoutée."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-30T08:01:56.758Z"
-    },
-    {
-      "id": "2542198820",
-      "title": "Stage- Assistant Trade Marketing retail- Juillet 2027",
-      "company": "Guerlain",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-trade-marketing-retail-juillet-2027-at-guerlain-4507322342",
-      "posted_at": "2026-12-30T00:18:06",
-      "employment_type": "INTERN",
-      "description": "Intégré(e) à la Direction France dans un contexte de croissance de l'activité et de transformation de la Maison GUERLAIN, vous participez activement à la mise en œuvre des activations à 360° dans le périmètre relatif au Retail (boutiques, grands magasins) et Spas Job Responsibilities A ce titre, vos missions principales sont: Participation à la mise en place des podiums, des évènements et des animations sur l’ensemble du réseau Réalisation de bilans d’opération et de veilles concurrentielles Gestion et commande des moyens moteurs mensuelles (touches à sentir, échantillons, offres contre achat, sacherie et art d’offrir) Gestion et suivi des commandes pour les spas Gestion des uniformes Suivi des demandes spécifiques et des opérations locales en collaboration avec la force de vente En charge des animations trade marketing distribution pour les Galeries Lafayette & Printemps Gestion et productions des collaterals (chèques cadeaux, brochures, leaflets…) Profile Etudiant(e) en école de commerce niveau bac+5 ou en cursus équivalent, vous justifiez idéalement d’une première expérience en gestion de projet. Vous êtes organisé(e), polyvalent(e), rigoureux(se) et ouvert(e) d’esprit. Vous êtes proactif( ve ) et vous aimez trouver des solutions pour réussir vos projets en contournant les difficultés ou les imprévus. Vous aimez les relations humaines et le travail d’équipe. Vous faites preuve d’un excellent relationnel avec vos interlocuteurs (équipes du siège, boutiques, terrain, logistique, prestataires, …). Vous êtes passionné(e) par l’univers des cosmétiques et du luxe et justifiez d’une première expérience significative dans ce domaine. Vous avez une bonne maîtrise du Pack Office, notamment d’Excel et PowerPoint.\" Ce stage conventionné est à pourvoir à compter de juillet 2027, pour une durée de 6 mois Lieu de travail – 1er arrondissement, Paris",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Marketing",
-      "match_score": 88,
-      "match_summary": "该岗位为娇兰（Guerlain）Trade Marketing Retail 助理实习，高度契合候选人的市场营销背景、跨部门协调能力及高端品牌活动拓展经验（如 EnerGaïa 展会与学生平台推广）。加分项在于强大的项目统筹与数据看板能力，短板为缺少直接美妆大牌实习。",
-      "strengths": [
-        "拥有扎实的市场营销、活动统筹与数据看板搭建经验",
-        "具备优秀的人际交往与跨部门/多方利益相关者协同能力",
-        "精通 Excel 与 PowerPoint，具备出色的商业物料管理与报表制作能力"
-      ],
-      "matched_keywords": [
-        "Trade Marketing",
-        "gestion de projet",
-        "événements et des animations",
-        "veilles concurrentielles",
-        "relationnel",
-        "Pack Office",
-        "Excel",
-        "PowerPoint"
-      ],
-      "missing_keywords": [
-        "cosmétiques et du luxe",
-        "Galeries Lafayette & Printemps",
-        "commandes pour les spas"
-      ],
-      "tailored_headline": "Stage Assistant Trade Marketing & Retail (6 mois) | Disponible dès juillet 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & marketing",
-          "bullets": [
-            "Coordination d'événements et de salons professionnels (EnerGaïa) : prospection terrain, segmentation de cibles et pilotage de partenariats commerciaux avec des acteurs majeurs (EDF, SPIE).",
-            "Réalisation de veilles concurrentielles, d'analyses de marché et de supports visuels de présentation (18 présentations vidéo générant de 300 à 1 000 vues).",
-            "Gestion de projets transverses et collaboration avec les équipes commerciales, marketing et techniques pour aligner les offres et optimiser le suivi opérationnel."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing",
-          "bullets": [
-            "Réalisation d'études de marché et d'analyses concurrentielles ciblées, identifiant 5 segments prioritaires pour optimiser les actions de Trade Marketing et d'activation.",
-            "Conception de supports de communication visuelle et de présentations par profil, avec un suivi rigoureux des KPIs via un tableau de bord dédié (générant 74 visites et 11 consultations)."
+            "Réalisation d'études de marché cible et d'analyses concurrentielles ; cartographie des filières et identification de 5 segments prioritaires.",
+            "Conception de supports de communication, de contenus ciblés par profil et suivi des performances via tableau de bord, générant 74 visites qualifiées et 11 demandes de consultation."
           ]
         },
         {
           "id": "exp-oss",
           "role": "Stagiaire en promotion de la marque & suivi commercial",
           "bullets": [
-            "Mise en place d'un outil de suivi opérationnel sur Excel pour structurer les campagnes de prospection et optimiser le suivi des leads sans perte d'information.",
-            "Gestion des comptes institutionnels, segmentation de l'audience et création de contenus ciblés pour renforcer la visibilité et l'engagement de la marque."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Dashboard de Pilotage & Analyse de Marché (EDHEC & EY)",
-          "bullets": [
-            "Conception d'un Dashboard automatisé sur Excel pour centraliser et analyser les KPIs commerciaux et financiers, facilitant le reporting et la prise de décision (Projet certifié 'Excellent').",
-            "Analyse quantitative et qualitative de la performance par segment pour optimiser l'efficacité des opérations commerciales."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "",
-          "bullets": []
-        }
-      ],
-      "fetched_at": "2026-12-30T08:01:56.758Z"
-    },
-    {
-      "id": "2542198818",
-      "title": "Stage – Assistant Marketing Opérationnel International - Juillet 2027",
-      "company": "Guerlain",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-assistant-marketing-op%C3%A9rationnel-international-juillet-2027-at-guerlain-4507312836",
-      "posted_at": "2026-12-30T00:18:06",
-      "employment_type": "INTERN",
-      "description": "Rattaché(e) à l’équipe Marketing Opérationnel International, cette offre concerne deux postes. Job Responsibilities A ce titre, vos missions sont les suivantes : Marketing Opérationnel sur les Marchés : Être l’un des interlocuteurs privilégiés parmi les 4 régions du monde et les soutenir dans leurs demandes opérationnelles quotidiennes sur les 4 axes (Skincare/Fragrance/Make-up/Brand Animation) en faisant l’intermédiaire avec le HQ S’assurer que les filiales reçoivent tous les éléments essentiels à la présentation des innovations (notamment envoi de maquettes produits, TAPs et labsamples) Contribuer au suivi des performances des filiales et des franchises principales Interroger et consolider les feedbacks des marchés quant aux outils du 360 fournis par le siège (launch plateformes, présentations retailers etc) Adapter les outils marketing 360° aux besoins locaux spécifiques et influencer les décisions du siège sur les besoins spécifiques des marchés Analyser le marché, les performances sell-in et sell-out (Power BI et NPD) Contribuer à la coordination logistique des événements annuels clés Profile Formation école de commerce, ou formation équivalente (niveau bac +4/5), vous êtes en stage de fin d'études et vous disposez d'une première expérience en entreprise, idéalement de 6 mois en Marketing/Business Analyst, la connaissance de l'univers des Parfums & Cosmétiques est un plus Vous maîtrisez parfaitement le pack office et en particulier Excel, vous êtes à l'aise avec les analyses chiffrées et vous parlez couramment l'anglais Doté(e) d'un bon relationnel, vous êtes capable de travailler avec différents métiers et interlocuteurs variés de cultures différentes Vous êtes dynamique, organisé(e), rigoureux(se) et faites preuve de réactivité, de capacité de communication et d'autonomie Ce stage conventionné est à pourvoir à compter de juillet 2027, pour une durée de 6 mois Lieu de travail - 1er arrondissement, Paris",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Marketing",
-      "match_score": 88,
-      "match_summary": "候选人具备EDHEC商科背景与扎实的国际市场营销实习经历（如青创平台市场调研与分众推广），高度契合Guerlain国际运营市场岗位需求；加分项包括优秀的跨文化沟通与Excel数据分析能力。",
-      "strengths": [
-        "EDHEC Grande École 商科背景，具备扎实的国际市场分析与跨部门协调经验",
-        "拥有独立进行目标市场细分、竞品调研与营销物料制作的实战落地能力",
-        "熟练掌握 Excel 及数据看板搭建，具备出色的量化分析与多语言沟通素养"
-      ],
-      "matched_keywords": [
-        "Marketing Opérationnel",
-        "Excel",
-        "analyse de marché",
-        "international",
-        "école de commerce",
-        "stage",
-        "communication"
-      ],
-      "missing_keywords": [
-        "Power BI",
-        "Parfums & Cosmétiques",
-        "NPD"
-      ],
-      "tailored_headline": "Stagiaire Assistant Marketing International / Business Analyst (6 mois) | Disponible dès juillet 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en développement commercial & marketing",
-          "bullets": [
-            "Prospection B2B terrain au salon EnerGaïa sans rendez-vous préalable : segmentation rapide des leads et échanges ciblés avec des décideurs, débouchant sur 3 entretiens avec des responsables marketing.",
-            "Réalisation de 18 présentations vidéo et analyses financières d'entreprises, combinant création de contenus visuels et communication multicanale pour des projets internationaux.",
-            "Coordination de réunions transverses avec des fournisseurs internationaux pour aligner les offres produits et les grilles tarifaires aux besoins des marchés."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing",
-          "bullets": [
-            "Réalisation d'études de marché cible et d'analyses concurrentielles ; cartographie des profils étudiants et identification de 5 segments prioritaires pour optimiser le positionnement de la marque.",
-            "Conception de supports de présentation, contenus ciblés par profil d'audience et suivi des conversions via tableau de bord sur Excel, générant 74 visites qualifiées et 11 demandes de consultation."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & suivi de la performance",
-          "bullets": [
-            "Création d'un outil structuré de suivi des interactions sur Excel (profils, comptes rendus, suivi des retours marchés), assurant une gestion rigoureuse du pipeline de prospects.",
-            "Segmentation des audiences et gestion de comptes institutionnels pour déployer des contenus ciblés, renforçant la notoriété de la marque et l'engagement des utilisateurs."
-          ]
-        }
-      ],
-      "tailored_projects": [
-        {
-          "id": "proj-easysales",
-          "included": true,
-          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": [
-            "Analyse quantitative et qualitative de l'élasticité prix et construction d'un modèle de pricing data-driven pour optimiser la rentabilité par segment de clientèle (Projet certifié \"Excellent\").",
-            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers afin de fluidifier le reporting et le suivi des performances."
-          ]
-        },
-        {
-          "id": "proj-nus",
-          "included": false,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
-          "bullets": [
-            "Analyse des biais cognitifs et des moteurs décisionnels pour structurer des propositions adaptées aux attentes des différentes parties prenantes."
-          ]
-        }
-      ],
-      "fetched_at": "2026-12-30T08:01:56.758Z"
-    },
-    {
-      "id": "2542199711",
-      "title": "Stage – Assistant Presse & ePR",
-      "company": "Guerlain",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-assistant-presse-epr-at-guerlain-4507324258",
-      "posted_at": "2026-12-30T00:18:06",
-      "employment_type": "INTERN",
-      "description": "Intégré(e) à la Direction Communication Internationale dans un contexte de croissance de l'activité et de transformation de la Maison Guerlain, vous accompagnerez l’un(e) de nos Attachées de Presse & ePR Internationale sur l'une des catégories suivantes : Soin, Maquillage & Parfums (3 stages sont à pourvoir). Job Responsibilities A ce titre, vos missions sont les suivantes : PRESSE Aide à l’élaboration des outils presse (seedings, dossiers et communiqués de presse) Coordination des interviews avec les ambassadeurs Guerlain Coordination des demandes presse de nos filiales Elaboration des revues de presse (mensuelles / thématiques / annuelles...) Internationale pour les 26 pays INFLUENCE Aide à l’élaboration des outils influence (guidelines, seeding, collaborations) Coordination des partenariats Influence avec les filiales Validation et suivi des listing Influence Gestion du reporting EVENT Aide logistique dans la mise en place des évènements Internationaux : hôtels, cadeaux, billetterie, transferts, produits, liens avec les différents prestataires Aide à la création de guidelines pour les événements internationaux presse et ePR Logistique des voyages presse internationaux et voyages ponctuels à la demande des pays AUTRES Gestion des demandes des 26 filiales : informations, suivi interviews, logistique shootings, crédits, soins, visites Veille médiatique et suivi des grands lancements/évènements du secteur des cosmétiques et du luxe Coordination et aide à la logistique équipe Profile Etudiant(e) en formation école de commerce, communication ou équivalent universitaire Bac + 4/5 Vous êtes reconnu(e) pour votre rigueur et pour votre connaissance de la presse et influenceurs beauté Vous êtes enthousiaste, créatif/ve, avec une réelle sensibilité au luxe et à la beauté Vous parlez et écrivez couramment Anglais et maitrisez le pack Office (Word, Excel et PowerPoint) Ce stage conventionné est à pourvoir à compter de juillet 2027, pour une durée de 6 mois Lieu de travail – Paris 1er",
-      "language": "fr",
-      "is_excluded_category": false,
-      "exclude_reason": "",
-      "category": "Marketing",
-      "match_score": 85,
-      "match_summary": "候选人为EDHEC管理学硕士，具备出色的市场营销项目经验、品牌推广实习背景及多语言沟通能力，高度契合Guerlain国际传播与公关助理岗位的核心要求。",
-      "strengths": [
-        "EDHEC商科背景，具备扎实的市场营销、内容创作与项目协调能力",
-        "拥有跨文化背景及出色的多语言沟通能力（英语C1，法语B2，母语中文），契合国际传播需求",
-        "熟练掌握Excel与各类办公与设计工具，具备极强的组织协调与公关活动支持潜力"
-      ],
-      "matched_keywords": [
-        "Communication Internationale",
-        "Presse & ePR",
-        "Marketing",
-        "Événements",
-        "Coordination",
-        "Anglais",
-        "Pack Office"
-      ],
-      "missing_keywords": [
-        "relations influenceurs beauté",
-        "revues de presse cosmétiques"
-      ],
-      "tailored_headline": "Stagiaire Assistant(e) Communication / Marketing & ePR (6 mois) | Disponible dès juillet 2027",
-      "tailored_experiences": [
-        {
-          "id": "exp-cgn",
-          "role": "Stagiaire en communication, relations presse & développement",
-          "bullets": [
-            "Participation active à la coordination d'événements et de salons professionnels internationaux (EnerGaïa), gestion des relations et des rendez-vous ciblés avec les partenaires et médias.",
-            "Production de 18 présentations vidéo et supports de communication visuelle à fort impact, générant entre 300 et 1 000 vues par contenu.",
-            "Coordination des réunions transverses et des supports de communication avec les fournisseurs internationaux pour structurer les lancements."
-          ]
-        },
-        {
-          "id": "exp-pyed",
-          "role": "Stagiaire au département marketing & ePR",
-          "bullets": [
-            "Réalisation d'études de marché cible et d'analyses concurrentielles, identification de 5 segments prioritaires pour optimiser les campagnes de communication.",
-            "Conception de supports de présentation, de contenus promotionnels ciblés et suivi de la performance via tableau de bord, générant 74 visites qualifiées et 11 consultations."
-          ]
-        },
-        {
-          "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & relations institutionnelles",
-          "bullets": [
-            "Création d'un outil structuré de suivi des relations et des contacts sur Excel, assurant un suivi rigoureux des partenaires et une gestion optimale du pipeline.",
-            "Gestion des comptes institutionnels et création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et l'engagement des audiences."
+            "Création de contenus éditoriaux ciblés et gestion de comptes institutionnels pour renforcer la notoriété et l'engagement de la marque.",
+            "Mise en place d'un outil structuré de suivi sur Excel (profils clients, comptes rendus, relances) pour optimiser la conversion des prospects."
           ]
         }
       ],
@@ -1305,157 +489,485 @@
         {
           "id": "proj-nus",
           "included": true,
-          "title": "Projet de Recherche : Communication, Négociation & Stratégie Relationnelle (NUS – Singapour)",
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
           "bullets": [
-            "Analyse des dynamiques relationnelles et des moteurs décisionnels des parties prenantes afin de structurer des propositions de communication et des accords gagnant-gagnant."
+            "Analyse des comportements d'audience et des leviers décisionnels dans les interactions B2B pour structurer des propositions de valeur adaptées."
           ]
         }
       ],
-      "fetched_at": "2026-12-30T08:01:56.758Z"
+      "fetched_at": "2026-12-31T08:07:07.311Z"
     },
     {
-      "id": "2542199119",
-      "title": "Stage - Assistant Presse & Influence France",
-      "company": "Guerlain",
+      "id": "2543991310",
+      "title": "STAGE – ASSISTANT.E RETAIL MERCHANDISING SHOES – JUILLET 2027",
+      "company": "Celine",
       "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-presse-influence-france-at-guerlain-4507329114",
-      "posted_at": "2026-12-30T00:18:06",
+      "url": "https://fr.linkedin.com/jobs/view/stage-%E2%80%93-assistant-e-retail-merchandising-shoes-%E2%80%93-juillet-2027-at-celine-4507534569",
+      "posted_at": "2026-12-31T00:16:38",
       "employment_type": "INTERN",
-      "description": "Intégré(e) à la Direction Communication Nationale dans un contexte de croissance de l'activité et de transformation de la Maison Guerlain, vous accompagnerez l’équipe presse et influence France Job Responsibilities A ce titre, vos missions sont les suivantes : Gestion des demandes journalistes : demande de dossier de presse, visuels et autres informations Emailing : rédaction des mailings presse Gestion de la revue de presse hebdomadaire, thématique et annuelle Gestion des seedings presse et influence : sélection des profils, coordination d’envoi Evènementiel : aide à l’organisation d’événements français (presse et influence), et reporting des KPIs après les évènements Profile Etudiant(e) en formation école de commerce, communication ou équivalent universitaire Bac + 4/5 Vous êtes reconnu(e) pour vos qualités rédactionnelles et votre connaissance de la presse et influenceurs beauté Vous êtes enthousiaste, créatif/ve, avec une réelle sensibilité au luxe et à la beauté Vous êtes curieux/se et averti(e) des codes des réseaux sociaux Vous parlez et écrivez Français et maitrisez le pack Office (Word, Excel et PowerPoint) Ce stage conventionné est à pourvoir à compter de janvier 2027, pour une durée de 6 mois Lieu de travail – Paris 1er Déplacement possible sur nos sites de production à Chartres / Orphin et dans nos boutiques",
+      "description": "CELINE est une Maison de Couture et maroquinerie française en pleine expansion qui appartient au groupe LVMH et qui ambitionne de devenir l’une des marques de luxe les plus emblématiques au monde. Pour faire de cette vision une réalité, nous recherchons des personnalités enthousiastes, passionnées, agiles et désireuses d’évoluer dans un environnement d’excellence. VOTRE ENVIRONNEMENT Intégrés au Département Central Merchandising, de la maison CELINE, nous recherchons un.e Assistant.e Retail Merchandising afin d’accompagner nos équipes Retail Merchandising sur différentes catégories dont le soulier. Job Responsibilities VOTRE CONTRIBUTION Dans le cadre de ce stage, vous serez amenés à développer des contacts privilégiés avec les Zones et de multiples interlocuteurs internes (Visuel Merchandising, Training, Supply Chain …). Vos principales missions seront les suivantes : Reporting hebdomadaires : analyse des performances (Zones/Produits…) et suivi des indicateurs clé ; Identification des opportunités de croissance et des best-sellers, follow up des plans d’action ; Analyses ad-hoc ; Préparation des réunions mensuelles avec les zones ; Préparation et participation aux session d’achat avec les Merchandisers lors des Showrooms ; Support sur les lancements produits ; Analyses produit, benchmark concurrence. Profile LES CLEFS POUR RÉUSSIR Etudes : Etudiant(e) en Bac+4/5 en Ecole de commerce ou formation universitaire équivalente. Expérience : Une première expérience de stage en Retail Merchandising, Business Planning ou Retail serait appréciée. Compétences et qualités personnelles : Vous avez de fortes aptitudes analytiques et une vraie appétence pour le produit ; Vous faites preuve de rigueur et avez le sens du détail ; Vous avez une importante capacité d’adaptation, vous savez travailler sur des tâches multiples et vous fixer des priorités pour délivrer des rapports de qualité dans un environnement exigeant. Vous êtes rapidement autonome ; Vous faîtes preuve d’un grand intérêt pour le secteur du Retail & de la Mode ; Vous maîtrisez parfaitement les outils du Pack Office, en particulier Excel et Powerpoint. Langues : Français et Anglais courant. Lieu de travail : 75002, PARIS. Date de début potentielle : Juillet 2027 – 6 mois à temps plein (convention de stage école obligatoire). Additional Information NOTRE ENGAGEMENT Dans le cadre de sa démarche #CELINECARES, la Maison CELINE s'engage à construire un environnement de travail inclusif et respectueux, où chaque collaborateur peut se développer et s'épanouir. Nous valorisons la diversité sous toutes ses formes – origines, identités, orientations, générations, capacités et situations de vie – et mettons en œuvre des actions concrètes pour l'inclusion. Notre politique handicap vise à garantir l'égalité des chances pour tous les talents, avec des aménagements personnalisés si nécessaire. Si vous avez besoin d'une assistance spécifique durant le processus de recrutement, n'hésitez pas à nous en informer. Chez CELINE, nous sommes convaincus que la richesse de notre Maison réside dans la singularité de nos collaborateurs.",
       "language": "fr",
       "is_excluded_category": false,
       "exclude_reason": "",
-      "category": "Marketing",
-      "match_score": 75,
-      "match_summary": "该岗位为娇兰（Guerlain）法国公关与影响力助理实习，候选人在市场营销、活动策划、媒体细分与项目管理方面拥有扎实背景（如平台活动、视频制作与跨部门协调），但缺乏美妆垂直行业的直接实习经验。",
+      "category": "Retail Merchandising / Business Analysis",
+      "match_score": 88,
+      "match_summary": "候选人具备 EDHEC 商科背景、扎实的 Excel 数据分析与定价建模能力（EasySales 优秀项目），以及出色的跨部门协同与零售/商业洞察经历，完美贴合奢侈品 Retail Merchandising 实习岗位的核心要求。",
       "strengths": [
-        "具备扎实的市场营销、活动组织及公关传播项目经验",
-        "拥有优秀的商务文案与跨部门沟通协作能力，能胜任媒体邮件与新闻简报制作",
-        "EDHEC 商科背景及流利的法语、英语能力契合奢侈品大牌招聘标准"
+        "EDHEC 管理学硕士在读，拥有扎实的财务报表分析与高级 Excel / VBA 数据处理能力",
+        "在 EasySales 项目中独立构建数据驱动的定价模型与自动化 KPI 决策仪表盘，高度契合 Merchandising 数据分析要求",
+        "具备跨部门协同与商业洞察经验（如协调多方供应商、市场细分与数据追踪看板搭建）"
       ],
       "matched_keywords": [
-        "école de commerce",
-        "Bac + 4/5",
-        "événementiel",
-        "KPIs",
-        "Pack Office",
+        "Reporting",
+        "Analyses",
+        "Excel",
+        "PowerPoint",
+        "Indicateurs clé",
+        "Rigueur",
+        "Autonomie",
         "Français",
-        "stage"
+        "Anglais"
       ],
       "missing_keywords": [
-        "presse beauté",
-        "influenceurs beauté",
-        "revue de presse",
-        "seeding"
+        "Retail Merchandising",
+        "Showrooms",
+        "Maroquinerie / Chaussure"
       ],
-      "tailored_headline": "Stage Assistant(e) Presse & Influence / Marketing (6 mois) | Disponible dès janvier 2027",
+      "tailored_headline": "Stagiaire Assistant.e Retail Merchandising & Analyse de Données (6 mois) | Disponible dès juillet 2027",
       "tailored_experiences": [
         {
           "id": "exp-cgn",
-          "role": "Assistant(e) Communication & Marketing",
+          "role": "Stagiaire en développement commercial & analyse de données",
           "bullets": [
-            "Participation à l'organisation d'événements et prospection terrain au salon EnerGaïa (France) : identification et prise de contact ciblée avec des acteurs clés et responsables marketing (SPIE, EDF).",
-            "Réalisation et coordination de 18 présentations vidéo (300 à 1 000 vues par contenu) et gestion de supports de communication visuelle à destination des partenaires.",
-            "Coordination de réunions transverses avec les équipes techniques et marketing pour structurer les supports commerciaux et institutionnels."
+            "Réalisation d'analyses quantitatives et qualitatives (constitution et screening de bases de données de 186 entreprises) pour évaluer la viabilité opérationnelle et financière.",
+            "Coordination de réunions transverses avec 3 fournisseurs pour structurer les grilles tarifaires et conditions commerciales, démontrant de fortes aptitudes analytiques et un sens aigu du détail.",
+            "Gestion rigoureuse du suivi des partenariats et des contrats (1 contrat signé, 2 en revue) dans un environnement international exigeant."
           ]
         },
         {
           "id": "exp-pyed",
-          "role": "Stagiaire au département marketing",
+          "role": "Stagiaire au département marketing & analyse de performance",
           "bullets": [
-            "Réalisation d'études de marché cible et d'analyses concurrentielles ; identification de 5 segments prioritaires et conception de supports de présentation visuels et éditoriaux.",
-            "Mise en place de tableaux de bord de suivi des campagnes et des performances de conversion, générant 74 visites qualifiées et 11 demandes de consultation."
+            "Réalisation d'études de marché cibles et d'analyses concurrentielles, identifiant 5 segments prioritaires pour optimiser le ciblage produit.",
+            "Conception de supports de présentation sur PowerPoint et suivi des performances de conversion via tableau de bord, garantissant des rapports de qualité."
           ]
         },
         {
           "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & suivi relationnel",
+          "role": "Stagiaire en suivi commercial & gestion de données",
           "bullets": [
-            "Gestion des comptes institutionnels et création de contenus éditoriaux ciblés pour renforcer l'engagement et la notoriété de la marque.",
-            "Mise en place d'un outil structuré de suivi des contacts et des interactions clients (Excel) garantissant une communication fluide et un suivi rigoureux."
+            "Création d'un outil structuré de suivi sur Excel (profils clients, comptes rendus, indicateurs clés) assurant une autonomie rapide et un suivi rigoureux des pipelines.",
+            "Segmentation des prospects et gestion des comptes pour identifier les opportunités de croissance et optimiser la conversion commerciale."
           ]
         }
       ],
       "tailored_projects": [
         {
           "id": "proj-easysales",
-          "included": false,
+          "included": true,
           "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
-          "bullets": []
+          "bullets": [
+            "Analyse quantitative et qualitative de l'élasticité prix et construction d'un modèle de pricing data-driven pour optimiser la rentabilité par segment (Projet certifié \"Excellent\").",
+            "Conception d'un Dashboard automatisé sur Excel et maîtrise d'Excel/PowerPoint pour synthétiser les KPIs commerciaux et financiers et fluidifier le reporting."
+          ]
         },
         {
           "id": "proj-nus",
-          "included": true,
-          "title": "Projet de Recherche : Comportement Organisationnel & Négociation (NUS – Singapour)",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
           "bullets": [
-            "Analyse des dynamiques relationnelles et des moteurs décisionnels pour structurer des argumentaires ciblés et des propositions de communication adaptées."
+            "Analyse des biais cognitifs et des moteurs décisionnels dans les négociations pour structurer des propositions à valeur partagée."
           ]
         }
       ],
-      "fetched_at": "2026-12-30T08:01:56.758Z"
+      "fetched_at": "2026-12-31T08:07:07.311Z"
     },
     {
-      "id": "2542199077",
-      "title": "Stage - Assistant Production Publicitaire",
+      "id": "2544119290",
+      "title": "Stage - Assistant Marketing Opérationnel Parfums France- Juillet 2027",
       "company": "Guerlain",
       "location": "Paris, Ile-de-France, France",
-      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-production-publicitaire-at-guerlain-4507321360",
-      "posted_at": "2026-12-30T00:18:06",
+      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-marketing-op%C3%A9rationnel-parfums-france-juillet-2027-at-guerlain-4507545262",
+      "posted_at": "2026-12-31T00:16:36",
       "employment_type": "INTERN",
-      "description": "Intégré(e) à la Direction Marketing dans un contexte de croissance de l'activité et de transformation de la Maison GUERLAIN, vous participez activement à la production des campagnes publicitaires. Job Responsibilities A ce titre, vos missions sont les suivantes : Préparation et organisation des prises de vue et des tournages campagne : Planification, coordination avec les différents prestataires, devis et négociation. Gestion et suivi de la production des visuels digitaux (packshots, textures et portés mannequins). Participation à la recherche, à l'organisation et au suivi des castings mannequins e-retail. Organisation de la post-production : devis et négociation. Suivi des droits (photographe, réalisateurs, mannequins, illustrateurs...etc), clearance musique et renseignement dans la base de données. Tenue du planning hebdomadaire des shootings. Utilisation de l'outil SAP pour la gestion du budget digital. Profile Etudiant(e) Bac +4/+5 en école de commerce, communication ou équivalent universitaire, vous justifiez idéalement d’une première expérience de production publicitaire en stage dans un service d’achat d’art ou de TV production (dans l’univers du ou de la beauté serait un plus) Votre sens de l'organisation vous amène à savoir gérer avec rigueur vos priorités et différentes tâches simultanément, de façon toujours proactive et engagée De nature enthousiaste et curieuse, vous êtes reconnu(e) pour votre autonomie, votre sens pratique, vos qualités de travail en équipe, votre bienveillance, votre humilité, votre bon relationnel et vos capacités d’adaptation Vous parlez et écrivez couramment Anglais, et maitrisez parfaitement le pack Office (Word, Excel et PowerPoint) Ce stage conventionné est à pourvoir à compter de janvier 2027, pour une durée de 6 mois Lieu de travail – Paris 1er",
+      "description": "Intégré(e) à la Direction France dans un contexte de croissance de l'activité et de transformation de la Maison GUERLAIN, vous accompagnerez le Chef de Produits Parfumerie et Haute Parfumerie dans son quotidien. Job Responsibilities A ce titre, vos missions principales sont: 1/ Analyses chiffrees et reporting Suivi hebdomadaire et mensuel des performances Sell-out de Guerlain et de la concurrence sur les axes Maquillage et Soin, et réalisation de rapports chiffrés Suivi chiffré des lancements de produits Guerlain et concurrence Analyses ad hoc dans le but d’une meilleure compréhension du marché et recommandation 2/ Gestion de projet Création des outils d’aide à la vente pour les besoins des équipes terrain: books nouveauté, outils de présentations, outils spécifiques sur demande etc. Coordination avec les différents fournisseurs et tous les services en interne 3/ Marketing divers Aide à la réalisation des plateformes de lancements pour les équipes en interne Préparation des présentations plan marketing France Mise à jour des bons de commande Visites de marché et suivis des activations concurrences en magasins Profile Etudiant(e) en école de commerce niveau bac+5 ou en cursus équivalent, vous justifiez idéalement d’une première expérience similaire Vous êtes organisé(e), polyvalent(e), rigoureux(se), ouvert(e) d’esprit et proactif(ve) Vous aimez les relations humaines et le travail d’équipe Vous faites preuve d’un excellent relationnel avec vos interlocuteurs (équipes du siège, boutiques, terrain, logistique, prestataires, …) Vous avez un fort intérêt pour l’analyse chiffrée, vous êtes reconnu(e) votre capacité d’analyse et de synthèse Vous avez une bonne maîtrise du Pack Office, notamment d’Excel et PowerPoint Ce stage conventionné est à pourvoir à compter de juillet 2027, pour une durée de 6 mois Lieu de travail – 1er arrondissement, Paris",
       "language": "fr",
       "is_excluded_category": false,
       "exclude_reason": "",
       "category": "Marketing",
-      "match_score": 75,
-      "match_summary": "候选人具备优秀的市场营销、项目管理与供应商商务谈判经验，能够胜任广告制作助理岗位；短板在于缺少美妆行业专属的艺术采购（achat d'art）或TV production直接实习背景。",
+      "match_score": 88,
+      "match_summary": "候选人具备扎实的高商背景（EDHEC）与出色的数据分析、项目管理及跨部门协同能力，过往市场与商业分析实习经验高度契合娇兰（Guerlain）运营市场助理岗位的核心要求。",
       "strengths": [
-        "具备扎实的市场营销、项目协调与跨部门沟通经验，擅长时间管理与多任务并行。",
-        "拥有丰富的供应商商务谈判、预算跟进及合同审核实战经验，高度匹配广告制作中的devis et négociation。",
-        "EDHEC商科背景，中英法三语流利，熟练掌握Excel等办公与数据分析工具。"
+        "精通 Excel 数据分析及自动化仪表盘制作，高度契合 JD 中的“analyses chiffrées et reporting”要求",
+        "具备丰富的跨部门协同与零售/展会市场调研经验，曾制作多份销售辅助工具及演示文稿",
+        "法国 EDHEC 高商硕士在读，拥有标准的法国间隔年实习资质（Convention de stage）并精通法语"
       ],
       "matched_keywords": [
-        "Marketing",
-        "Coordination",
-        "Négociation",
-        "Devis",
-        "Planning",
-        "Anglais",
+        "Analyses chiffrées",
+        "Reporting",
+        "Gestion de projet",
+        "Outils d'aide à la vente",
         "Excel",
-        "École de commerce"
+        "PowerPoint",
+        "Coordination"
       ],
       "missing_keywords": [
-        "Achat d'art",
-        "TV production",
-        "Packshots",
-        "SAP",
-        "Clearance musique"
+        "Parfumerie et Haute Parfumerie",
+        "Sell-out"
       ],
-      "tailored_headline": "Stagiaire Assistant(e) Marketing / Production & Gestion de Projet (6 mois) | Disponible dès janvier 2027",
+      "tailored_headline": "Stagiaire Assistant Marketing Opérationnel | Master in Management (EDHEC PGE) · 6 mois · Juillet 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & marketing",
+          "bullets": [
+            "Prospection B2B et coordination sur le terrain au salon EnerGaïa sans rendez-vous préalable, débouchant sur des entretiens ciblés avec des responsables marketing et la mise en place d'outils de présentation.",
+            "Constitution et analyse de bases de données (186 entreprises) et réalisation de 18 supports de présentation vidéo (300 à 1 000 vues) pour soutenir la stratégie de communication et le reporting.",
+            "Coordination de réunions transverses avec les services marketing et techniques pour structurer les grilles tarifaires et l'offre commerciale."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire au département marketing",
+          "bullets": [
+            "Réalisation d'études de marché et d'analyses concurrentielles, cartographie des segments prioritaires et suivi des performances via tableau de bord.",
+            "Conception de supports de présentation, d'outils d'aide à la vente et de contenus ciblés générant 74 visites qualifiées et 11 demandes de consultation."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en promotion de la marque & suivi commercial",
+          "bullets": [
+            "Création d'un outil de suivi structuré sur Excel pour optimiser le reporting et la gestion des leads.",
+            "Segmentation des prospects et création de contenus éditoriaux ciblés pour renforcer la notoriété de la marque et l'engagement client."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Pricing & Dashboard d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Analyse quantitative et qualitative de la data et construction d'un modèle de pricing B2B data-driven pour optimiser la rentabilité par segment (Projet certifié \"Excellent\").",
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs commerciaux et financiers pour fluidifier le reporting et la prise de décision."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": [
+            "Analyse des moteurs décisionnels dans les négociations pour structurer des propositions à valeur partagée."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-31T08:07:07.311Z"
+    },
+    {
+      "id": "2544119353",
+      "title": "STAGE - ASSISTANT.E DÉVELOPPEMENT TISSUS COLLECTION (F/H/X) - JUILLET 2027",
+      "company": "Celine",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-e-d%C3%A9veloppement-tissus-collection-f-h-x-juillet-2027-at-celine-4507529900",
+      "posted_at": "2026-12-31T00:16:38",
+      "employment_type": "INTERN",
+      "description": "CELINE est une Maison de Couture et maroquinerie française en pleine expansion qui appartient au groupe LVMH et qui ambitionne de devenir l’une des marques de luxe les plus emblématiques au monde. Pour faire de cette vision une réalité, nous recherchons des personnalités enthousiastes, passionnées, agiles et désireuses d’évoluer dans un environnement d’excellence. VOTRE ENVIRONNEMENT Intégrés au Département Tissus, nous recherchons un.e Assistant.e Développement Tissus Collection. Durant cette expérience, vous découvrirez les différentes facettes du métier au sein d'une Maison de Mode et vous participerez au processus de développement des collections. Job Responsibilities VOTRE CONTRIBUTION Rattaché(e) à l'équipe Développement Tissus Collection, vous travaillerez en collaboration avec les différents membres de l'équipe et développerez votre expertise matière : Suivi quotidien des arrivages tissus de Collection : préparation des tirelles avec les étiquettes, contrôle de la conformité et de la bonne transmission aux équipes chargées de la Coordination textile de l’ensemble des tissus pour le suivi des stocks ; Suivi des développements Matières : mise à jour des fichiers de suivi et du classeur Matières saisonnier, aide à la validation des couleurs, gestion des échantillons de matières ; Préparation des réunions tissus avec la Direction Artistique : réception des échantillons, préparation des étiquettes et des portants, gestion des informations matières auprès des fournisseurs (France & étranger) ; Participation aux rendez-vous fournisseurs ayant lieu à Paris (choix des qualités, contacts avec les fournisseurs) ; Recherches créatives (créations de gammes couleurs, variantes motifs, …) pour participer avec les équipes aux développements des collections à venir ; Gestion des archives tissus de collections et des développements ; Gestion du bon fonctionnement du studio Tissus. Profile LES CLEFS POUR RÉUSSIR Etudes : Etudiant.e en Ecole de Commerce, de Mode ou de formation universitaire équivalente. Expérience : Une première expérience de stage en Développement est un plus. Compétences et qualités personnelles : Vous êtes reconnu(e) pour votre sens de la rigueur et de l’organisation ; Vous faites preuve d’ouverture d’esprit et de relationnel ; Vous êtes sensible au produit ; Vous maîtrisez le Pack Office (Word, Excel et PowerPoint). Langues : Français et Anglais courant ; L’italien est un plus. Lieu de travail : 75002, PARIS. Date de début potentielle : Juillet 2027 – 6 mois à temps plein (convention de stage école obligatoire). Additional Information NOTRE ENGAGEMENT Dans le cadre de sa démarche #CELINECARES, la Maison CELINE s'engage à construire un environnement de travail inclusif et respectueux, où chaque collaborateur peut se développer et s'épanouir. Nous valorisons la diversité sous toutes ses formes – origines, identités, orientations, générations, capacités et situations de vie – et mettons en œuvre des actions concrètes pour l'inclusion. Notre politique handicap vise à garantir l'égalité des chances pour tous les talents, avec des aménagements personnalisés si nécessaire. Si vous avez besoin d'une assistance spécifique durant le processus de recrutement, n'hésitez pas à nous en informer. Chez CELINE, nous sommes convaincus que la richesse de notre Maison réside dans la singularité de nos collaborateurs.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management",
+      "match_score": 85,
+      "match_summary": "候选人具备 EDHEC 商科背景及优秀的跨部门项目管理、供应商跟进与数据处理能力，高度契合奢侈品面料开发的行政跟进、供应商协调与组织要求。",
+      "strengths": [
+        "EDHEC 商科背景与出色的组织、跨部门沟通能力",
+        "具备丰富的供应商协调、定价评估与合同管理经验",
+        "熟练掌握 Excel 及数据追踪，严谨高效且具备良好法国本地职场经验"
+      ],
+      "matched_keywords": [
+        "Ecole de Commerce",
+        "rigueur et de l'organisation",
+        "Excel",
+        "fournisseurs",
+        "suivi"
+      ],
+      "missing_keywords": [
+        "Textile",
+        "Matières",
+        "Italien"
+      ],
+      "tailored_headline": "Stage Assistant.e Développement Tissus Collection (6 mois) | Disponible dès juillet 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en développement commercial & gestion de projet",
+          "bullets": [
+            "Coordination de réunions transverses et de la relation avec 3 fournisseurs (évaluation des conditions commerciales et suivi des accords-cadres).",
+            "Rigueur dans la constitution et l'analyse de bases de données de 186 entreprises, assurant un suivi documentaire précis.",
+            "Gestion opérationnelle et suivi rigoureux des partenariats et des contrats dans un environnement exigeant."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire assistant.e marketing & projet",
+          "bullets": [
+            "Conception de supports de présentation visuels et ciblés par profil avec un grand souci du détail esthétique et rédactionnel.",
+            "Suivi et analyse rigoureuse des indicateurs de performance et des données de conversion via tableau de bord."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en gestion de projets et suivi opérationnel",
+          "bullets": [
+            "Création d'un outil structuré de suivi sur Excel garantissant une organisation rigoureuse et un suivi sans faille des dossiers.",
+            "Gestion des comptes et des relations institutionnelles avec un fort sens du relationnel et du service."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : Dashboard d'Aide à la Décision & Analyse (EDHEC & EY)",
+          "bullets": [
+            "Conception d'un dashboard automatisé sur Excel pour structurer le reporting et le suivi des KPIs.",
+            "Analyse quantitative rigoureuse pour optimiser la gestion des données et la prise de décision."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Négociation & Gestion des Parties Prenantes (NUS)",
+          "bullets": [
+            "Analyse approfondie des interactions et structuration rigoureuse de propositions partenariales."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-31T08:07:07.311Z"
+    },
+    {
+      "id": "2544119348",
+      "title": "STAGE - ASSISTANT.E DÉVELOPPEMENT Prêt-à-porter CUIR (F/H/X) - JUILLET 2027",
+      "company": "Celine",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-assistant-e-d%C3%A9veloppement-pr%C3%AAt-%C3%A0-porter-cuir-f-h-x-juillet-2027-at-celine-4507546241",
+      "posted_at": "2026-12-31T00:16:38",
+      "employment_type": "INTERN",
+      "description": "CELINE est une Maison de Couture et maroquinerie française en pleine expansion qui appartient au groupe LVMH et qui ambitionne de devenir l’une des marques de luxe les plus emblématiques au monde. Pour faire de cette vision une réalité, nous recherchons des personnalités enthousiastes, passionnées, agiles et désireuses d’évoluer dans un environnement d’excellence. VOTRE ENVIRONNEMENT Intégré.e à l'équipe Développement Prêt-à-porter Cuir vous participerez au déroulement entier des collections F/H/X. Job Responsibilities VOTRE CONTRIBUTION Des lancements des produits jusqu'à leur passation à l'équipe de production, vos missions seront les suivantes : Assister au quotidien les développeurs produits sur les différentes collections ; Codifier dans PLM les différents lancements et être garant des informations relatives au produits ; Être en relation quotidienne avec les différents interlocuteurs : studios, équipe matières, fabricants, production, et autres départements du Siège ; Mettre à jour quotidiennement les outils nécessaires au bon développement de la collection (dossiers de lancements, fichiers croquis, classeurs composants / matières…) ; Aider à la préparation des différents meetings : organiser les portants recherches / stocks matières, demander les fournitures nécessaires au bon déroulement des séances ; Suivis des envois / réceptions relatifs au développement de la collection ; Aider sur le suivi administratif ; Études / Benchmark. Profile LES CLEFS POUR RÉUSSIR Etudes : Etudiant(e) en Bac+3/4/5 en Ecole de commerce, de mode ou formation universitaire équivalente. Expérience : Une première expérience de stage en Développement serait appréciée. Compétences et qualités personnelles : Vous êtes reconnu(e) pour votre sens de la rigueur et de l'organisation ; Vous avez des capacités d'adaptation et une grande aisance relationnelle qui seront indispensables pour mener à bien votre mission dans un environnement proactif ; Une sensibilité produit est un atout majeur ; Maîtrise du Pack Office. Langues : Français et Anglais courant. L’italien est un plus. Lieu de travail : 75002, PARIS. Date de début potentielle : Juillet 2027 – 6 mois à temps plein (convention de stage école obligatoire). Additional Information NOTRE ENGAGEMENT Dans le cadre de sa démarche #CELINECARES, la Maison CELINE s'engage à construire un environnement de travail inclusif et respectueux, où chaque collaborateur peut se développer et s'épanouir. Nous valorisons la diversité sous toutes ses formes – origines, identités, orientations, générations, capacités et situations de vie – et mettons en œuvre des actions concrètes pour l'inclusion. Notre politique handicap vise à garantir l'égalité des chances pour tous les talents, avec des aménagements personnalisés si nécessaire. Si vous avez besoin d'une assistance spécifique durant le processus de recrutement, n'hésitez pas à nous en informer. Chez CELINE, nous sommes convaincus que la richesse de notre Maison réside dans la singularité de nos collaborateurs.",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management",
+      "match_score": 85,
+      "match_summary": "候选人具备扎实的商科背景（EDHEC PGE）、优秀的跨部门协调与项目管理能力，且法语流利，完美契合奢侈品之家产品开发助理岗对严谨性、组织协调与多方沟通的要求。",
+      "strengths": [
+        "EDHEC商科背景，具备优秀的项目管理与跨部门沟通协调能力",
+        "法语流利（B2），能胜任奢侈品总部的日常内外部多方对接与行政统筹"
+      ],
+      "matched_keywords": [
+        "développement",
+        "coordination",
+        "rigueur",
+        "organisation",
+        "relations",
+        "Français",
+        "Anglais"
+      ],
+      "missing_keywords": [
+        "PLM",
+        "prêt-à-porter cuir",
+        "fournisseurs matières"
+      ],
+      "tailored_headline": "Stage Assistant.e Développement / Gestion de Projet (6 mois) | Disponible dès juillet 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en coordination de projets & développement",
+          "bullets": [
+            "Coordination de réunions transverses (commercial, après-vente, technique, marketing) avec plusieurs fournisseurs pour structurer les dossiers et conditions ; suivi rigoureux de projets internationaux (contrats et accords en revue).",
+            "Gestion rigoureuse de la communication et du suivi des dossiers clients lors d'événements majeurs (salon EnerGaïa), assurant une relation fluide avec les différents interlocuteurs et partenaires.",
+            "Production de supports de présentation visuels et de reportings détaillés pour appuyer la prise de décision des équipes."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire assistant.e chef de projet marketing",
+          "bullets": [
+            "Conception de supports de présentation et de communication ciblés par profil, garantissant une organisation rigoureuse des lancements de projets et des contenus.",
+            "Mise en place d'outils de suivi et de tableaux de bord pour analyser la performance des actions menées et optimiser les livrables."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en suivi administratif & gestion de projets",
+          "bullets": [
+            "Création d'un outil structuré de suivi sur Excel centralisant les profils, comptes rendus d'entretiens et plannings, assurant une traçabilité irréprochable des dossiers.",
+            "Gestion quotidienne des comptes institutionnels et coordination des communications pour renforcer l'engagement et le suivi des partenariats."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Dashboard & Outils d'Aide à la Décision (EDHEC & EY)",
+          "bullets": [
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs pour fluidifier le reporting et la prise de décision (Projet certifié 'Excellent').",
+            "Analyse quantitative et qualitative rigoureuse pour structurer des outils de pilotage adaptés aux besoins opérationnels."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": true,
+          "title": "Projet de Recherche : Communication & Négociation Collaborative (NUS – Singapour)",
+          "bullets": [
+            "Analyse des dynamiques relationnelles et des moteurs décisionnels dans le cadre de partenariats afin de structurer des propositions à valeur partagée et des accords équilibrés."
+          ]
+        }
+      ],
+      "fetched_at": "2026-12-31T08:07:07.311Z"
+    },
+    {
+      "id": "2544138235",
+      "title": "Stagiaire Gouvernant(e) H/F",
+      "company": "Hôtel Plaza Athénée Paris",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stagiaire-gouvernant-e-h-f-at-h%C3%B4tel-plaza-ath%C3%A9n%C3%A9e-paris-4507547573",
+      "posted_at": "2026-12-31T00:58:51",
+      "employment_type": "INTERN",
+      "description": "Hotel Hotel Plaza Athénée Métier Hébergement - Gouvernantes Intitulé du Poste Stagiaire Gouvernant(e) H/F Contrat Stage Classification d'emploi Temps Plein Contexte Votre carrière nous tient à cœur et nous travaillons avec les meilleurs professionnels du secteur. En nous rejoignant en tant que Stagiaire Gouvernant vous avez l’unique opportunité de devenir le(la) meilleur(e) dans votre domaine. Vous apprendrez non seulement de vos collègues, mais également grâce à notre académie de formation, pour atteindre les standards les plus élevés en matière de profession, de service et de leadership, et devenir vous-même une légende. Vos avantages Débutez votre stage dès juillet 2027 pour une durée de 6 mois dans notre établissement Haute Couture. Découvrez Nos Avantages Sociaux Exclusifs L'application des 35 heures. Remboursement de votre abonnement de transport à hauteur de 80%. Repas offert dans notre restaurant du personnel, avec un menu complet comprenant entrée, plat et dessert. Un dîner d'équipe offert une fois par an par le Plaza Athénée, pour échanger et renforcer les liens en dehors du bureau. Accès à une salle de repos. Participation à des activités sportives et culturelles \"Dream Team\" pour tisser des liens avec vos collègues des autres services. Une assistante sociale pour vous accompagner dans vos démarches administratives, ainsi qu’une infirmière présente 5 jours par semaine. La convention de stage est obligatoire. Vous rejoindrez un environnement où chaque jour est une occasion de progresser, où votre passion et votre énergie seront les bienvenues. Vos tâches Intégrez les équipes des étages de notre palace parisien et découvrez les coulisses d’un service essentiel à l’expérience client dans l’hôtellerie de luxe. Aux côtés de la gouvernante générale et de ses équipes, vous participerez au contrôle de la qualité des chambres et des espaces communs, au suivi des demandes clients ainsi qu’à la coordination des activités quotidiennes du service. Rigueur, sens de l’observation, organisation et souci du détail seront vos meilleurs atouts pour apprendre les exigences du métier et contribuer à offrir à chaque client un environnement irréprochable, à la hauteur des standards de notre maison. Vous Serez Responsable Des Missions Suivantes Vous connaîtrez le travail des femmes et des valets de chambre. et les accompagnez dans leur quotidien. Vous apprendrez la gestion de la lingerie comment la lingerie est gérée et participer à la distribution des uniformes et le comptage de linge. Vous apprendrez comment produire une décoration florale et la mise en place en chambre. Vous travaillerez avec tous les services de l'hôtel. Vous aiderez les gouvernant(e)s dans leurs tâches quotidienne : Répartition, gestion et contrôle du travail. Nos valeurs, à savoir la passion, la personnalité, le respect, l'esprit d'équipe et la créativité nous guident au quotidien. Vous aurez l’opportunité d’incarner ces principes et de contribuer à la construction de notre héritage, vous serez au cœur de l'excellence et de passionnés qui sauront vous former, transmettre et partager. Qui etes-vous? Vous apporterez votre personnalité unique et votre passion au poste et à l’équipe. Vous êtes reconnu(e) pour votre excellent relationnel. Vous êtes titulaire d'une formation BTS / Licence / Master, école hôtelière. Vous faites preuve d’une excellente présentation. Vous êtes créatif (ve) et rigoureux (se). Vous êtes force de proposition. Vous avez une bonne connaissance des outils informatiques. Vous avez une bonne maîtrise de l'anglais La communication est essentielle au fonctionnement de nos services. Vous disposez d’excellentes compétences de communication et connaissez l’importance d’un bon service client. Le français est la langue principale parlée dans notre hôtel. Vous pouvez communiquer sans problème dans cette langue. Rejoignez-nous pour une expérience enrichissante dans un environnement où le luxe et l'élégance se rencontrent au quotidien. Localisation du poste Localisation du Poste France Lieu 25 Avenue Montaigne 75008 Paris Critères candidat Langues French (Fluent) English (Fluent)",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management / Hospitality & Operations Support",
+      "match_score": 75,
+      "match_summary": "候选人具备优秀的EDHEC背景、跨部门协调能力与严谨的项目管理经历，法语达B2商务流利。虽然缺乏酒店业直接实习，但其出色的组织协调与细节把控能力契合宫殿酒店运营支持需求。",
+      "strengths": [
+        "EDHEC管理学硕士背景，逻辑严密，具备极强的人际交往与沟通能力",
+        "丰富的跨部门协同与项目统筹经验，做事严谨、注重细节与品质管控",
+        "具备流利的法语（B2级别）与英语能力，能够无障碍适应高端国际化工作环境"
+      ],
+      "matched_keywords": [
+        "Stagiaire",
+        "Coordination",
+        "Rigueur",
+        "Organisation",
+        "Gestion",
+        "Communication",
+        "Français",
+        "Anglais"
+      ],
+      "missing_keywords": [
+        "École hôtelière",
+        "Expérience en hôtellerie de luxe",
+        "Gouvernante"
+      ],
+      "tailored_headline": "Stagiaire Assistant(e) de Gestion & Coordination de Projet (6 mois) | Disponible dès juillet 2027",
+      "tailored_experiences": [
+        {
+          "id": "exp-cgn",
+          "role": "Stagiaire en coordination de projets & support opérationnel",
+          "bullets": [
+            "Coordination de réunions transverses (commercial, après-vente, technique, marketing) avec 3 fournisseurs pour structurer les processus et assurer le suivi rigoureux des opérations.",
+            "Gestion de la relation partenaire et des documents administratifs, garantissant le respect strict des standards de qualité et des délais."
+          ]
+        },
+        {
+          "id": "exp-pyed",
+          "role": "Stagiaire en organisation & communication marketing",
+          "bullets": [
+            "Conception de supports de communication ciblés et suivi rigoureux des interactions via un tableau de bord, garantissant un service de qualité et une excellente écoute des besoins.",
+            "Organisation des flux d'information et des demandes de consultation avec un grand sens du détail et du relationnel."
+          ]
+        },
+        {
+          "id": "exp-oss",
+          "role": "Stagiaire en suivi opérationnel & relation client",
+          "bullets": [
+            "Création d'un outil structuré de suivi des dossiers et des échanges sur Excel, assurant une organisation irréprochable et un suivi personnalisé sans faille.",
+            "Gestion des comptes et des demandes institutionnelles avec rigueur, sens de l'accueil et de l'écoute active."
+          ]
+        }
+      ],
+      "tailored_projects": [
+        {
+          "id": "proj-easysales",
+          "included": true,
+          "title": "Projet Stratégique : EasySales – Optimisation des Process & Dashboard de Suivi (EDHEC & EY)",
+          "bullets": [
+            "Analyse rigoureuse et structurée des données opérationnelles pour optimiser la qualité des processus et l'efficacité des services.",
+            "Conception d'un outil de pilotage automatisé sur Excel pour centraliser le suivi des indicateurs clés et fluidifier la prise de décision."
+          ]
+        },
+        {
+          "id": "proj-nus",
+          "included": false,
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale (NUS – Singapour)",
+          "bullets": []
+        }
+      ],
+      "fetched_at": "2026-12-31T08:07:07.311Z"
+    },
+    {
+      "id": "2544120105",
+      "title": "Stage Direction de la Restauration H/F",
+      "company": "Hôtel Plaza Athénée Paris",
+      "location": "Paris, Ile-de-France, France",
+      "url": "https://fr.linkedin.com/jobs/view/stage-direction-de-la-restauration-h-f-at-h%C3%B4tel-plaza-ath%C3%A9n%C3%A9e-paris-4507538806",
+      "posted_at": "2026-12-31T00:58:51",
+      "employment_type": "INTERN",
+      "description": "Hotel Hotel Plaza Athénée Métier Food & Beverage - Restaurant Intitulé du Poste Stage Direction de la Restauration H/F Contrat Stage Classification d'emploi Temps Plein Contexte Votre carrière nous tient à cœur et nous travaillons avec les meilleurs professionnels du secteur. En nous rejoignant en tant que Stagiaire Direction de la Restauration, vous avez l’unique opportunité de devenir le(la) meilleur(e) dans votre domaine. Vous apprendrez non seulement de vos collègues, mais également grâce à notre académie de formation, pour atteindre les standards les plus élevés en matière de profession, de service et de leadership, et devenir vous-même une légende. Vos avantages Débutez votre stage dès juin 2027 pour une durée de 6 mois dans notre établissement Haute Couture. En plus de votre rémunération, nous vous offrons un package d'avantages sociaux : L'application des 35 heures. L'abonnement des transports en communs remboursé à 80%. Repas offerts au restaurant du personnel à hauteur d’un plateau comprenant entrée/plat/dessert. Un dîner d'équipe par an offert par le Plaza Athénée pour vous retrouver en dehors du travail. Une salle de repos. Des activités \"Dream Team\", sportives & culturelles offertes pour partager des moments avec des collègues d'autres services. Une assistante sociale pour vous aider dans vos démarches administratives. Une infirmière présente 5 jours par semaine. La convention de stage est obligatoire. Vous rejoindrez un environnement où chaque jour est une occasion de progresser, où votre passion et votre énergie seront les bienvenues Vos tâches Intégrez l’univers de la restauration au sein d’une maison emblématique de l’hôtellerie parisienne et découvrez les coulisses de la gestion de plusieurs points de vente d’exception. Aux côtés de la Direction de la Restauration, vous participerez au suivi des opérations, à la coordination des équipes et au développement de projets visant à optimiser l’expérience client et la performance des points de vente. Organisation, rigueur, sens du service et esprit d’analyse seront vos meilleurs atouts pour évoluer dans un environnement exigeant et stimulant, où chaque détail contribue à l’excellence de l’expérience gastronomique. Vous Serez Responsable Des Missions Suivantes Considérer vos compétences opérationnelles en aidant les équipes Restauration si nécessaire. Participer au développement de projets et à la mise à jour du calendrier des évènements F&B sur l'année. Gérer le suivi des réunions pour chaque service. Etre responsable également de missions spécifiques en relation avec les différents départements du Plaza Athénée (élaboration de cartes, décoration, communication…) Etre responsable du suivi HACCP (contrôle régulier des procédures, suivi des plans d'action suite aux audits…) Nos valeurs à savoir la passion, personnalité, respect, esprit d'équipe et créativité, seront vos guides au quotidien. Vous aurez l’opportunité d’incarner ces principes et de contribuer à la construction de notre héritage, vous serez au cœur de l'excellence et de passionnés qui sauront vous former, transmettre et partager. Qui etes-vous? Vous apporterez votre personnalité unique et votre passion au poste et à l’équipe. Vous êtes reconnu(e) pour votre excellent relationnel. Vous êtes titulaire d'une formation type BTS Hôtellerie, niveau bac +2 / bac +3. Vous avez un bon esprit d'équipe ainsi qu'un bon relationnel. Vous connaissez l’importance d’un bon service client. Vous parlez un anglais courant. La communication est essentielle au fonctionnement de nos services. Vous disposez d’excellentes compétences de communication et connaissez l’importance d’un bon service client. Le français est la langue principale parlée dans notre hôtel. Vous pouvez communiquer sans problème dans cette langue. Rejoignez-nous pour une expérience enrichissante dans un environnent où le luxe et l'élégance se rencontrent au quotidien. Localisation du poste Localisation du Poste France Lieu 25 Avenue Montaigne 75008 Paris Critères candidat Langues English (Fluent) French (Fluent)",
+      "language": "fr",
+      "is_excluded_category": false,
+      "exclude_reason": "",
+      "category": "Project Management / Food & Beverage Operations",
+      "match_score": 75,
+      "match_summary": "候选人具备出色的多部门跨团队项目统筹经验、卓越的客户关系沟通能力及流利的中英法三语能力，能够完美对接奢华酒店 F&B 项目管理与运营支持需求。",
+      "strengths": [
+        "拥有 EDHEC 商科背景与多次跨部门、跨层级项目统筹及会议协调经验",
+        "具备出色的客户关系管理、商务谈判及多语言沟通能力（法语 B2/Fluent、英语 C1）",
+        "擅长搭建结构化仪表盘、追踪运营数据与项目日历管理，契合岗位对严谨度与组织能力的要求"
+      ],
+      "matched_keywords": [
+        "gestion de projets",
+        "coordination des équipes",
+        "expérience client",
+        "organisation",
+        "rigueur",
+        "anglais courant",
+        "français",
+        "communication"
+      ],
+      "missing_keywords": [
+        "BTS Hôtellerie",
+        "HACCP",
+        "restauration de luxe"
+      ],
+      "tailored_headline": "Stage Direction de la Restauration / Gestion de Projet (6 mois) | Disponible dès juin 2027",
       "tailored_experiences": [
         {
           "id": "exp-cgn",
           "role": "Stagiaire en développement commercial & coordination de projets",
           "bullets": [
-            "Coordination de réunions transverses avec des fournisseurs internationaux pour évaluer les grilles tarifaires, les conditions commerciales et structurer les livrables.",
-            "Gestion de projets, négociation et suivi de partenariats (revue de contrats et d'accords-cadres) avec un rigoureux sens des priorités.",
-            "Pilotage d'actions de prospection terrain au salon EnerGaïa, mobilisant un relationnel dynamique et une forte adaptabilité face aux interlocuteurs clés."
+            "Coordination de réunions transverses et pilotage de projets multi-départements (commercial, technique, marketing) pour structurer les offres et conditions opérationnelles.",
+            "Gestion rigoureuse de la communication client, suivi des négociations et facilitation des partenariats stratégiques dans un environnement international exigeant.",
+            "Prospection de terrain et représentation d'image de marque lors d'événements majeurs, assurant un relationnel client de premier plan et une excellente qualité de service."
           ]
         },
         {
           "id": "exp-pyed",
-          "role": "Stagiaire au département marketing",
+          "role": "Stagiaire en marketing & coordination opérationnelle",
           "bullets": [
-            "Conception de supports de communication ciblés, de présentations visuelles et de contenus par profil d'audience pour dynamiser l'engagement.",
-            "Suivi rigoureux des performances via des tableaux de bord, démontrant un sens analytique et organisationnel aigu."
+            "Conception de supports de présentation et pilotage de projets promotionnels ciblés par segment pour optimiser l'engagement et l'expérience des utilisateurs.",
+            "Suivi des performances et des indicateurs qualitatifs via des tableaux de bord pour ajuster les actions opérationnelles en temps réel."
           ]
         },
         {
           "id": "exp-oss",
-          "role": "Stagiaire en promotion de la marque & suivi opérationnel",
+          "role": "Stagiaire en gestion de projets & relation client",
           "bullets": [
-            "Création d'outils de suivi structurés sur Excel pour assurer la gestion rigoureuse des plannings, des contacts et des rétro-plannings de projets.",
-            "Gestion de comptes et création de contenus éditoriaux axés sur la notoriété de la marque et la coordination d'équipe."
+            "Création d'un outil structuré de suivi des comptes et des plannings de réunion, garantissant la fluidité des processus et la rigueur du suivi opérationnel.",
+            "Animation des comptes institutionnels et création de contenus ciblés pour renforcer la notoriété de la marque et la satisfaction des clients."
           ]
         }
       ],
@@ -1463,19 +975,20 @@
         {
           "id": "proj-easysales",
           "included": true,
-          "title": "Projet Stratégique : EasySales – Dashboard de Suivi & Optimisation (EDHEC & EY)",
+          "title": "Projet Stratégique : EasySales – Optimisation des Process & Dashboard de Pilotage",
           "bullets": [
-            "Conception d'un tableau de bord sur Excel synthétisant les KPIs opérationnels et financiers afin de fluidifier le reporting et la prise de décision."
+            "Conception d'un Dashboard automatisé sur Excel synthétisant les KPIs opérationnels et financiers afin de fluidifier le reporting et la prise de décision (Projet certifié \"Excellent\").",
+            "Analyse quantitative et qualitative pour optimiser la performance et l'efficacité des processus de service par segment."
           ]
         },
         {
           "id": "proj-nus",
           "included": false,
-          "title": "",
+          "title": "Projet de Recherche : Comportement Organisationnel & Négociation Commerciale",
           "bullets": []
         }
       ],
-      "fetched_at": "2026-12-30T08:01:56.758Z"
+      "fetched_at": "2026-12-31T08:07:07.311Z"
     }
   ]
 }
